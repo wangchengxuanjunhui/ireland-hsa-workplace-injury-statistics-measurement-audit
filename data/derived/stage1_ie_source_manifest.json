@@ -1,0 +1,277 @@
+{
+ "generated_at": "2026-12-31 08:56:29",
+ "candidate": "round-030 candidate 3: Ireland HSA Annual Review of Workplace Injuries, Illnesses and Fatalities 2023-2025 measurement audit",
+ "source_count": 21,
+ "source_bytes": 41110204,
+ "sources": [
+  {
+   "file": "CSO_QLF47_employment.json",
+   "bytes": 20436,
+   "sha256": "099f8aba25968998a5a6c4d0d1bc6ccba9e5f6711b803a284e1a8ec4cd507aa9",
+   "kind": "cso_pxstat_jsonstat",
+   "note": "CSO QLF47 persons aged 15+ in employment by NACE, quarterly 2021Q1-2026Q3",
+   "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/QLF47/JSON-stat/2.0/en"
+  },
+  {
+   "file": "ESRI_BKMNEXT358_2018.pdf",
+   "bytes": 2830323,
+   "sha256": "350254f0042197b50e97697e81f97e0ecfd21c67989bbdd6220f6c4ab3b50a3c",
+   "kind": "research_report",
+   "year": 2018,
+   "url": "https://www.esri.ie/pubs/BKMNEXT358.pdf",
+   "note": "Kenny, Maitre, Russell 2018, agriculture forestry fishing sector analysis 2001-2014, ESRI/HSA"
+  },
+  {
+   "file": "ESRI_RS40_2015.pdf",
+   "bytes": 3029818,
+   "sha256": "417ea9af68fdda6bfd1c71f339c39432134ada5c94c8194c3cc5ba5e982160dd",
+   "kind": "research_report",
+   "year": 2015,
+   "url": "https://www.esri.ie/pubs/RS40.pdf",
+   "note": "Russell, Maitre, Watson, Trends and Patterns in Occupational Health and Safety in Ireland, ESRI RS40"
+  },
+  {
+   "file": "Eurostat_hsw_n2_01.json",
+   "bytes": 153804,
+   "sha256": "a4fdafce84c68bf3497449141ef2cb56429afa9ecfc036254b3452ac31e8c688",
+   "kind": "eurostat_jsonstat",
+   "note": "ESAW non-fatal accidents at work by NACE and sex, IE 2010-2024",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?format=JSON&geo=IE&sinceTimePeriod=2010&untilTimePeriod=2025"
+  },
+  {
+   "file": "Eurostat_hsw_n2_02.json",
+   "bytes": 42577,
+   "sha256": "d413109d032bae05be7c847eb7c1d568f5984ccc5c8f195c0151b5eb0e2eb205",
+   "kind": "eurostat_jsonstat",
+   "note": "ESAW fatal accidents at work by NACE, IE 2010-2024",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_02?format=JSON&geo=IE&sinceTimePeriod=2010&untilTimePeriod=2025"
+  },
+  {
+   "file": "Eurostat_hsw_n2_03.json",
+   "bytes": 474247,
+   "sha256": "3b605c089bcf4209eb62a505307c049c445e2d512a741644cf1e47f20c7b0432",
+   "kind": "eurostat_jsonstat",
+   "note": "ESAW non-fatal accidents at work by NACE and age, IE 2010-2024",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_03?format=JSON&geo=IE&sinceTimePeriod=2010&untilTimePeriod=2025"
+  },
+  {
+   "file": "HSA_annual_review_2018_2019.pdf",
+   "bytes": 4060251,
+   "sha256": "0570737a6cb437c5f24f857693d0661ef314473ef6fde90e9d63f0ebbf23a702",
+   "kind": "annual_review_pdf",
+   "year": "2018-2019",
+   "url": "https://www.hsa.ie/media/xl2na3or/annual-review-of-workplace-injuries-illnesses-and-fatalities-2018-2019.pdf",
+   "note": "52 pages"
+  },
+  {
+   "file": "HSA_annual_review_2019_2020.pdf",
+   "bytes": 5561789,
+   "sha256": "86ced3a13ceeffc4131da2a3b991f4fb8cb84552f0f73793144ad042079fff4f",
+   "kind": "annual_review_pdf",
+   "year": "2019-2020",
+   "url": "https://www.hsa.ie/media/3ksc1qvj/annual-review-of-workplace-injuries-illnesses-and-fatalities-2019-2020.pdf",
+   "note": "52 pages"
+  },
+  {
+   "file": "HSA_annual_review_2020_2021.pdf",
+   "bytes": 4580684,
+   "sha256": "fa291ba5ee6508158947526f6847bd9f437f4e77beb5be5da0055936456cee6b",
+   "kind": "annual_review_pdf",
+   "year": "2020-2021",
+   "url": "https://www.hsa.ie/media/rshjenhi/annual-review-of-workplace-injuries-illnesses-and-fatalities-2020-2021.pdf",
+   "note": "48 pages"
+  },
+  {
+   "file": "HSA_annual_review_2021_2022.pdf",
+   "bytes": 3673819,
+   "sha256": "a7357d8534f30c47bd73f123a86fa05448ba6461edc18a8615dbc61e518b3b53",
+   "kind": "annual_review_pdf",
+   "year": "2021-2022",
+   "url": "https://www.hsa.ie/media/2otn5sqi/annual-review-of-workplace-injuries-illnesses-and-fatalities-2021-2022.pdf",
+   "note": "44 pages"
+  },
+  {
+   "file": "HSA_annual_review_2022_2023.pdf",
+   "bytes": 6435447,
+   "sha256": "86e50f6234c623651550d88a5c6f5f172fe9b2865fb212b85451bdebfb21d22e",
+   "kind": "annual_review_pdf",
+   "year": "2022-2023",
+   "url": "https://www.hsa.ie/media/holptxck/hsa-annual-statistics-review-2022-23.pdf",
+   "note": "42 pages"
+  },
+  {
+   "file": "HSA_annual_review_2023_2024.pdf",
+   "bytes": 4909478,
+   "sha256": "28d10b4102e81ea2579306178b17a25f66aca3c54d4067953c6474409c4b4b73",
+   "kind": "annual_review_pdf",
+   "year": "2023-2024",
+   "url": "https://www.hsa.ie/media/cgxibhgx/hsa-annual-review-of-workplace-injuries-illnesses-and-fatalities-2023-2024.pdf",
+   "note": "40 pages"
+  },
+  {
+   "file": "HSA_annual_review_2024_2025.pdf",
+   "bytes": 2581480,
+   "sha256": "17d84f8ca20733b78d57571a57a40d53380a5426e2fbdd8933f63372124b3ba4",
+   "kind": "annual_review_pdf",
+   "year": "2024-2025",
+   "url": "https://www.hsa.ie/media/lsdp0mkc/annual-review-of-workplace-injuries-illnesses-and-fatalities-2024-2025.pdf",
+   "note": "40 pages, copyright 2026, final 2025 data"
+  },
+  {
+   "file": "HSA_annual_review_2024_2025_page.html",
+   "bytes": 219243,
+   "sha256": "455ac84f57b552eb361648811473e1e2193809b768a8231ebc6c5d81d98f9438",
+   "kind": "webpage",
+   "note": "2024-2025 review download page"
+  },
+  {
+   "file": "HSA_annual_review_landing.html",
+   "bytes": 215108,
+   "sha256": "3e51fe11fe40a1d6a4ef11bf1664862c58ab4a2b9813259a9651873ddba3f995",
+   "kind": "webpage",
+   "note": "HSA landing page listing annual review editions"
+  },
+  {
+   "file": "HSA_cso_lfs_data_page.html",
+   "bytes": 207684,
+   "sha256": "8b10348b9bffd698fbd4f943c5a819c9b94d0aabbc9bef986c4cf4888afd7883",
+   "kind": "webpage",
+   "note": "HSA CSO LFS module page (stale text says latest data 2020)"
+  },
+  {
+   "file": "HSA_ESAW_findings.pdf",
+   "bytes": 1247528,
+   "sha256": "fa4aab7a0db42f6bf30364ddc9d9906ba5d00edabdcb2c7329eaa9f4cf883c47",
+   "kind": "methodology_pdf",
+   "note": "HSA European Statistics on Accidents at Work related PDF"
+  },
+  {
+   "file": "HSA_esaw_page.html",
+   "bytes": 210484,
+   "sha256": "ab9ea9a5156c4bf7b838c7b0692f2f99a59ee53386d346d817fbf50e7d9674bb",
+   "kind": "webpage",
+   "note": "HSA ESAW page"
+  },
+  {
+   "file": "HSA_fatalities_2025_press_release.html",
+   "bytes": 224266,
+   "sha256": "8c097c1e71390f4d42d782b92da54e78aef2bacd396c1c22556fe3e3e7d340fa",
+   "kind": "press_release",
+   "year": 2025,
+   "url": "https://www.hsa.ie/eng/news_events_media/news/press_releases_2026/health-and-safety-authority-reports-sharp-rise-in-work-related-fatalities-in-2025/",
+   "note": "Monday 5 January 2026, provisional figures as of 02/01/2026"
+  },
+  {
+   "file": "HSA_nonfatal_page.html",
+   "bytes": 207377,
+   "sha256": "d3f47110e433f470c435690fad737ab0e17167c73200384138230340ed08e38c",
+   "kind": "webpage",
+   "note": "HSA non-fatal statistics page"
+  },
+  {
+   "file": "HSA_statistics_hub.html",
+   "bytes": 224361,
+   "sha256": "ee300ad678d3023789ba65bb48ab74978651089445764ba2a7d1587534991364",
+   "kind": "webpage",
+   "note": "HSA statistics hub"
+  }
+ ],
+ "derived_text": [
+  {
+   "file": "text/ESRI_BKMNEXT358_2018.txt",
+   "bytes": 7661,
+   "sha256": "d7989661942a77a8750d49cec11fc0e0419423a2cb86742ab2f5e74f2f1dd38c",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/ESRI_RS40_2015.txt",
+   "bytes": 9993,
+   "sha256": "0d6a115d637f07234622663ef3f17e5b26ce59eb1cf345d89151827c4b6b9659",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2018_2019.txt",
+   "bytes": 84135,
+   "sha256": "3a700471f9edd91416b29cf24370c1436808ce408ce742c5335fe52f0d7acf92",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2019_2020.txt",
+   "bytes": 80505,
+   "sha256": "08e730c4d83a698246b9ed560918190a07730b72c5d18b628275b9cd742393f6",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2020_2021.txt",
+   "bytes": 83091,
+   "sha256": "c01c84553163efe3800a1df9542eb71e7b7b16e03468d90c242025d5236b2663",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2021_2022.txt",
+   "bytes": 74851,
+   "sha256": "278456f3670748be9effa61e9fc64c974a3320850c3b7b5deb1aeb3565a81e9e",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2022_2023.txt",
+   "bytes": 69548,
+   "sha256": "df293b3f002b76c9c4eca5ee278e199d6f934044c11e5e4606ada23a1add8d81",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2023_2024.txt",
+   "bytes": 63727,
+   "sha256": "58d57de4d1638117a7e05bc722dcc58e5de4f8dd15f2a15c3a060c30b8e8500d",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2024_2025.txt",
+   "bytes": 61783,
+   "sha256": "18329c45b9cfa95fdce93ed5d92fee927b9b78dea5bf6cf0bc24d3c5e51a2fb8",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_2024_2025_page.txt",
+   "bytes": 18301,
+   "sha256": "ca71a29b2763535850366c4b87aa22f1443fe88287d93c776e94b2317bd743cf",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_annual_review_landing.txt",
+   "bytes": 18068,
+   "sha256": "da21ffe8f6e2dafaa59b44fe3fd751ae3dd8594b3492e61a7003224d54230d36",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_cso_lfs_data_page.txt",
+   "bytes": 17814,
+   "sha256": "b577a0886aa5a4b70d2e1981b7c29834a836a33d89264f3d73b6c2014986b4c8",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_esaw_page.txt",
+   "bytes": 17585,
+   "sha256": "630ab6a95a611c643b44bc249a532fb5b34713d5894ec0993e8151be8b98166d",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_fatalities_2025_press_release.txt",
+   "bytes": 23501,
+   "sha256": "46f9c2b58f1f5b3da65d8797dfdc9a9df1bd7ec9c384bb4a775fa706b1405e9e",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_nonfatal_page.txt",
+   "bytes": 17280,
+   "sha256": "84d70a8993abf7e70e739cda753a4b05e321905007fb383f2c556b3b3247e633",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/HSA_statistics_hub.txt",
+   "bytes": 17446,
+   "sha256": "dd4ef7672d0a0eeb04fdb6a1714d53e2a59d94713f6a2952affefd65e3e24ee6",
+   "kind": "derived_text"
+  }
+ ]
+}

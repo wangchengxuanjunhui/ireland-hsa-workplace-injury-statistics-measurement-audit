@@ -1,0 +1,145 @@
+{
+  "docs": {
+    "分析计划.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_分析计划.log",
+        "excerpt": "字数: 5655\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_分析计划.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\分析计划.md（6523 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - - 分析环境：Python 3.14，构建脚本使用 PyMuPDF 读取冻结 PDF 表、bs4 与 lxml 读取新闻稿 HTML、标准库 json 与 csv，无随机过程，无随机种子需求。\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_分析计划.log",
+        "excerpt": " P30 [GREEN] 8.8（174 字）\n- P31 [GREEN] 20.0（252 字）\n- P32 [GREEN] 12.5（141 字）\n- P33 [GREEN] 24.0（119 字）\n- P34 [GREEN] 5.7（17 字）\n- P35 [GREEN] 43.4（240 字）\n- P36 [GREEN] 27.0（188 字）\n- P37 [GREEN] 27.0（200 字）\n- P38 [GREEN] 22.5（137 字）\n- P39 [GREEN] 24.0（172 字）\n- P40 [GREEN] 25.5（136 字）\n- P41 [GREEN] 24.5（202 字）\n- P42 [GREEN] 6.3（19 字）\n- P43 [GREEN] 19.5（136 字）\n- P44 [GREEN] 14.5（75 字）\n- P45 [GREEN] 17.5（200 字）\n- P46 [GREEN] 17.5（131 字）\n- P47 [GREEN] 3.3（10 字）\n- P48 [GREEN] 21.0（96 字）\n- P49 [GREEN] 23.0（64 字）\n- P50 [GREEN] 36.8（148 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "数字对账.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_数字对账.log",
+        "excerpt": "字数: 5442\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_数字对账.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\数字对账.md（7003 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_数字对账.log",
+        "excerpt": "0（57 字）\n- P63 [GREEN] 16.0（109 字）\n- P64 [GREEN] 16.0（109 字）\n- P65 [GREEN] 11.0（74 字）\n- P66 [GREEN] 11.0（78 字）\n- P67 [GREEN] 17.5（81 字）\n- P68 [GREEN] 4.3（13 字）\n- P69 [GREEN] 7.3（22 字）\n- P70 [GREEN] 15.0（87 字）\n- P71 [GREEN] 15.0（114 字）\n- P72 [GREEN] 15.0（82 字）\n- P73 [GREEN] 15.0（114 字）\n- P74 [GREEN] 10.0（78 字）\n- P75 [GREEN] 15.0（88 字）\n- P76 [GREEN] 11.0（74 字）\n- P77 [GREEN] 11.0（59 字）\n- P78 [GREEN] 23.0（99 字）\n- P79 [GREEN] 10.0（63 字）\n- P80 [GREEN] 3.0（9 字）\n- P81 [GREEN] 25.5（147 字）\n- P82 [GREEN] 16.0（104 字）\n- P83 [GREEN] 16.0（38 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "数据字典.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_数据字典.log",
+        "excerpt": "字数: 6955\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_数据字典.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\数据字典.md（7905 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_数据字典.log",
+        "excerpt": ".0（100 字）\n- P54 [GREEN] 23.0（90 字）\n- P55 [GREEN] 23.0（98 字）\n- P56 [GREEN] 19.5（114 字）\n- P57 [GREEN] 23.0（84 字）\n- P58 [GREEN] 23.0（87 字）\n- P59 [GREEN] 23.0（79 字）\n- P60 [GREEN] 23.0（121 字）\n- P61 [GREEN] 10.0（46 字）\n- P62 [GREEN] 10.0（64 字）\n- P63 [GREEN] 23.0（50 字）\n- P64 [GREEN] 23.0（74 字）\n- P65 [GREEN] 10.0（72 字）\n- P66 [GREEN] 16.0（82 字）\n- P67 [GREEN] 16.0（82 字）\n- P68 [GREEN] 3.0（9 字）\n- P69 [GREEN] 33.5（81 字）\n- P70 [GREEN] 22.1（69 字）\n- P71 [GREEN] 9.3（135 字）\n- P72 [GREEN] 12.1（86 字）\n- P73 [GREEN] 11.0（78 字）\n- P74 [GREEN] 16.0（80 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "稳健性与外部对照.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_稳健性与外部对照.log",
+        "excerpt": "字数: 5418\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_稳健性与外部对照.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\稳健性与外部对照.md（6470 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_稳健性与外部对照.log",
+        "excerpt": "- P32 [GREEN] 31.8（26 字）\n- P33 [GREEN] 32.8（122 字）\n- P34 [GREEN] 16.0（286 字）\n- P35 [GREEN] 19.8（121 字）\n- P36 [GREEN] 33.0（27 字）\n- P37 [GREEN] 15.0（183 字）\n- P38 [GREEN] 36.4（159 字）\n- P39 [GREEN] 13.8（113 字）\n- P40 [GREEN] 29.3（24 字）\n- P41 [GREEN] 11.0（242 字）\n- P42 [GREEN] 11.5（171 字）\n- P43 [GREEN] 5.7（17 字）\n- P44 [GREEN] 17.4（127 字）\n- P45 [GREEN] 6.0（130 字）\n- P46 [GREEN] 9.0（119 字）\n- P47 [GREEN] 3.3（10 字）\n- P48 [GREEN] 15.8（146 字）\n- P49 [GREEN] 16.0（128 字）\n- P50 [GREEN] 22.3（143 字）\n- P51 [GREEN] 6.5（119 字）\n- P52 [GREEN] 28.8（62 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "结果.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_结果.log",
+        "excerpt": "字数: 10947\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_结果.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\结果.md（13224 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_结果.log",
+        "excerpt": "）\n- P79 [GREEN] 4.0（12 字）\n- P80 [GREEN] 25.8（154 字）\n- P81 [GREEN] 27.4（230 字）\n- P82 [GREEN] 33.3（273 字）\n- P83 [GREEN] 31.1（113 字）\n- P84 [GREEN] 31.1（288 字）\n- P85 [GREEN] 5.7（17 字）\n- P86 [GREEN] 16.3（338 字）\n- P87 [GREEN] 14.2（276 字）\n- P88 [GREEN] 34.6（167 字）\n- P89 [GREEN] 5.0（103 字）\n- P90 [GREEN] 7.0（21 字）\n- P91 [GREEN] 17.0（128 字）\n- P92 [GREEN] 24.9（350 字）\n- P93 [GREEN] 19.8（173 字）\n- P94 [GREEN] 17.5（88 字）\n- P95 [GREEN] 3.3（10 字）\n- P96 [GREEN] 19.2（74 字）\n- P97 [GREEN] 15.4（83 字）\n- P98 [GREEN] 24.6（116 字）\n- P99 [GREEN] 13.2（78 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "阶段2_爱尔兰HSA工作场所伤亡统计测量审计_数据准备与外部对照记录_20261231.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_阶段2_爱尔兰HSA工作场所伤亡统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": "字数: 3692\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_阶段2_爱尔兰HSA工作场所伤亡统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段2_爱尔兰HSA工作场所伤亡统计测量审计_数据准备与外部对照记录_20261231.md（4359 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_阶段2_爱尔兰HSA工作场所伤亡统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": "3（287 字）\n- P17 [GREEN] 24.3（150 字）\n- P18 [GREEN] 14.5（252 字）\n- P19 [GREEN] 4.7（14 字）\n- P20 [GREEN] 9.3（28 字）\n- P21 [GREEN] 10.0（41 字）\n- P22 [GREEN] 10.0（41 字）\n- P23 [GREEN] 18.0（39 字）\n- P24 [GREEN] 10.0（41 字）\n- P25 [GREEN] 10.0（45 字）\n- P26 [GREEN] 10.0（41 字）\n- P27 [GREEN] 23.0（54 字）\n- P28 [GREEN] 23.0（56 字）\n- P29 [GREEN] 23.0（54 字）\n- P30 [GREEN] 37.0（129 字）\n- P31 [GREEN] 16.0（81 字）\n- P32 [GREEN] 4.0（12 字）\n- P33 [GREEN] 11.0（97 字）\n- P34 [GREEN] 6.0（186 字）\n- P35 [GREEN] 3.7（11 字）\n- P36 [GREEN] 19.5（101 字）\n- P37 [GREEN] 16.0（231 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "阶段2判定.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_check_阶段2判定.log",
+        "excerpt": "字数: 2619\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\gate_text_阶段2判定.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段2判定.md（3101 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_ireland\\stage2\\logs\\writing_gate_阶段2判定.log",
+        "excerpt": "（76 字）\n- P7 [GREEN] 4.7（14 字）\n- P8 [GREEN] 11.8（178 字）\n- P9 [GREEN] 17.3（269 字）\n- P10 [GREEN] 10.4（185 字）\n- P11 [GREEN] 21.0（179 字）\n- P12 [GREEN] 17.5（172 字）\n- P13 [GREEN] 9.5（138 字）\n- P14 [GREEN] 4.3（13 字）\n- P15 [GREEN] 0.0（12 字）\n- P16 [GREEN] 9.0（154 字）\n- P17 [GREEN] 11.1（144 字）\n- P18 [GREEN] 17.0（146 字）\n- P19 [GREEN] 30.9（84 字）\n- P20 [GREEN] 6.0（106 字）\n- P21 [GREEN] 48.7（241 字）\n- P22 [GREEN] 4.3（13 字）\n- P23 [GREEN] 11.0（67 字）\n- P24 [GREEN] 17.5（102 字）\n- P25 [GREEN] 21.0（87 字）\n- P26 [GREEN] 16.0（117 字）\n- P27 [GREEN] 11.0（70 字）\n\n\n============================================================\n\n\n"
+      }
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,185 @@
+﻿year,sector_code,sector_label,ed_2022_2023,ed_2023_2024,ed_2024_2025,max_minus_min,changed
+2016,A,"Agriculture, forestry and fishing",26,26,26,0,False
+2016,A_agri,Agriculture (sub-row),21,21,21,0,False
+2016,A_forestry,Forestry (sub-row),1,1,1,0,False
+2016,A_fishing,Fishing (sub-row),4,4,4,0,False
+2016,B,Mining and quarrying,1,1,1,0,False
+2016,C,Manufacturing,2,2,2,0,False
+2016,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2016,E,"Water supply, sewerage, waste management and remediation activities",1,1,1,0,False
+2016,F,Construction,10,10,10,0,False
+2016,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2,2,2,0,False
+2016,H,Transportation and storage,1,1,1,0,False
+2016,I,Accommodation and food service activities,0,0,0,0,False
+2016,J,Information and communication,0,0,0,0,False
+2016,K,Financial and insurance activities,0,0,0,0,False
+2016,L,Real estate activities,0,0,0,0,False
+2016,M,"Professional, scientific and technical activities",0,0,0,0,False
+2016,N,Administrative and support service activities,2,2,2,0,False
+2016,O,Public administration and defence; compulsory social security,1,1,1,0,False
+2016,P,Education,0,0,0,0,False
+2016,Q,Human health and social work activities,1,1,1,0,False
+2016,R,"Arts, entertainment and recreation",1,1,1,0,False
+2016,S,Other service activities,0,0,0,0,False
+2016,Total,Total,48,48,48,0,False
+2017,A,"Agriculture, forestry and fishing",27,27,27,0,False
+2017,A_agri,Agriculture (sub-row),25,25,25,0,False
+2017,A_forestry,Forestry (sub-row),0,0,0,0,False
+2017,A_fishing,Fishing (sub-row),2,2,2,0,False
+2017,B,Mining and quarrying,0,0,0,0,False
+2017,C,Manufacturing,0,0,0,0,False
+2017,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2017,E,"Water supply, sewerage, waste management and remediation activities",1,1,1,0,False
+2017,F,Construction,6,6,6,0,False
+2017,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,3,3,3,0,False
+2017,H,Transportation and storage,5,5,5,0,False
+2017,I,Accommodation and food service activities,1,1,1,0,False
+2017,J,Information and communication,0,0,0,0,False
+2017,K,Financial and insurance activities,0,0,0,0,False
+2017,L,Real estate activities,0,0,0,0,False
+2017,M,"Professional, scientific and technical activities",0,0,0,0,False
+2017,N,Administrative and support service activities,0,0,0,0,False
+2017,O,Public administration and defence; compulsory social security,5,5,5,0,False
+2017,P,Education,0,0,0,0,False
+2017,Q,Human health and social work activities,0,0,0,0,False
+2017,R,"Arts, entertainment and recreation",0,0,0,0,False
+2017,S,Other service activities,0,0,0,0,False
+2017,Total,Total,48,48,48,0,False
+2018,A,"Agriculture, forestry and fishing",20,20,20,0,False
+2018,A_agri,Agriculture (sub-row),15,15,15,0,False
+2018,A_forestry,Forestry (sub-row),1,1,1,0,False
+2018,A_fishing,Fishing (sub-row),4,4,4,0,False
+2018,B,Mining and quarrying,0,0,0,0,False
+2018,C,Manufacturing,2,2,2,0,False
+2018,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2018,E,"Water supply, sewerage, waste management and remediation activities",2,2,2,0,False
+2018,F,Construction,5,5,5,0,False
+2018,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2,2,2,0,False
+2018,H,Transportation and storage,8,8,8,0,False
+2018,I,Accommodation and food service activities,0,0,0,0,False
+2018,J,Information and communication,0,0,0,0,False
+2018,K,Financial and insurance activities,0,0,0,0,False
+2018,L,Real estate activities,0,0,0,0,False
+2018,M,"Professional, scientific and technical activities",0,0,0,0,False
+2018,N,Administrative and support service activities,0,0,0,0,False
+2018,O,Public administration and defence; compulsory social security,0,0,0,0,False
+2018,P,Education,0,0,0,0,False
+2018,Q,Human health and social work activities,0,0,0,0,False
+2018,R,"Arts, entertainment and recreation",0,0,0,0,False
+2018,S,Other service activities,0,0,0,0,False
+2018,Total,Total,39,39,39,0,False
+2019,A,"Agriculture, forestry and fishing",23,23,23,0,False
+2019,A_agri,Agriculture (sub-row),20,20,20,0,False
+2019,A_forestry,Forestry (sub-row),0,0,0,0,False
+2019,A_fishing,Fishing (sub-row),3,3,3,0,False
+2019,B,Mining and quarrying,0,0,0,0,False
+2019,C,Manufacturing,2,2,2,0,False
+2019,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2019,E,"Water supply, sewerage, waste management and remediation activities",2,2,2,0,False
+2019,F,Construction,12,12,12,0,False
+2019,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2,2,2,0,False
+2019,H,Transportation and storage,6,6,6,0,False
+2019,I,Accommodation and food service activities,0,0,0,0,False
+2019,J,Information and communication,1,1,1,0,False
+2019,K,Financial and insurance activities,0,0,0,0,False
+2019,L,Real estate activities,0,0,0,0,False
+2019,M,"Professional, scientific and technical activities",0,0,0,0,False
+2019,N,Administrative and support service activities,1,1,1,0,False
+2019,O,Public administration and defence; compulsory social security,0,0,0,0,False
+2019,P,Education,0,0,0,0,False
+2019,Q,Human health and social work activities,0,0,0,0,False
+2019,R,"Arts, entertainment and recreation",0,0,0,0,False
+2019,S,Other service activities,0,0,0,0,False
+2019,Total,Total,49,49,49,0,False
+2020,A,"Agriculture, forestry and fishing",23,23,23,0,False
+2020,A_agri,Agriculture (sub-row),20,20,20,0,False
+2020,A_forestry,Forestry (sub-row),0,0,0,0,False
+2020,A_fishing,Fishing (sub-row),3,3,3,0,False
+2020,B,Mining and quarrying,0,0,0,0,False
+2020,C,Manufacturing,4,4,4,0,False
+2020,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2020,E,"Water supply, sewerage, waste management and remediation activities",1,1,1,0,False
+2020,F,Construction,16,16,16,0,False
+2020,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4,4,4,0,False
+2020,H,Transportation and storage,2,2,2,0,False
+2020,I,Accommodation and food service activities,1,1,1,0,False
+2020,J,Information and communication,0,0,0,0,False
+2020,K,Financial and insurance activities,0,0,0,0,False
+2020,L,Real estate activities,0,0,0,0,False
+2020,M,"Professional, scientific and technical activities",0,0,0,0,False
+2020,N,Administrative and support service activities,0,0,0,0,False
+2020,O,Public administration and defence; compulsory social security,1,1,1,0,False
+2020,P,Education,0,0,0,0,False
+2020,Q,Human health and social work activities,0,0,0,0,False
+2020,R,"Arts, entertainment and recreation",2,2,2,0,False
+2020,S,Other service activities,0,0,0,0,False
+2020,Total,Total,54,54,54,0,False
+2021,A,"Agriculture, forestry and fishing",11,11,11,0,False
+2021,A_agri,Agriculture (sub-row),10,10,10,0,False
+2021,A_forestry,Forestry (sub-row),1,1,1,0,False
+2021,A_fishing,Fishing (sub-row),0,0,0,0,False
+2021,B,Mining and quarrying,0,0,0,0,False
+2021,C,Manufacturing,5,5,5,0,False
+2021,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2021,E,"Water supply, sewerage, waste management and remediation activities",2,2,2,0,False
+2021,F,Construction,10,10,10,0,False
+2021,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2,2,2,0,False
+2021,H,Transportation and storage,6,6,6,0,False
+2021,I,Accommodation and food service activities,0,0,0,0,False
+2021,J,Information and communication,0,0,0,0,False
+2021,K,Financial and insurance activities,0,0,0,0,False
+2021,L,Real estate activities,0,0,0,0,False
+2021,M,"Professional, scientific and technical activities",0,0,0,0,False
+2021,N,Administrative and support service activities,0,0,0,0,False
+2021,O,Public administration and defence; compulsory social security,0,0,0,0,False
+2021,P,Education,1,1,1,0,False
+2021,Q,Human health and social work activities,0,0,0,0,False
+2021,R,"Arts, entertainment and recreation",1,1,1,0,False
+2021,S,Other service activities,0,0,0,0,False
+2021,Total,Total,38,38,38,0,False
+2022,A,"Agriculture, forestry and fishing",14,14,14,0,False
+2022,A_agri,Agriculture (sub-row),14,14,14,0,False
+2022,A_forestry,Forestry (sub-row),0,0,0,0,False
+2022,A_fishing,Fishing (sub-row),0,0,0,0,False
+2022,B,Mining and quarrying,0,0,0,0,False
+2022,C,Manufacturing,0,0,0,0,False
+2022,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2022,E,"Water supply, sewerage, waste management and remediation activities",1,1,1,0,False
+2022,F,Construction,7,7,7,0,False
+2022,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,11,11,11,0,False
+2022,H,Transportation and storage,1,1,1,0,False
+2022,I,Accommodation and food service activities,1,1,1,0,False
+2022,J,Information and communication,0,0,0,0,False
+2022,K,Financial and insurance activities,0,0,0,0,False
+2022,L,Real estate activities,0,0,0,0,False
+2022,M,"Professional, scientific and technical activities",0,0,0,0,False
+2022,N,Administrative and support service activities,0,0,0,0,False
+2022,O,Public administration and defence; compulsory social security,2,2,2,0,False
+2022,P,Education,1,1,1,0,False
+2022,Q,Human health and social work activities,0,0,0,0,False
+2022,R,"Arts, entertainment and recreation",0,0,0,0,False
+2022,S,Other service activities,0,0,0,0,False
+2022,Total,Total,38,38,38,0,False
+2023,A,"Agriculture, forestry and fishing",20,20,20,0,False
+2023,A_agri,Agriculture (sub-row),16,16,16,0,False
+2023,A_forestry,Forestry (sub-row),1,1,1,0,False
+2023,A_fishing,Fishing (sub-row),3,3,3,0,False
+2023,B,Mining and quarrying,0,0,0,0,False
+2023,C,Manufacturing,1,1,1,0,False
+2023,D,"Electricity; gas, steam and air conditioning supply",0,0,0,0,False
+2023,E,"Water supply, sewerage, waste management and remediation activities",2,2,2,0,False
+2023,F,Construction,10,10,11,1,True
+2023,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2,2,2,0,False
+2023,H,Transportation and storage,2,2,2,0,False
+2023,I,Accommodation and food service activities,0,0,0,0,False
+2023,J,Information and communication,1,1,1,0,False
+2023,K,Financial and insurance activities,0,0,0,0,False
+2023,L,Real estate activities,0,0,0,0,False
+2023,M,"Professional, scientific and technical activities",0,0,0,0,False
+2023,N,Administrative and support service activities,3,3,3,0,False
+2023,O,Public administration and defence; compulsory social security,0,0,0,0,False
+2023,P,Education,0,0,0,0,False
+2023,Q,Human health and social work activities,2,2,2,0,False
+2023,R,"Arts, entertainment and recreation",0,0,0,0,False
+2023,S,Other service activities,0,0,0,0,False
+2023,Total,Total,43,43,44,1,True

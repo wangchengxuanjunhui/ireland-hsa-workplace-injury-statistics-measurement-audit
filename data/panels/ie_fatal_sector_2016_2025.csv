@@ -1,0 +1,24 @@
+﻿sector_code,sector_label,is_subrow,y2016,y2017,y2018,y2019,y2020,y2021,y2022,y2023,y2024,y2025,total_2016_2025
+A,"Agriculture, forestry and fishing",False,26,27,20,23,23,11,14,20,12,27,203
+A_agri,Agriculture (sub-row),True,21,25,15,20,20,10,14,16,12,24,177
+A_forestry,Forestry (sub-row),True,1,0,1,0,0,1,0,1,0,0,4
+A_fishing,Fishing (sub-row),True,4,2,4,3,3,0,0,3,0,3,22
+B,Mining and quarrying,False,1,0,0,0,0,0,0,0,1,1,3
+C,Manufacturing,False,2,0,2,2,4,5,0,1,0,5,21
+D,"Electricity; gas, steam and air conditioning supply",False,0,0,0,0,0,0,0,0,0,0,0
+E,"Water supply, sewerage, waste management and remediation activities",False,1,1,2,2,1,2,1,2,6,2,20
+F,Construction,False,10,6,5,12,16,10,7,11,5,11,93
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,False,2,3,2,2,4,2,11,2,5,2,35
+H,Transportation and storage,False,1,5,8,6,2,6,1,2,3,5,39
+I,Accommodation and food service activities,False,0,1,0,0,1,0,1,0,2,1,6
+J,Information and communication,False,0,0,0,1,0,0,0,1,0,0,2
+K,Financial and insurance activities,False,0,0,0,0,0,0,0,0,0,0,0
+L,Real estate activities,False,0,0,0,0,0,0,0,0,0,0,0
+M,"Professional, scientific and technical activities",False,0,0,0,0,0,0,0,0,0,0,0
+N,Administrative and support service activities,False,2,0,0,1,0,0,0,3,2,2,10
+O,Public administration and defence; compulsory social security,False,1,5,0,0,1,0,2,0,0,1,10
+P,Education,False,0,0,0,0,0,1,1,0,0,0,2
+Q,Human health and social work activities,False,1,0,0,0,0,0,0,2,0,3,6
+R,"Arts, entertainment and recreation",False,1,0,0,0,2,1,0,0,0,3,7
+S,Other service activities,False,0,0,0,0,0,0,0,0,0,0,0
+Total,Total,False,48,48,39,49,54,38,38,44,36,63,457

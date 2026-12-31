@@ -1,0 +1,1932 @@
+{
+  "checks": [
+    {
+      "check": "sector_sum_eq_total_2014",
+      "computed": 55,
+      "published": 55,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2015",
+      "computed": 56,
+      "published": 56,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2016",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2017",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2018",
+      "computed": 39,
+      "published": 39,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2019",
+      "computed": 49,
+      "published": 49,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2020",
+      "computed": 54,
+      "published": 54,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2021",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2022",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2023",
+      "computed": 43,
+      "published": 43,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_A",
+      "computed": 221,
+      "published": 221,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_A_agri",
+      "computed": 191,
+      "published": 191,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_A_forestry",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_A_fishing",
+      "computed": 25,
+      "published": 25,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_B",
+      "computed": 3,
+      "published": 3,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_C",
+      "computed": 22,
+      "published": 22,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_D",
+      "computed": 1,
+      "published": 1,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_E",
+      "computed": 15,
+      "published": 15,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_F",
+      "computed": 93,
+      "published": 93,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_G",
+      "computed": 36,
+      "published": 36,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_H",
+      "computed": 37,
+      "published": 37,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_I",
+      "computed": 3,
+      "published": 3,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_J",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_K",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_L",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_M",
+      "computed": 1,
+      "published": 1,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_N",
+      "computed": 8,
+      "published": 8,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_O",
+      "computed": 13,
+      "published": 13,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_P",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_Q",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_R",
+      "computed": 6,
+      "published": 6,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_S",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "row_year_sum_Total",
+      "computed": 468,
+      "published": 468,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2014",
+      "computed": 33,
+      "published": 33,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2015",
+      "computed": 24,
+      "published": 24,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2016",
+      "computed": 26,
+      "published": 26,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2017",
+      "computed": 27,
+      "published": 27,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2018",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2019",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2020",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2021",
+      "computed": 11,
+      "published": 11,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2022",
+      "computed": 14,
+      "published": 14,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "A_eq_subrows_2023",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2022-2023"
+    },
+    {
+      "check": "sector_sum_eq_total_2015",
+      "computed": 56,
+      "published": 56,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2016",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2017",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2018",
+      "computed": 39,
+      "published": 39,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2019",
+      "computed": 49,
+      "published": 49,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2020",
+      "computed": 54,
+      "published": 54,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2021",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2022",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2023",
+      "computed": 43,
+      "published": 43,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2024",
+      "computed": 36,
+      "published": 36,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_A",
+      "computed": 200,
+      "published": 200,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_A_agri",
+      "computed": 171,
+      "published": 171,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_A_forestry",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_A_fishing",
+      "computed": 24,
+      "published": 24,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_B",
+      "computed": 4,
+      "published": 4,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_C",
+      "computed": 19,
+      "published": 19,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_D",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_E",
+      "computed": 21,
+      "published": 21,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_F",
+      "computed": 92,
+      "published": 92,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_G",
+      "computed": 36,
+      "published": 36,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_H",
+      "computed": 37,
+      "published": 37,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_I",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_J",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_K",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_L",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_M",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_N",
+      "computed": 8,
+      "published": 8,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_O",
+      "computed": 13,
+      "published": 13,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_P",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_Q",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_R",
+      "computed": 5,
+      "published": 5,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_S",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "row_year_sum_Total",
+      "computed": 449,
+      "published": 449,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2015",
+      "computed": 24,
+      "published": 24,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2016",
+      "computed": 26,
+      "published": 26,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2017",
+      "computed": 27,
+      "published": 27,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2018",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2019",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2020",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2021",
+      "computed": 11,
+      "published": 11,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2022",
+      "computed": 14,
+      "published": 14,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2023",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "A_eq_subrows_2024",
+      "computed": 12,
+      "published": 12,
+      "pass": true,
+      "edition": "2023-2024"
+    },
+    {
+      "check": "sector_sum_eq_total_2016",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2017",
+      "computed": 48,
+      "published": 48,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2018",
+      "computed": 39,
+      "published": 39,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2019",
+      "computed": 49,
+      "published": 49,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2020",
+      "computed": 54,
+      "published": 54,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2021",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2022",
+      "computed": 38,
+      "published": 38,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2023",
+      "computed": 44,
+      "published": 44,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2024",
+      "computed": 36,
+      "published": 36,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "sector_sum_eq_total_2025",
+      "computed": 63,
+      "published": 63,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_A",
+      "computed": 203,
+      "published": 203,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_A_agri",
+      "computed": 177,
+      "published": 177,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_A_forestry",
+      "computed": 4,
+      "published": 4,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_A_fishing",
+      "computed": 22,
+      "published": 22,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_B",
+      "computed": 3,
+      "published": 3,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_C",
+      "computed": 21,
+      "published": 21,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_D",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_E",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_F",
+      "computed": 93,
+      "published": 93,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_G",
+      "computed": 35,
+      "published": 35,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_H",
+      "computed": 39,
+      "published": 39,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_I",
+      "computed": 6,
+      "published": 6,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_J",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_K",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_L",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_M",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_N",
+      "computed": 10,
+      "published": 10,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_O",
+      "computed": 10,
+      "published": 10,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_P",
+      "computed": 2,
+      "published": 2,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_Q",
+      "computed": 6,
+      "published": 6,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_R",
+      "computed": 7,
+      "published": 7,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_S",
+      "computed": 0,
+      "published": 0,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "row_year_sum_Total",
+      "computed": 457,
+      "published": 457,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2016",
+      "computed": 26,
+      "published": 26,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2017",
+      "computed": 27,
+      "published": 27,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2018",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2019",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2020",
+      "computed": 23,
+      "published": 23,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2021",
+      "computed": 11,
+      "published": 11,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2022",
+      "computed": 14,
+      "published": 14,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2023",
+      "computed": 20,
+      "published": 20,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2024",
+      "computed": 12,
+      "published": 12,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "A_eq_subrows_2025",
+      "computed": 27,
+      "published": 27,
+      "pass": true,
+      "edition": "2024-2025"
+    },
+    {
+      "check": "headline_phrase_fatal_2018-2019_2019",
+      "pass": true,
+      "detail": "47 fatal work-related accidents in 2019"
+    },
+    {
+      "check": "headline_phrase_fatal_2018-2019_2018",
+      "pass": true,
+      "detail": "39 fatal accidents in 2018"
+    },
+    {
+      "check": "headline_phrase_fatal_2019-2020_2020",
+      "pass": true,
+      "detail": "53 fatal work-related incidents in Ireland in 2020"
+    },
+    {
+      "check": "headline_phrase_fatal_2019-2020_2019",
+      "pass": true,
+      "detail": "47 fatal incidents in 2019"
+    },
+    {
+      "check": "headline_phrase_fatal_2020-2021_2021",
+      "pass": true,
+      "detail": "There were 38 work-related fatal incidents in 2021"
+    },
+    {
+      "check": "headline_phrase_fatal_2020-2021_2020_rev",
+      "pass": true,
+      "detail": "reported as 53 in the 2019-2020 Annual Review of Workplace Injury, Illness and Fatality Statistics, but late reporting of an additional incident has brought this to 54"
+    },
+    {
+      "check": "headline_phrase_fatal_2021-2022_2022",
+      "pass": true,
+      "detail": "28 work-related fatal incidents in 2022"
+    },
+    {
+      "check": "headline_phrase_fatal_2021-2022_2021",
+      "pass": true,
+      "detail": "with 38 fatal incidents occurring that year"
+    },
+    {
+      "check": "headline_phrase_fatal_2022-2023_2023",
+      "pass": true,
+      "detail": "43 fatal work-related incidents in Ireland in 2023"
+    },
+    {
+      "check": "headline_phrase_fatal_2022-2023_2022",
+      "pass": true,
+      "detail": "figure of 38 fatal accidents recorded in 2022"
+    },
+    {
+      "check": "headline_phrase_fatal_2023-2024_2024",
+      "pass": true,
+      "detail": "36 fatal work-related incidents in Ireland in 2024"
+    },
+    {
+      "check": "headline_phrase_fatal_2023-2024_2023",
+      "pass": true,
+      "detail": "figure of 43 fatal accidents recorded in 2023"
+    },
+    {
+      "check": "headline_phrase_fatal_2024-2025_2025",
+      "pass": true,
+      "detail": "63 fatal work-related incidents in Ireland in 2025"
+    },
+    {
+      "check": "headline_phrase_fatal_2024-2025_2024",
+      "pass": true,
+      "detail": "figure of 36 fatal incidents recorded in 2024"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2018-2019_2019",
+      "pass": true,
+      "detail": "In 2019, 9,335 non-fatal injuries were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2019-2020_2020",
+      "pass": true,
+      "detail": "In 2020, 7,417 non-fatal incidents were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2020-2021_2021",
+      "pass": true,
+      "detail": "There were 8,279 non-fatal incidents reported in 2021"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2021-2022_2022",
+      "pass": true,
+      "detail": "In 2022, 9,070 non-fatal injuries were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2021-2022_2021_rev",
+      "pass": true,
+      "detail": "reported as 8,279 in the 2020-2021 Annual Review of Workplace Injury, Illness and Fatality Statistics, but some late reporting of additional incidents has brought this to 8,371"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2022-2023_2023",
+      "pass": true,
+      "detail": "In 2023, 10,096 non-fatal injuries were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2022-2023_2022_rev",
+      "pass": true,
+      "detail": "reported as 9,070 in the 2021-2022 Annual Review of Workplace Injury, Illness and Fatality Statistics but some late reporting of additional incidents has brought this to 9,092"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2023-2024_2024",
+      "pass": true,
+      "detail": "In 2024, 10,441 non-fatal incidents were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2023-2024_2023_rev",
+      "pass": true,
+      "detail": "reported as 10,096 in the 2022-2023 Annual Review of Workplace Injury, Illness and Fatality Statistics but some late reporting of additional incidents has brought this to 10,113"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2024-2025_2025",
+      "pass": true,
+      "detail": "11,086 non-fatal injuries were reported to the Authority"
+    },
+    {
+      "check": "headline_phrase_nonfatal_2024-2025_2024_rev",
+      "pass": true,
+      "detail": "reported as 10,441 in the 2023-2024 Annual Review of Workplace Injuries, Illnesses and Fatalities but re-classification of a number of incidents has brought this to 10,437"
+    },
+    {
+      "check": "t33_latest_total_2025_63",
+      "pass": true
+    },
+    {
+      "check": "t33_latest_total_2024_36",
+      "pass": true
+    },
+    {
+      "check": "t34_2025_total_63",
+      "pass": true,
+      "row": {
+        "sector": "Total",
+        "employee": 30,
+        "self_employed": 25,
+        "family_worker": 1,
+        "worker_total": 56,
+        "worker_rate_per_100k": 2.0,
+        "non_worker": 7,
+        "total": 63,
+        "fatality_rate_per_100k": 2.2
+      }
+    },
+    {
+      "check": "t34_2025_worker_56",
+      "pass": true
+    },
+    {
+      "check": "t34_2025_nonworker_7",
+      "pass": true
+    },
+    {
+      "check": "t34_2025_sector_total_sum_63",
+      "pass": true,
+      "val": 63
+    },
+    {
+      "check": "t34_2025_status_identity",
+      "pass": true
+    },
+    {
+      "check": "t34_2024_total_36",
+      "pass": true,
+      "row": {
+        "sector": "Total",
+        "employee": 11,
+        "self_employed": 18,
+        "family_worker": 0,
+        "trainee": 0,
+        "worker_total": 29,
+        "worker_rate_per_100k": 1.1,
+        "non_worker": 7,
+        "total": 36,
+        "fatality_rate_per_100k": 1.3
+      }
+    },
+    {
+      "check": "t34_2024_worker_29",
+      "pass": true
+    },
+    {
+      "check": "t34_2024_sector_total_sum_36",
+      "pass": true,
+      "val": 36
+    },
+    {
+      "check": "t34_2024_status_identity",
+      "pass": true
+    },
+    {
+      "check": "t35_2025_total_63",
+      "pass": true,
+      "val": 63
+    },
+    {
+      "check": "t35_2025_age_totals_63",
+      "pass": true,
+      "row": {
+        "pct": [
+          2.0,
+          5.0,
+          2.0,
+          8.0,
+          24.0,
+          27.0,
+          33.0,
+          100.0
+        ],
+        "counts": [
+          1,
+          3,
+          1,
+          5,
+          15,
+          17,
+          21,
+          63
+        ]
+      }
+    },
+    {
+      "check": "t35_2025_row_sums_eq_total",
+      "pass": true
+    },
+    {
+      "check": "t36_2025_allworkers_printed_2_2",
+      "pass": true,
+      "val": 2.2
+    },
+    {
+      "check": "t37_2025_total_63",
+      "pass": true,
+      "val": [
+        1,
+        1,
+        15,
+        10,
+        1,
+        4,
+        14,
+        13,
+        1,
+        3,
+        63
+      ]
+    },
+    {
+      "check": "t37_2025_row_sums_eq_total",
+      "pass": true
+    },
+    {
+      "check": "t111_2025_total_11086",
+      "pass": true,
+      "row": {
+        "sector_code": "Total",
+        "sector_label": "Total",
+        "raw_label": "Total",
+        "worker": 10664,
+        "worker_pct": 96.0,
+        "non_worker": 422,
+        "non_worker_pct": 4.0,
+        "total": 11086,
+        "total_pct": 100.0
+      }
+    },
+    {
+      "check": "t111_2025_worker_10664",
+      "pass": true
+    },
+    {
+      "check": "t111_2025_nonworker_422",
+      "pass": true
+    },
+    {
+      "check": "t111_2025_sector_total_sum_11086",
+      "pass": true,
+      "val": 11086
+    },
+    {
+      "check": "t111_2025_worker_nonworker_eq_total",
+      "pass": true
+    },
+    {
+      "check": "t112_2025_total_11086",
+      "pass": true,
+      "rows": [
+        {
+          "employment_status": "Employee",
+          "count": 10391,
+          "pct": 94.0
+        },
+        {
+          "employment_status": "Non-worker",
+          "count": 422,
+          "pct": 4.0
+        },
+        {
+          "employment_status": "Employmentstatus unknown",
+          "count": 105,
+          "pct": 1.0
+        },
+        {
+          "employment_status": "Self -employed",
+          "count": 100,
+          "pct": 1.0
+        },
+        {
+          "employment_status": "Trainee",
+          "count": 65,
+          "pct": 1.0
+        },
+        {
+          "employment_status": "Familyworker",
+          "count": 3,
+          "pct": 0.0
+        },
+        {
+          "employment_status": "Total",
+          "count": 11086,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "check": "t111_2024_total_10441",
+      "pass": true,
+      "row": {
+        "sector_code": "Total",
+        "sector_label": "Total",
+        "raw_label": "Total",
+        "worker": 10055,
+        "worker_pct": 96.0,
+        "non_worker": 386,
+        "non_worker_pct": 4.0,
+        "total": 10441,
+        "total_pct": null
+      }
+    },
+    {
+      "check": "t111_2024_sector_total_sum_10441",
+      "pass": true
+    },
+    {
+      "check": "t112_2024_total_10441",
+      "pass": true
+    },
+    {
+      "check": "headline_phrases_all_found",
+      "pass": true,
+      "n": 25,
+      "missing": []
+    },
+    {
+      "check": "press_as_of_02_01_2026",
+      "pass": true,
+      "as_of": "02/01/2026"
+    },
+    {
+      "check": "press_date_monday_5_jan_2026",
+      "pass": true
+    },
+    {
+      "check": "press_nace_top_sum_58",
+      "pass": true,
+      "val": 58
+    },
+    {
+      "check": "press_total_row_58",
+      "pass": true
+    },
+    {
+      "check": "press_cause_sum_58",
+      "pass": true
+    },
+    {
+      "check": "press_age_sum_58",
+      "pass": true
+    },
+    {
+      "check": "press_county_sum_56",
+      "pass": true,
+      "val": 56
+    },
+    {
+      "check": "press_county_24_rows",
+      "pass": true,
+      "n": 24
+    },
+    {
+      "check": "qlf_2024_mean_2757400",
+      "pass": true,
+      "val": 2757.4
+    },
+    {
+      "check": "qlf_2024_q4_2776400",
+      "pass": true,
+      "val": 2776.4
+    },
+    {
+      "check": "qlf_2025_mean_2817625",
+      "pass": true,
+      "val": 2817.625
+    },
+    {
+      "check": "qlf_2024q4_yoy_2_586pct",
+      "pass": true,
+      "val": 2.586
+    },
+    {
+      "check": "t32_merged_9_years",
+      "pass": true,
+      "n": 9
+    },
+    {
+      "check": "t32_2024_2025_7_years",
+      "pass": true
+    },
+    {
+      "check": "t32_internal_checks",
+      "pass": true,
+      "n": 91,
+      "n_fail": 13
+    },
+    {
+      "check": "t32_2022_total_typo_1_264_000_corrected_in_2024_2025",
+      "pass": true,
+      "old": 1264000,
+      "new": 126400
+    },
+    {
+      "check": "eurostat_fatal_2024_29",
+      "pass": true,
+      "val": {
+        "NR": 29,
+        "RT_INC": 1.06
+      }
+    },
+    {
+      "check": "eurostat_nonfatal_2024_22029",
+      "pass": true,
+      "val": {
+        "NR": 22029,
+        "RT_INC": 804.4
+      }
+    },
+    {
+      "check": "t36_allworkers_2025_matches_table34_total_2_2_not_worker_2_0",
+      "pass": true,
+      "table36": 2.2,
+      "table34_worker_rate": 2.0,
+      "table34_total_rate": 2.2,
+      "mean_2025": 2817.625,
+      "recomputed_worker": 1.987,
+      "recomputed_total": 2.236
+    }
+  ],
+  "n": 200,
+  "n_pass": 200,
+  "n_fail": 0,
+  "failures": [],
+  "cso_internal_failures": [
+    {
+      "year": "2018",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 46300,
+      "components_sum": 69600,
+      "diff": -23300,
+      "pass": false
+    },
+    {
+      "year": "2018",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 61000,
+      "components_sum": 62000,
+      "diff": -1000,
+      "pass": false
+    },
+    {
+      "year": "2019",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 27200,
+      "components_sum": 27400,
+      "diff": -200,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 44400,
+      "components_sum": 40500,
+      "diff": 3900,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "total_injury_or_illness_eq_injury_plus_illness",
+      "published": 102800,
+      "components_sum": 148500,
+      "diff": -45700,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "injury_4plus_rate",
+      "published": 7.0,
+      "count": 16100,
+      "employment": 2277550,
+      "recomputed_rate": 7.069,
+      "diff": 0.069,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "illness_total_rate",
+      "published": 25.6,
+      "count": 104100,
+      "employment": 2277550,
+      "recomputed_rate": 45.707,
+      "diff": 20.107,
+      "pass": false
+    },
+    {
+      "year": "2021",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 84900,
+      "components_sum": 80000,
+      "diff": 4900,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 43100,
+      "components_sum": 43000,
+      "diff": 100,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 83300,
+      "components_sum": 83200,
+      "diff": 100,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "illness_0_3_rate",
+      "published": 12.4,
+      "count": 26700,
+      "employment": 2594975,
+      "recomputed_rate": 10.2891,
+      "diff": -2.1109,
+      "pass": false
+    },
+    {
+      "year": "2024",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 37300,
+      "components_sum": 36200,
+      "diff": 1100,
+      "pass": false
+    },
+    {
+      "year": "2024",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 69900,
+      "components_sum": 70000,
+      "diff": -100,
+      "pass": false
+    }
+  ],
+  "headline_phrase_checks": [
+    {
+      "kind": "fatal",
+      "edition": "2018-2019",
+      "key": "2019",
+      "phrase": "47 fatal work-related accidents in 2019",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2018-2019",
+      "key": "2018",
+      "phrase": "39 fatal accidents in 2018",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2019-2020",
+      "key": "2020",
+      "phrase": "53 fatal work-related incidents in Ireland in 2020",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2019-2020",
+      "key": "2019",
+      "phrase": "47 fatal incidents in 2019",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2020-2021",
+      "key": "2021",
+      "phrase": "There were 38 work-related fatal incidents in 2021",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2020-2021",
+      "key": "2020_rev",
+      "phrase": "reported as 53 in the 2019-2020 Annual Review of Workplace Injury, Illness and Fatality Statistics, but late reporting of an additional incident has brought this to 54",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2021-2022",
+      "key": "2022",
+      "phrase": "28 work-related fatal incidents in 2022",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2021-2022",
+      "key": "2021",
+      "phrase": "with 38 fatal incidents occurring that year",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2022-2023",
+      "key": "2023",
+      "phrase": "43 fatal work-related incidents in Ireland in 2023",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2022-2023",
+      "key": "2022",
+      "phrase": "figure of 38 fatal accidents recorded in 2022",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2023-2024",
+      "key": "2024",
+      "phrase": "36 fatal work-related incidents in Ireland in 2024",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2023-2024",
+      "key": "2023",
+      "phrase": "figure of 43 fatal accidents recorded in 2023",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2024-2025",
+      "key": "2025",
+      "phrase": "63 fatal work-related incidents in Ireland in 2025",
+      "found": true
+    },
+    {
+      "kind": "fatal",
+      "edition": "2024-2025",
+      "key": "2024",
+      "phrase": "figure of 36 fatal incidents recorded in 2024",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2018-2019",
+      "key": "2019",
+      "phrase": "In 2019, 9,335 non-fatal injuries were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2019-2020",
+      "key": "2020",
+      "phrase": "In 2020, 7,417 non-fatal incidents were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2020-2021",
+      "key": "2021",
+      "phrase": "There were 8,279 non-fatal incidents reported in 2021",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2021-2022",
+      "key": "2022",
+      "phrase": "In 2022, 9,070 non-fatal injuries were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2021-2022",
+      "key": "2021_rev",
+      "phrase": "reported as 8,279 in the 2020-2021 Annual Review of Workplace Injury, Illness and Fatality Statistics, but some late reporting of additional incidents has brought this to 8,371",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2022-2023",
+      "key": "2023",
+      "phrase": "In 2023, 10,096 non-fatal injuries were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2022-2023",
+      "key": "2022_rev",
+      "phrase": "reported as 9,070 in the 2021-2022 Annual Review of Workplace Injury, Illness and Fatality Statistics but some late reporting of additional incidents has brought this to 9,092",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2023-2024",
+      "key": "2024",
+      "phrase": "In 2024, 10,441 non-fatal incidents were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2023-2024",
+      "key": "2023_rev",
+      "phrase": "reported as 10,096 in the 2022-2023 Annual Review of Workplace Injury, Illness and Fatality Statistics but some late reporting of additional incidents has brought this to 10,113",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2024-2025",
+      "key": "2025",
+      "phrase": "11,086 non-fatal injuries were reported to the Authority",
+      "found": true
+    },
+    {
+      "kind": "nonfatal",
+      "edition": "2024-2025",
+      "key": "2024_rev",
+      "phrase": "reported as 10,441 in the 2023-2024 Annual Review of Workplace Injuries, Illnesses and Fatalities but re-classification of a number of incidents has brought this to 10,437",
+      "found": true
+    }
+  ],
+  "t33_checks_counts": {
+    "2022-2023": {
+      "n": 43,
+      "fail": []
+    },
+    "2023-2024": {
+      "n": 43,
+      "fail": []
+    },
+    "2024-2025": {
+      "n": 43,
+      "fail": []
+    }
+  },
+  "cso_revisions_changed": [
+    {
+      "year": "2018",
+      "measure": "illness_0_3",
+      "ed_2022_2023": 31200,
+      "ed_2023_2024": 31200,
+      "ed_2024_2025": 32200,
+      "changed": true
+    },
+    {
+      "year": "2018",
+      "measure": "illness_0_3_rate",
+      "ed_2022_2023": 13.8,
+      "ed_2023_2024": 13.8,
+      "ed_2024_2025": 14.2,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_total",
+      "ed_2022_2023": 44600,
+      "ed_2023_2024": 44600,
+      "ed_2024_2025": 61000,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_0_3",
+      "ed_2022_2023": 23800,
+      "ed_2023_2024": 23800,
+      "ed_2024_2025": 31200,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_4plus",
+      "ed_2022_2023": 20800,
+      "ed_2023_2024": 20800,
+      "ed_2024_2025": 29800,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "total_injury_or_illness",
+      "ed_2022_2023": 71800,
+      "ed_2023_2024": 71800,
+      "ed_2024_2025": 88200,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "total_4plus",
+      "ed_2022_2023": 32900,
+      "ed_2023_2024": 32900,
+      "ed_2024_2025": 41900,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_total_rate",
+      "ed_2022_2023": 19.1,
+      "ed_2023_2024": 19.1,
+      "ed_2024_2025": 26.1,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_0_3_rate",
+      "ed_2022_2023": 10.2,
+      "ed_2023_2024": 10.2,
+      "ed_2024_2025": 13.4,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "illness_4plus_rate",
+      "ed_2022_2023": 8.9,
+      "ed_2023_2024": 8.9,
+      "ed_2024_2025": 12.8,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "total_injury_or_illness_rate",
+      "ed_2022_2023": 30.7,
+      "ed_2023_2024": 30.7,
+      "ed_2024_2025": 37.8,
+      "changed": true
+    },
+    {
+      "year": "2019",
+      "measure": "total_4plus_rate",
+      "ed_2022_2023": 14.1,
+      "ed_2023_2024": 14.1,
+      "ed_2024_2025": 17.9,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_total",
+      "ed_2022_2023": 27800,
+      "ed_2023_2024": 27800,
+      "ed_2024_2025": 44400,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_0_3",
+      "ed_2022_2023": 16600,
+      "ed_2023_2024": 16600,
+      "ed_2024_2025": 24400,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_4plus",
+      "ed_2022_2023": 11300,
+      "ed_2023_2024": 11300,
+      "ed_2024_2025": 16100,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_total",
+      "ed_2022_2023": 57300,
+      "ed_2023_2024": 57300,
+      "ed_2024_2025": 104100,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_0_3",
+      "ed_2022_2023": 27300,
+      "ed_2023_2024": 27300,
+      "ed_2024_2025": 55000,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_4plus",
+      "ed_2022_2023": 30000,
+      "ed_2023_2024": 30000,
+      "ed_2024_2025": 49100,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "total_injury_or_illness",
+      "ed_2022_2023": 85100,
+      "ed_2023_2024": 85100,
+      "ed_2024_2025": 102800,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "total_4plus",
+      "ed_2022_2023": 41300,
+      "ed_2023_2024": 41300,
+      "ed_2024_2025": 65200,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_total_rate",
+      "ed_2022_2023": 12.2,
+      "ed_2023_2024": 12.2,
+      "ed_2024_2025": 19.5,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_0_3_rate",
+      "ed_2022_2023": 7.3,
+      "ed_2023_2024": 7.3,
+      "ed_2024_2025": 10.7,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "injury_4plus_rate",
+      "ed_2022_2023": 5.0,
+      "ed_2023_2024": 5.0,
+      "ed_2024_2025": 7.0,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_total_rate",
+      "ed_2022_2023": 25.2,
+      "ed_2023_2024": 25.2,
+      "ed_2024_2025": 25.6,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_0_3_rate",
+      "ed_2022_2023": 12.0,
+      "ed_2023_2024": 12.0,
+      "ed_2024_2025": 24.1,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "illness_4plus_rate",
+      "ed_2022_2023": 13.2,
+      "ed_2023_2024": 13.2,
+      "ed_2024_2025": 21.6,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "total_injury_or_illness_rate",
+      "ed_2022_2023": 37.4,
+      "ed_2023_2024": 37.4,
+      "ed_2024_2025": 45.1,
+      "changed": true
+    },
+    {
+      "year": "2020",
+      "measure": "total_4plus_rate",
+      "ed_2022_2023": 18.1,
+      "ed_2023_2024": 18.1,
+      "ed_2024_2025": 28.6,
+      "changed": true
+    },
+    {
+      "year": "2021",
+      "measure": "illness_0_3",
+      "ed_2022_2023": 32200,
+      "ed_2023_2024": 32200,
+      "ed_2024_2025": 27300,
+      "changed": true
+    },
+    {
+      "year": "2021",
+      "measure": "illness_0_3_rate",
+      "ed_2022_2023": 13.3,
+      "ed_2023_2024": 13.3,
+      "ed_2024_2025": 11.2,
+      "changed": true
+    },
+    {
+      "year": "2022",
+      "measure": "total_injury_or_illness",
+      "ed_2022_2023": 1264000,
+      "ed_2023_2024": 1264000,
+      "ed_2024_2025": 126400,
+      "changed": true
+    },
+    {
+      "year": "2022",
+      "measure": "illness_0_3_rate",
+      "ed_2022_2023": 10.3,
+      "ed_2023_2024": 10.3,
+      "ed_2024_2025": 12.4,
+      "changed": true
+    }
+  ]
+}

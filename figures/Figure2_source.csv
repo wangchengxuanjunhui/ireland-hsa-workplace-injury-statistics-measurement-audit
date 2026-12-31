@@ -1,0 +1,23 @@
+figure,panel,series,category,value,share_pct,rate_per_1000,ratio_to_hsa,note
+Figure2,A,Fatal deaths by NACE section 2025,"Agriculture, forestry, fishing",27,42.86,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Construction,11,17.46,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Manufacturing,5,7.94,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Transportation and storage,5,7.94,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,"Arts, entertainment and recreation",3,4.76,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Human health and social work,3,4.76,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Administrative and support,2,3.17,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,"Water supply, waste management",2,3.17,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Wholesale and retail trade,2,3.17,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Accommodation and food service,1,1.59,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Mining and quarrying,1,1.59,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,"Public administration, defence",1,1.59,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Education,0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,"Electricity, gas, steam",0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Financial and insurance,0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Information and communication,0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Other services,0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,"Professional, scientific",0,0.00,,,2024-2025 edition Table 3.3
+Figure2,A,Fatal deaths by NACE section 2025,Real estate,0,0.00,,,2024-2025 edition Table 3.3
+Figure2,B,Non-fatal injuries 2024,HSA reported injuries,10437,,3.79,1.00,HSA 2024-2025 edition Table 1.1; CSO Table 3.2; Eurostat hsw_n2_01
+Figure2,B,Non-fatal injuries 2024,CSO LFS 4+ days,18100,,6.60,1.73,HSA 2024-2025 edition Table 1.1; CSO Table 3.2; Eurostat hsw_n2_01
+Figure2,B,Non-fatal injuries 2024,Eurostat ESAW,22029,,8.04,2.11,HSA 2024-2025 edition Table 1.1; CSO Table 3.2; Eurostat hsw_n2_01

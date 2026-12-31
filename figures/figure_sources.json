@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-31",
+  "script": "_src\\round030_ireland\\stage3\\make_figures_ie.py",
+  "script_sha256": "295d0c6bdc71d359f1ffd0455e1ee12cc3d788223970f298ee74fb1c1c86e8aa",
+  "input_panels": {
+    "ie_fatal_sector_2016_2025.csv": {
+      "bytes": 1673,
+      "sha256": "900f00062e2ead0b051f67eec747a9bd5a0f0b5e175dd091808c5a375999e254"
+    },
+    "ie_fatal_2025_by_sector_status.csv": {
+      "bytes": 786,
+      "sha256": "ee40ac3f62983033d9c40788356b7c23a2156ddb91b287d05e4e053fc5da8737"
+    },
+    "ie_fatal_2024_by_sector_status.csv": {
+      "bytes": 604,
+      "sha256": "2d5ce79f2bbcd9bcd1e8a100bc66ff1134af975503c519c31e8e6e54ba9d9558"
+    },
+    "ie_fatal_annual_revisions.csv": {
+      "bytes": 1215,
+      "sha256": "bf49da434823b965824d90b23a5223a2cb005cd47353f1213457734d3104280c"
+    },
+    "ie_prelim_2025_rate_series.csv": {
+      "bytes": 123,
+      "sha256": "eb970723246a3105a0e9bf833c7e172a8473277e4dc2629978cdc4eeb8e1f5ae"
+    },
+    "ie_prelim_2025_nace.csv": {
+      "bytes": 677,
+      "sha256": "77d5419a2c14e61ab81a863a02cf7219374711f2e3dac7e27304f7cb21a9ebc6"
+    },
+    "ie_cso_table32_2016_2024.csv": {
+      "bytes": 1556,
+      "sha256": "141838ca9d48b53d21a5abccd1dbe9d887c1ab065490160ddd83d617e25130d6"
+    },
+    "ie_eurostat_nonfatal_2010_2024.csv": {
+      "bytes": 329,
+      "sha256": "6fb818fb82ca00bef4f6af7e115f49bae8f131f3156ff428efb34c7514378d12"
+    }
+  },
+  "source_csv": {
+    "Figure1_source.csv": {
+      "rows": 40,
+      "bytes": 2588,
+      "sha256": "cee442aedc4f6a2c8cf96dee1118a64d562973e5c49cdeb1d6842811ab383bfd"
+    },
+    "Figure2_source.csv": {
+      "rows": 23,
+      "bytes": 2518,
+      "sha256": "9b72b6e27db00df9e3e72858400a945e7eac686f12d25a48b2d9cd5b9a28f3e6"
+    }
+  },
+  "captions": {
+    "bytes": 1933,
+    "sha256": "7e4e3bd8adaf5b561c92021cc5949f313299fd361748f84c1fe25458b3176daf"
+  },
+  "Figure1": {
+    "600_gray": {
+      "png": "Figure1_600dpi_gray.png",
+      "tif": "Figure1_600dpi_gray.tif",
+      "pixels": [
+        3720,
+        3240
+      ],
+      "dpi": 600,
+      "mode": "L",
+      "png_bytes": 188521,
+      "tif_bytes": 305524,
+      "png_sha256": "ed3d63a56d24b0e2b25e78a8ca01776b058e655bd0bf703c2d047cb66e4c0566",
+      "tif_sha256": "e30ea64ab0322f3161e7e3a956d46e1a99c0ea308b4124347b6c87bb38b85ca0"
+    },
+    "1200_line": {
+      "png": "Figure1_1200dpi_line.png",
+      "tif": "Figure1_1200dpi_line.tif",
+      "pixels": [
+        7440,
+        6480
+      ],
+      "dpi": 1200,
+      "mode": "L",
+      "png_bytes": 407767,
+      "tif_bytes": 827988,
+      "png_sha256": "9bf1584c36feda922fc06010e56bd76ac910f906a33a40aaf2cc36edc8db7ec2",
+      "tif_sha256": "c27610285c255b048b34503d577aa6613674106244baf0594ce68b4f1c2d6058"
+    }
+  },
+  "Figure2": {
+    "600_gray": {
+      "png": "Figure2_600dpi_gray.png",
+      "tif": "Figure2_600dpi_gray.tif",
+      "pixels": [
+        4080,
+        3960
+      ],
+      "dpi": 600,
+      "mode": "L",
+      "png_bytes": 242083,
+      "tif_bytes": 421844,
+      "png_sha256": "2b7f6b44292cc6fc47cbfb4e10e3811165f8113b58d3dea925c5231ef29587cc",
+      "tif_sha256": "f383ed7785af681c8cb66221ad4b959b51d595bde70284be96aa80b46695d92d"
+    },
+    "1200_line": {
+      "png": "Figure2_1200dpi_line.png",
+      "tif": "Figure2_1200dpi_line.tif",
+      "pixels": [
+        8160,
+        7920
+      ],
+      "dpi": 1200,
+      "mode": "L",
+      "png_bytes": 521525,
+      "tif_bytes": 1129812,
+      "png_sha256": "d4496a65f9a7d877187745f60bf652a99f162a1676bfd09fa2055fe0b69b60f5",
+      "tif_sha256": "cf91f727068fdcca0a8f34bc5bd59cb2aa6a2af1bb745c8106abad46bc87f2b0"
+    }
+  }
+}

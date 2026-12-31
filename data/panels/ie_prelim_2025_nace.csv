@@ -1,0 +1,16 @@
+﻿sector,fatalities,is_subrow
+"Agriculture, Forestry and Fishing",26,False
+Agriculture,23,True
+Forestry,0,True
+Fishing,3,True
+Administrative and Support Service Activities,2,False
+"Arts, Entertainment and Recreation",2,False
+Construction,10,False
+Human Health and Social Work Activities,2,False
+Manufacturing,5,False
+Mining and Quarrying,1,False
+"Public Administration and Defence, Compulsory Social Security",1,False
+Transportation and Storage,5,False
+"Water Supply, Sewerage, Waste Management and Remediation Activities",2,False
+"Wholesale and Retail Trade, Repair of Motor Vehicles and Motorcycles",1,False
+Accommodation and Food Service Activities,1,False

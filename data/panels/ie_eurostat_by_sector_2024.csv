@@ -1,0 +1,113 @@
+﻿nace_code,nace_label,fatal_2024_nr,fatal_2024_rate,nonfatal_2024_nr,nonfatal_2024_rate
+A,"Agriculture, forestry and fishing",12,11.36,704,666.35
+A01,"Crop and animal production, hunting and related service activities",12,11.95,572,569.54
+A02,Forestry and logging,0,0,39,2154.59
+A03,Fishing and aquaculture,0,0,94,2725.57
+A_C-N,Agriculture; industry and construction (except mining); services of the business economy,28,1.51,14624,787.65
+B,Mining and quarrying,1,16.84,90,1521.08
+B05,Mining of coal and lignite,0,,0,
+B06,Extraction of crude petroleum and natural gas,0,0,2,374.04
+B07,Mining of metal ores,0,0,0,0
+B08,Other mining and quarrying,1,20.84,86,1793.95
+B09,Mining support service activities,0,0,2,611.78
+C,Manufacturing,0,0,3060,1085.2
+C10,Manufacture of food products,0,0,1052,2525.07
+C11,Manufacture of beverages,0,0,59,975.61
+C12,Manufacture of tobacco products,0,,0,
+C13,Manufacture of textiles,0,0,25,923.03
+C14,Manufacture of wearing apparel,0,0,2,120.51
+C15,Manufacture of leather and related products,0,0,2,732.92
+C16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",0,0,179,7859.56
+C17,Manufacture of paper and paper products,0,0,57,34093.04
+C18,Printing and reproduction of recorded media,0,0,19,274.87
+C19,Manufacture of coke and refined petroleum products,0,0,4,251.92
+C20,Manufacture of chemicals and chemical products,0,0,105,3336.56
+C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,0,0,227,356.41
+C22,Manufacture of rubber and plastic products,0,0,137,1974.64
+C23,Manufacture of other non-metallic mineral products,0,0,151,1775.03
+C24,Manufacture of basic metals,0,0,34,3331.1
+C25,"Manufacture of fabricated metal products, except machinery and equipment",0,0,254,1673.64
+C26,"Manufacture of computer, electronic and optical products",0,0,120,452.16
+C27,Manufacture of electrical equipment,0,0,29,686.76
+C28,Manufacture of machinery and equipment n.e.c.,0,0,141,1741.28
+C29,"Manufacture of motor vehicles, trailers and semi-trailers",0,0,44,770.36
+C30,Manufacture of other transport equipment,0,0,6,977.87
+C31,Manufacture of furniture,0,0,25,363.49
+C32,Other manufacturing,0,0,332,515.56
+C33,Repair and installation of machinery and equipment,0,0,57,1566.71
+D,"Electricity, gas, steam and air conditioning supply",0,0,84,353.21
+D35,"Electricity, gas, steam and air conditioning supply",0,0,84,353.21
+E,"Water supply; sewerage, waste management and remediation activities",3,19.74,338,2224.5
+E36,"Water collection, treatment and supply",1,18.56,80,1480.84
+E37,Sewerage,0,0,13,1461.81
+E38,"Waste collection, treatment and disposal activities; materials recovery",2,27.29,174,2378.63
+E39,Remediation activities and other waste management services,0,0,71,4406.33
+F,Construction,5,2.91,2630,1527.86
+F41,Construction of buildings,2,2.87,1159,1662.95
+F42,Civil engineering,1,4.85,262,1270.74
+F43,Specialised construction activities,2,2.45,1208,1477.6
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,4,1.27,2973,945.17
+G45,Wholesale and retail trade and repair of motor vehicles and motorcycles,3,9.48,157,495.08
+G46,"Wholesale trade, except of motor vehicles and motorcycles",0,0,1688,2182.49
+G47,"Retail trade, except of motor vehicles and motorcycles",1,0.49,1128,548.88
+H,Transportation and storage,1,0.88,1527,1344.63
+H49,Land transport and transport via pipelines,1,1.87,506,947.13
+H50,Water transport,0,0,9,226.85
+H51,Air transport,0,0,272,3995.21
+H52,Warehousing and support activities for transportation,0,0,566,1590.04
+H53,Postal and courier activities,0,0,176,1266.02
+I,Accommodation and food service activities,1,0.55,1056,579.44
+I55,Accommodation,0,0,511,919.53
+I56,Food and beverage service activities,1,0.79,545,430.35
+J,Information and communication,0,0,296,153.87
+J58,Publishing activities,0,0,0,0
+J59,"Motion picture, video and television programme production, sound recording and music publishing activities",0,0,51,484.53
+J60,Programming and broadcasting activities,0,0,51,1537.79
+J61,Telecommunications,0,0,90,418.61
+J62,"Computer programming, consultancy and related activities",0,0,78,54.06
+J63,Information service activities,0,0,27,375.45
+K,Financial and insurance activities,0,0,108,82.76
+K64,"Financial service activities, except insurance and pension funding",0,0,94,130.31
+K65,"Insurance, reinsurance and pension funding, except compulsory social security",0,0,1,3.38
+K66,Activities auxiliary to financial services and insurance activities,0,0,13,45.24
+L,Real estate activities,0,0,41,326.3
+L68,Real estate activities,0,0,41,326.3
+M,"Professional, scientific and technical activities",0,0,462,220.75
+M69,Legal and accounting activities,0,0,8,11.23
+M70,Activities of head offices; management consultancy activities,0,0,89,432.93
+M71,Architectural and engineering activities; technical testing and analysis,0,0,184,334.77
+M72,Scientific research and development,0,0,38,318.87
+M73,Advertising and market research,0,0,11,58.42
+M74,"Other professional, scientific and technical activities",0,0,113,432.83
+M75,Veterinary activities,0,0,19,373.07
+N,Administrative and support service activities,2,1.94,1347,1306.8
+N77,Rental and leasing activities,0,0,48,477.32
+N78,Employment activities,1,8.67,204,1771.38
+N79,"Travel agency, tour operator and other reservation service and related activities",0,0,3,34.22
+N80,Security and investigation activities,0,0,70,631.49
+N81,Services to buildings and landscape activities,1,2.16,518,1119.56
+N82,"Office administrative, office support and other business support activities",0,0,504,3147.19
+O,Public administration and defence; compulsory social security,0,0,920,617.29
+O84,Public administration and defence; compulsory social security,0,0,920,617.29
+P,Education,0,0,1416,616.85
+P85,Education,0,0,1416,616.85
+Q,Human health and social work activities,0,0,3774,1010.79
+Q86,Human health activities,0,0,1523,688.07
+Q87,Residential care activities,0,0,1995,4905.58
+Q88,Social work activities without accommodation,0,0,256,229.87
+R,"Arts, entertainment and recreation",0,0,65,105.49
+R90,"Creative, arts and entertainment activities",0,0,15,113.19
+R91,"Libraries, archives, museums and other cultural activities",0,0,20,368
+R92,Gambling and betting activities,0,0,5,61.84
+R93,Sports activities and amusement and recreation activities,0,0,26,72.21
+S,Other service activities,0,0,323,514.29
+S94,Activities of membership organisations,0,0,218,1110.11
+S95,Repair of computers and personal and household goods,0,0,2,39.32
+S96,Other personal service activities,0,0,104,263.36
+T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0,,0,
+T97,Activities of households as employers of domestic personnel,0,,0,
+T98,Undifferentiated goods- and services-producing activities of private households for own use,0,,0,
+TOTAL,Total - all NACE activities,29,1.06,22029,804.4
+U,Activities of extraterritorial organisations and bodies,0,,0,
+U99,Activities of extraterritorial organisations and bodies,0,,0,
+UNK,Unknown NACE activity,0,,817,

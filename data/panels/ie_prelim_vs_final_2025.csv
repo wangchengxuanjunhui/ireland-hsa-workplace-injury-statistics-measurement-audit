@@ -1,0 +1,20 @@
+﻿dimension,category,preliminary,final,diff
+NACE,"Agriculture, Forestry and Fishing",26,27,1
+NACE,Construction,10,11,1
+NACE,Wholesale and Retail Trade,1,2,1
+NACE,Human Health and Social Work Activities,2,3,1
+NACE,"Arts, Entertainment and Recreation",2,3,1
+NACE,Manufacturing,5,5,0
+NACE,Mining and Quarrying,1,1,0
+NACE,Public Administration and Defence; Compulsory Social Security,1,1,0
+NACE,Transportation and Storage,5,5,0
+NACE,"Water Supply, Sewerage, Waste Management and Remediation Activities",2,2,0
+NACE,Administrative and Support Service Activities,2,2,0
+Age,0-17,1,1,0
+Age,18-24,3,3,0
+Age,25-34,1,1,0
+Age,35-44,5,5,0
+Age,45-54,13,15,2
+Age,55-64,16,17,1
+Age,65+,19,21,2
+Employment status,Self-employed,23,25,2

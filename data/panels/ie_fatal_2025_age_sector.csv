@@ -1,0 +1,13 @@
+﻿sector,0–17 years,18–24 years,25–34 years,35–44 years,45–54 years,55–64 years,65+ years,total
+Accommodation and food service activities (I),0,0,0,0,0,1,0,1
+Administrative and support service activities (N),0,0,0,0,1,0,1,2
+"Agriculture, forestry and fishing (A)",0,2,0,1,4,7,13,27
+"Arts, entertainment and recreation (R)",0,1,0,1,0,1,0,3
+Construction (F),0,0,0,1,6,3,1,11
+Human health and social work activities (Q),0,0,0,0,0,0,3,3
+Manufacturing (C),0,0,1,1,0,0,3,5
+Mining and quarrying (B),1,0,0,0,0,0,0,1
+Public administration and defence; compulsory social security (O),0,0,0,0,1,0,0,1
+Transportation and storage (H),0,0,0,1,2,2,0,5
+"Water supply, sewerage, waste management and remediation activities (E)",0,0,0,0,0,2,0,2
+Wholesale and retail trade; repair of motor vehicles and motorcycles (G),0,0,0,0,1,1,0,2

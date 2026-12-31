@@ -1,0 +1,111 @@
+{
+ "generated_at": "2026-12-31",
+ "tool": "paper_search / paper_get / Crossref REST / ESRI 官网 PDF",
+ "note": "10 组 paper_search 查询覆盖 OpenAlex、Crossref、PubMed、Europe PMC、arXiv；每组均遇 Semantic Scholar 限流（Rate limited by api.semanticscholar.org，未返回）；arXiv 含检索但无直接相关命中。另用 paper_get 核验 10 篇元数据与摘要；ESRI RS40 2015 与 ESRI BKMNEXT358 2018 为官网 PDF 直读首页与摘要；Lenus 早期摘要仅取 paper_search 元数据，未读全文。未查 CNKI、Scopus、Web of Science、Embase。",
+ "queries": [
+  {
+   "id": "Q1",
+   "query": "Ireland workplace injuries fatalities statistics Health and Safety Authority annual review",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Summary of workplace injury illness and fatality statistics 2006 - 2007", "authors": "Health Products Regulatory Authority (HPRA)", "year": 2006, "venue": "Lenus, The Irish Health Repository", "id": "W7210202498", "url": "http://hdl.handle.net/10147/234103", "relevance": "爱尔兰早期官方统计摘要，只作历史背景，不做版本修订或分母审计。"},
+    {"title": "Summary of workplace injury, illness and fatality statistics 2010 - 2011", "authors": "Health Products Regulatory Authority (HPRA)", "year": 2012, "venue": "Lenus, The Irish Health Repository", "id": "W7209987919", "url": "http://hdl.handle.net/10147/233491", "cited": 3, "relevance": "同类早期摘要，未审计 2023–2025 年 HSA Annual Review 或初步到终值修订。"}
+   ]
+  },
+  {
+   "id": "Q2",
+   "query": "work-related injury reporting Ireland Labour Force Survey underreporting",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Work-related Musculoskeletal Disorders and Stress, Anxiety and Depression in Ireland: Evidence from the QNHS 2002–2013", "authors": "Helen Russell, Bertrand Maître, Dorothy Watson", "year": 2016, "venue": "ESRI Research Series 53 (RePEc)", "id": "W2608521947", "url": "https://www.esri.ie/pubs/RS53.pdf", "cited": 28, "relevance": "用 CSO QNHS 自报数据分析爱尔兰工作相关肌肉骨骼疾患与心理困扰 2002–2013，属自报口径健康研究，不核对 HSA 年度回顾的表内闭合、分母或初值到终值修订。"},
+    {"title": "Work-related injury underreporting among young workers: Prevalence, gender differences, and explanations for underreporting", "authors": "Sean Tucker, Dayle Diekrager, Nick Turner, E. Kevin Kelloway", "year": 2014, "venue": "Journal of Safety Research", "doi": "10.1016/j.jsr.2014.04.001", "cited": 81, "relevance": "加拿大青年工人低报研究，提供低报框架，不涉及爱尔兰官方统计。"}
+   ]
+  },
+  {
+   "id": "Q3",
+   "query": "occupational fatality surveillance official statistics revision provisional data",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Occupational Fatality Surveillance Data: Communication Issues, Misunderstandings, and Misuses", "authors": "Roger C. Jensen", "year": 2024, "venue": "Academic Journal of Health Sciences & Research", "doi": "10.33552/ajhsr.2024.01.000510", "cited": 1, "relevance": "讨论美国 BLS 职业死亡监测数据的传播、误读与误用，强调按来源与统计口径解释，未涉及爱尔兰 HSA。"},
+    {"title": "Timeliness of provisional United States mortality data releases during the COVID-19 pandemic: delays associated with electronic death registration system and weekly mortality", "authors": "Janet E. Rosenbaum, Marco Stillo, Nathaniel Graves, Roberto Rivera", "year": 2021, "venue": "Journal of Public Health Policy", "doi": "10.1057/s41271-021-00309-7", "cited": 25, "relevance": "临时死亡数据发布时滞与修订研究，方法学参照，不是职业统计审计。"},
+    {"title": "On new data sources for the production of official statistics", "authors": "David Salgado, Bogdan Oancea", "year": 2020, "venue": "arXiv", "id": "arXiv:2003.06797", "relevance": "官方统计数据源方法综述，与爱尔兰工作事故统计无关。"}
+   ]
+  },
+  {
+   "id": "Q4",
+   "query": "fatal occupational injuries Ireland trend agriculture construction",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Trends and Patterns in Occupational Health and Safety in Ireland", "authors": "Helen Russell, Bertrand Maître, Dorothy Watson", "year": 2015, "venue": "ESRI Research Series 40 (RePEc)", "id": "W2268343531", "url": "https://www.esri.ie/pubs/RS40.pdf", "cited": 16, "relevance": "最接近的爱尔兰 OSH 统计研究。官网 PDF 直读：用 CSO QNHS 2002–2013 与 HSA 数据库，指出自雇者向 HSA 低报严重、自雇在致命伤害统计中过度代表；不做 HSA Annual Review 版本修订、初步到终值变化或分母参考期审计。"},
+    {"title": "Fatal occupational injuries in fishing, farming and forestry 2010–2015", "authors": "Mahshad Nazarihaghighipashaki, Bente Elisabeth Moen, Magne Bråtveit", "year": 2024, "venue": "Occupational Medicine", "doi": "10.1093/occmed/kqae073", "cited": 9, "relevance": "用 ILO-STAT 32 国数据描述 2010–2015 年农林渔业致命职业伤害率，不审计爱尔兰 HSA 2023–2025 发布。"},
+    {"title": "Non-fatal occupational accidents in Brunei Darussalam", "authors": "Kyaw Naing Win, Ashish Trivedi, Alice Lai et al.", "year": 2021, "venue": "Industrial Health", "doi": "10.2486/indhealth.2020-0174", "cited": 26, "relevance": "文莱职业事故描述，非爱尔兰统计审计。"}
+   ]
+  },
+  {
+   "id": "Q5",
+   "query": "work-related injuries illnesses Ireland CSO survey estimates",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Analysis of work-related injury and illness 2001 to 2014: Agriculture, Fishing and Forestry Sector", "authors": "Oona Kenny, Bertrand Maître, Helen Russell", "year": 2018, "venue": "ESRI Research Series / HSA Research Programme (RePEc)", "id": "W2911141480", "url": "https://www.esri.ie/pubs/BKMNEXT358.pdf", "cited": 1, "relevance": "官网 PDF 直读：用 CSO QNHS 自报数据看 2001–2014 农林渔业工作相关伤害与疾病，按行业分析；不使用 HSA 2023–2025 年度回顾，也不核对 2025 年初值 58 与终值 63 的修订。"},
+    {"title": "Work-related ill-health: Republic of Ireland, Northern Ireland, Great Britain 2005–2012", "authors": "Annemarie Money, Melanie Carder, Peter A Noone, Jane Bourke, J. Hayes, Susan Turner, Raymond M Agius", "year": 2014, "venue": "Occupational Medicine", "doi": "10.1093/occmed/kqu137", "cited": 15, "relevance": "比较爱尔兰与英国 THOR 职业健康临床监测数据 2005–2012，指出爱尔兰职业健康数据不一致且不足；不审计 HSA 年度回顾。"},
+    {"title": "SLAN 2007: Survey of Lifestyle, Attitudes and Nutrition in Ireland. Injuries in Ireland: findings from national population surveys.", "authors": "Michal Molcho, Margaret M. Barry, Eric Van Lente et al.", "year": 2019, "venue": "Royal College of Surgeons in Ireland", "doi": "10.25419/rcsi.10770014", "relevance": "爱尔兰全国调查的一般伤害报告，非职业统计审计。"}
+   ]
+  },
+  {
+   "id": "Q6",
+   "query": "audit official work accident statistics rate denominators definitions comparability",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Challenges and Future Directions for International and Cross-Cultural Comparability", "authors": "Julie de Jong", "year": 2025, "venue": "Journal of Official Statistics", "doi": "10.1177/0282423x251331330", "cited": 1, "relevance": "官方统计跨文化可比性方法讨论，规范参照，不是工作事故统计实证审计。"},
+    {"title": "PROTOCOL: Safety Interventions for the Prevention of Accidents at Work", "authors": "Johnny Dyreborg, Hester J. Lipscomb, O. Olsen, Dov M. Zohar et al.", "year": 2015, "venue": "Campbell Systematic Reviews", "doi": "10.1002/cl2.146", "cited": 10, "relevance": "安全干预系统综述方案，与统计测量审计无关。"}
+   ]
+  },
+  {
+   "id": "Q7",
+   "query": "occupational injury statistics revision underreporting administrative data quality",
+   "returned": 10,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": [
+    {"title": "Underreporting of workers’ injuries or illnesses and contributing factors: a systematic review", "authors": "Minjung Kyung, Soo-Jeong Lee, Caroline Dancu, OiSaeng Hong", "year": 2023, "venue": "BMC Public Health", "doi": "10.1186/s12889-023-15487-0", "cited": 147, "relevance": "美国 20 项研究报告至管理方或工伤保险的低报 20–91%，提供低报框架；不涉及爱尔兰官方统计或 HSA 年度回顾修订。"},
+    {"title": "Evaluating the quality of survey and administrative data with generalized multitrait-multimethod models", "authors": "Daniel Leonard Oberski, Antje Kirchner, Stephanie Eckman, Frauke Kreuter", "year": 2015, "venue": "arXiv", "id": "arXiv:1508.05502", "relevance": "调查与行政数据质量测量方法，方法学参照。"},
+    {"title": "National occupational injury statistics", "authors": "Tim Driscoll, Petra Macaskill", "year": 1998, "venue": "Occupational Injury (book chapter)", "doi": "10.1201/9780203212493.pt1", "relevance": "国家职业伤害统计方法章节，年代较早。"}
+   ]
+  },
+  {
+   "id": "Q8",
+   "query": "occupational injuries mortality trends Scientific Reports",
+   "returned": 15,
+   "sources_used": ["OpenAlex", "Crossref", "PubMed", "Europe PMC", "arXiv"],
+   "relevant": []
+  },
+  {
+   "id": "Q9",
+   "query": "occupational injuries (Crossref journal ISSN 2045-2322 filter for self-citation candidates)",
+   "returned": 6,
+   "sources_used": ["Crossref REST (journal 2045-2322)"],
+   "relevant": []
+  }
+ ],
+ "paper_get_checked": [
+  {"id": "10.1093/occmed/kqu137", "title": "Work-related ill-health: Republic of Ireland, Northern Ireland, Great Britain 2005–2012", "authors": "Annemarie Money, Melanie Carder, Peter A Noone, Jane Bourke, J. Hayes, Susan Turner, Raymond M Agius", "year": 2014, "venue": "Occupational Medicine", "cited_by": 15, "abstract_claim": "THOR 网络 3 个监测方案；爱尔兰皮肤与呼吸疾病发病率低于英国；称爱尔兰职业健康数据不一致、缺数据"},
+  {"id": "10.33552/ajhsr.2024.01.000510", "title": "Occupational Fatality Surveillance Data: Communication Issues, Misunderstandings, and Misuses", "authors": "Roger C. Jensen", "year": 2024, "venue": "Academic Journal of Health Sciences & Research", "cited_by": 1, "abstract_claim": "美国 BLS 2022 年 5,486 名工人职业死亡记录，讨论死亡监测数据的误读与误用，强调上游信息"},
+  {"id": "10.1186/s12889-023-15487-0", "title": "Underreporting of workers’ injuries or illnesses and contributing factors: a systematic review", "authors": "Minjung Kyung, Soo-Jeong Lee, Caroline Dancu, OiSaeng Hong", "year": 2023, "venue": "BMC Public Health", "cited_by": 147, "abstract_claim": "20 项研究，工人向管理方或 WC 低报比例 20–91%，测量方法缺乏标准化"},
+  {"id": "10.1093/occmed/kqae073", "title": "Fatal occupational injuries in fishing, farming and forestry 2010–2015", "authors": "Mahshad Nazarihaghighipashaki, Bente Elisabeth Moen, Magne Bråtveit", "year": 2024, "venue": "Occupational Medicine", "cited_by": 9, "abstract_claim": "ILO-STAT 32 国 2010–2015 农林渔业致命率 0.9 至 265.2，高收入国家最低，未见趋势"},
+  {"id": "10.1093/eurpub/ckaf173", "title": "Europe’s future is at stake: no Public Health without Occupational Health", "authors": "Angelique E de Rijk, Ute Bültmann", "year": 2025, "venue": "European Journal of Public Health", "cited_by": 1, "abstract_claim": "评论：欧洲公共卫生必须加强职业健康联系，涵盖临时工与自雇等群体"},
+  {"id": "10.1093/eurpub/ckaa175", "title": "The contribution of employment and working conditions to occupational inequalities in non-communicable diseases in Europe", "authors": "Courtney L. McNamara, Marlen Toch-Marquardt, Viviana Albani, Terje Andreas Eikemo, Clare L Bambra", "year": 2020, "venue": "European Journal of Public Health", "cited_by": 11, "abstract_claim": "20 个欧洲国家 ESS round 7 数据，就业与工作条件解释职业不平等"},
+  {"id": "10.1093/eurpub/cks162", "title": "Socio-economic and occupational determinants of work injury absence", "authors": "Kustaa Piha, Mikko Laaksonen, Pekka Martikainen, Ossi Rahkonen, Eero T. Lahelma", "year": 2012, "venue": "European Journal of Public Health", "cited_by": 66, "abstract_claim": "赫尔辛基市镇雇员登记随访，教育、职业阶层与收入越低工伤缺勤率越高"},
+  {"id": "10.1093/eurpub/ckad177", "title": "Trends of fall-related and other fatal injuries in older adults in Finland between 1998 and 2020", "authors": "Tuija Ylitörmänen, Maria Susanna Nuotio, Hanna Kettunen, Antti O. Impinen, Riitta Koivula, Kari Haikonen", "year": 2023, "venue": "European Journal of Public Health", "cited_by": 10, "abstract_claim": "芬兰统计局死因登记 1998–2020 年 65 岁以上 32,150 例伤害死亡，粗率上升但按人年调整后下降"}
+ ],
+ "esri_reports": [
+  {"file": "ESRI_RS40_2015.pdf", "title": "Trends and Patterns in Occupational Health and Safety in Ireland", "authors": "Helen Russell, Bertrand Maître, Dorothy Watson", "year": 2015, "url": "https://www.esri.ie/pubs/RS40.pdf", "note": "126 页；用 CSO QNHS 2002–2013 与 HSA 数据库；指出自雇向 HSA 低报严重、自雇在致命伤害中过度代表"},
+  {"file": "ESRI_BKMNEXT358_2018.pdf", "title": "Analysis of Work-related Injury and Illness, 2001 to 2014: Agriculture, Forestry and Fishing Sector", "authors": "Oona Kenny, Bertrand Maître, Helen Russell", "year": 2018, "url": "https://www.esri.ie/pubs/BKMNEXT358.pdf", "note": "16 页；用 CSO QNHS 自报数据看农林渔业 2001–2014"}
+ ],
+ "not_searched": ["Semantic Scholar (rate limited)", "CNKI", "Scopus", "Web of Science", "Embase"],
+ "gap_conclusion": "未检到对爱尔兰 HSA Annual Review of Workplace Injuries, Illnesses and Fatalities 2023–2024、2024–2025 或 2026-01-05 初步死亡发布做测量审计的同行评议论文。最接近为 Russell 等 2015 ESRI RS40（用 QNHS 2002–2013 自报数据与 HSA 库研究 OSH 趋势，指出自雇低报与致命过度代表）、Kenny 等 2018 ESRI（农林渔 2001–2014 自报分析）、Money 等 2014（THOR 职业健康监测比较）、Jensen 2024（美国职业死亡监测数据误读）与 Kyung 等 2023（低报系统综述）；均未核对 HSA 年度回顾的初值到终值修订、跨版修订、CSO 表 3.2 内部一致性与分母参考期。"
+}

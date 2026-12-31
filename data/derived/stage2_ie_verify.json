@@ -1,0 +1,423 @@
+{
+  "stage": "round-030 candidate 3 Ireland stage 2 independent verification",
+  "date": "2026-12-31",
+  "n": 90,
+  "n_pass": 90,
+  "n_fail": 0,
+  "failures": [],
+  "checks": [
+    {
+      "check": "phrase_2018-2019_47 fatal work-related ac",
+      "pass": true,
+      "phrase": "47 fatal work-related accidents in 2019"
+    },
+    {
+      "check": "phrase_2018-2019_39 fatal accidents in 20",
+      "pass": true,
+      "phrase": "39 fatal accidents in 2018"
+    },
+    {
+      "check": "phrase_2018-2019_9,335 non-fatal injuries",
+      "pass": true,
+      "phrase": "9,335 non-fatal injuries"
+    },
+    {
+      "check": "phrase_2019-2020_53 fatal work-related in",
+      "pass": true,
+      "phrase": "53 fatal work-related incidents in Ireland in 2020"
+    },
+    {
+      "check": "phrase_2019-2020_7,417 non-fatal incident",
+      "pass": true,
+      "phrase": "7,417 non-fatal incidents"
+    },
+    {
+      "check": "phrase_2020-2021_There were 38 work-relat",
+      "pass": true,
+      "phrase": "There were 38 work-related fatal incidents in 2021"
+    },
+    {
+      "check": "phrase_2020-2021_8,279 non-fatal incident",
+      "pass": true,
+      "phrase": "8,279 non-fatal incidents"
+    },
+    {
+      "check": "phrase_2020-2021_reported as 53",
+      "pass": true,
+      "phrase": "reported as 53"
+    },
+    {
+      "check": "phrase_2020-2021_brought this to 54",
+      "pass": true,
+      "phrase": "brought this to 54"
+    },
+    {
+      "check": "phrase_2021-2022_28 work-related fatal in",
+      "pass": true,
+      "phrase": "28 work-related fatal incidents in 2022"
+    },
+    {
+      "check": "phrase_2021-2022_Three fatal incidents oc",
+      "pass": true,
+      "phrase": "Three fatal incidents occurred to non-workers in 2022"
+    },
+    {
+      "check": "phrase_2021-2022_9,070 non-fatal injuries",
+      "pass": true,
+      "phrase": "9,070 non-fatal injuries"
+    },
+    {
+      "check": "phrase_2021-2022_reported as 8,279",
+      "pass": true,
+      "phrase": "reported as 8,279"
+    },
+    {
+      "check": "phrase_2021-2022_brought this to 8,371",
+      "pass": true,
+      "phrase": "brought this to 8,371"
+    },
+    {
+      "check": "phrase_2021-2022_with 38 fatal incidents ",
+      "pass": true,
+      "phrase": "with 38 fatal incidents occurring that year"
+    },
+    {
+      "check": "phrase_2022-2023_43 fatal work-related in",
+      "pass": true,
+      "phrase": "43 fatal work-related incidents in Ireland in 2023"
+    },
+    {
+      "check": "phrase_2022-2023_figure of 38 fatal accid",
+      "pass": true,
+      "phrase": "figure of 38 fatal accidents recorded in 2022"
+    },
+    {
+      "check": "phrase_2022-2023_10,096 non-fatal injurie",
+      "pass": true,
+      "phrase": "10,096 non-fatal injuries"
+    },
+    {
+      "check": "phrase_2022-2023_reported as 9,070",
+      "pass": true,
+      "phrase": "reported as 9,070"
+    },
+    {
+      "check": "phrase_2022-2023_brought this to 9,092",
+      "pass": true,
+      "phrase": "brought this to 9,092"
+    },
+    {
+      "check": "phrase_2023-2024_36 fatal work-related in",
+      "pass": true,
+      "phrase": "36 fatal work-related incidents in Ireland in 2024"
+    },
+    {
+      "check": "phrase_2023-2024_figure of 43 fatal accid",
+      "pass": true,
+      "phrase": "figure of 43 fatal accidents recorded in 2023"
+    },
+    {
+      "check": "phrase_2023-2024_10,441 non-fatal inciden",
+      "pass": true,
+      "phrase": "10,441 non-fatal incidents"
+    },
+    {
+      "check": "phrase_2023-2024_reported as 10,096",
+      "pass": true,
+      "phrase": "reported as 10,096"
+    },
+    {
+      "check": "phrase_2023-2024_brought this to 10,113",
+      "pass": true,
+      "phrase": "brought this to 10,113"
+    },
+    {
+      "check": "phrase_2024-2025_63 fatal work-related in",
+      "pass": true,
+      "phrase": "63 fatal work-related incidents in Ireland in 2025"
+    },
+    {
+      "check": "phrase_2024-2025_figure of 36 fatal incid",
+      "pass": true,
+      "phrase": "figure of 36 fatal incidents recorded in 2024"
+    },
+    {
+      "check": "phrase_2024-2025_11,086 non-fatal injurie",
+      "pass": true,
+      "phrase": "11,086 non-fatal injuries"
+    },
+    {
+      "check": "phrase_2024-2025_reported as 10,441",
+      "pass": true,
+      "phrase": "reported as 10,441"
+    },
+    {
+      "check": "phrase_2024-2025_brought this to 10,437",
+      "pass": true,
+      "phrase": "brought this to 10,437"
+    },
+    {
+      "check": "phrase_2024-2025_re-classification",
+      "pass": true,
+      "phrase": "re-classification"
+    },
+    {
+      "check": "raw_2425_p35_total_sequence",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_2,757,400",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_37,300",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_69,900",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_107,200",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_104,100",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_25.6",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_26,700",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_12.4",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_46,300",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_40,100",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p34_29,500",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p36_table34_total",
+      "pass": true,
+      "found": true
+    },
+    {
+      "check": "raw_2425_p36_age_counts",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p37_allworkers_last_2_2",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p11_total_11086",
+      "pass": true
+    },
+    {
+      "check": "raw_2425_p12_total_11086",
+      "pass": true
+    },
+    {
+      "check": "raw_2324_p34_2022_total_1_264_000",
+      "pass": true
+    },
+    {
+      "check": "raw_2324_p35_total_2023_43",
+      "pass": true
+    },
+    {
+      "check": "raw_2324_p36_total_36",
+      "pass": true
+    },
+    {
+      "check": "raw_2223_p36_emp_2016_2017",
+      "pass": true
+    },
+    {
+      "check": "raw_2223_p37_total_row",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2018",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2019",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2020",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2021",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2022",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2023",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2024",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_rev_2025",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2020",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2021",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2022",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2023",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2024",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_rev_2025",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_sector_sum_2025",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_sector_sum_2024",
+      "pass": true
+    },
+    {
+      "check": "csv_fatal_total_row",
+      "pass": true
+    },
+    {
+      "check": "csv_t34_total",
+      "pass": true
+    },
+    {
+      "check": "csv_nonfatal_total",
+      "pass": true
+    },
+    {
+      "check": "csv_cso_checks_91_13",
+      "pass": true,
+      "n": 91,
+      "nfail": 13
+    },
+    {
+      "check": "csv_cso_revisions_32",
+      "pass": true,
+      "n": 180,
+      "nchanged": 32
+    },
+    {
+      "check": "csv_prelim_final_nace_5x1",
+      "pass": true
+    },
+    {
+      "check": "csv_prelim_final_age",
+      "pass": true
+    },
+    {
+      "check": "csv_prelim_final_selfemp",
+      "pass": true
+    },
+    {
+      "check": "raw_qlf_2024_mean",
+      "pass": true,
+      "val": 2757400.0
+    },
+    {
+      "check": "raw_qlf_2024_q4",
+      "pass": true,
+      "val": 2776400.0
+    },
+    {
+      "check": "raw_qlf_2025_mean",
+      "pass": true,
+      "val": 2817625.0
+    },
+    {
+      "check": "raw_eurostat_fatal_2024",
+      "pass": true,
+      "val": {
+        "NR": 29,
+        "RT_INC": 1.06
+      }
+    },
+    {
+      "check": "raw_eurostat_fatal_2022",
+      "pass": true,
+      "val": {
+        "NR": 25,
+        "RT_INC": 0.97
+      }
+    },
+    {
+      "check": "raw_eurostat_nonfatal_2024",
+      "pass": true,
+      "val": {
+        "NR": 22029,
+        "RT_INC": 804.4
+      }
+    },
+    {
+      "check": "raw_press_title_date",
+      "pass": true
+    },
+    {
+      "check": "raw_press_as_of",
+      "pass": true
+    },
+    {
+      "check": "raw_press_total_58",
+      "pass": true
+    },
+    {
+      "check": "csv_press_county_24_sum_56",
+      "pass": true,
+      "n": 24,
+      "s": 56
+    },
+    {
+      "check": "csv_press_nace_top_sum_58",
+      "pass": true
+    },
+    {
+      "check": "csv_press_age_sum_58",
+      "pass": true
+    },
+    {
+      "check": "csv_press_cause_sum_58",
+      "pass": true
+    }
+  ]
+}

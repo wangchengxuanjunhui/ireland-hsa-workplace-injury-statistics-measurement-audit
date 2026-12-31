@@ -1,0 +1,12 @@
+﻿trigger,Accommodation and food service activities,Administrative and support service activities,"Agriculture, forestry and fishing","Arts, entertainment and recreation",Construction,Human health and social work activities,Manufacturing,Mining and quarrying,Public administration and defence; compulsory social security,Transportation and storage,"Water supply, sewerage, waste management and remediation activities",Wholesale and retail trade; repair of motor vehicles and motorcycles,total,pct
+Attack by animal,0,0,1,0,0,0,0,0,0,0,0,0,1,2.0
+Breakage of material at joints,0,0,1,0,0,0,0,0,0,0,0,0,1,2.0
+Fall from height,0,0,6,0,6,2,0,0,0,0,0,1,15,24.0
+"Fall, collapse of material - from above",0,1,5,0,0,0,2,0,0,2,0,0,10,16.0
+"Fall, collapse of material - on same level",0,0,0,0,0,0,0,0,0,1,0,0,1,2.0
+Loss of control of animal,0,0,3,1,0,0,0,0,0,0,0,0,4,6.0
+Loss of control of machine,1,1,4,1,2,0,2,1,0,1,1,0,14,22.0
+Loss of control of vehicle,0,0,6,0,3,0,1,0,1,1,0,1,13,21.0
+Loss of control of object being worked on,0,0,1,0,0,0,0,0,0,0,0,0,1,2.0
+Other,0,0,0,1,0,1,0,0,0,0,1,0,3,5.0
+Total,1,2,27,3,11,3,5,1,1,5,2,2,63,100.0

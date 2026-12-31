@@ -1,0 +1,21 @@
+﻿sector_code,sector_label,raw_label,worker,worker_pct,non_worker,non_worker_pct,total,total_pct
+Q,Human health and social work activities,Q HumanHealthandSocial WorkActivities,2413,24.0,15,4.0,2428,23.0
+C,Manufacturing,C Manufacturing,1479,15.0,4,1.0,1483,14.0
+H,Transportation and storage,H TransportationandStorage,1047,10.0,79,20.0,1126,11.0
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,G WholesaleandRetailTrade; RepairofMotorVehiclesand Motorcycles,1066,11.0,89,23.0,1155,11.0
+O,Public administration and defence; compulsory social security,O PublicAdministrationand Defence;CompulsorySocial Security,872,9.0,5,1.0,877,8.0
+P,Education,P Education,603,6.0,155,40.0,758,7.0
+F,Construction,F Construction,730,7.0,12,3.0,742,7.0
+N,Administrative and support service activities,N AdministrativeandSupport ServiceActivities,521,5.0,4,1.0,525,5.0
+S,Other service activities,S OtherServiceActivities,284,3.0,2,1.0,286,3.0
+M,"Professional, scientific and technical activities","Scientifi M Professional cand , TechnicalActivities",184,2.0,3,1.0,187,2.0
+E,"Water supply, sewerage, waste management and remediation activities","E WaterSupply;Sewerage , WasteManagementand RemediationActivities",171,2.0,5,1.0,176,2.0
+I,Accommodation and food service activities,I AccommodationandFood ServiceActivities,158,2.0,5,1.0,163,2.0
+A,"Agriculture, forestry and fishing","A Agriculture Forestryand , Fishing",138,1.0,2,1.0,140,1.0
+K,Financial and insurance activities,K FinancialandInsurance Activities,124,1.0,3,1.0,127,1.0
+J,Information and communication,J Informationand Communication,76,1.0,1,0.0,77,1.0
+L,Real estate activities,L RealEstateActivities,51,1.0,0,0.0,51,0.0
+B,Mining and quarrying,B MiningandQuarrying,51,1.0,0,0.0,51,0.0
+R,"Arts, entertainment and recreation","R Arts Entertainmentand , Recreation",44,0.0,2,1.0,46,0.0
+D,"Electricity; gas, steam and air conditioning supply","D Electricity Gas Steamand , , AirConditioningSupply",43,0.0,0,0.0,43,0.0
+Total,Total,Total,10055,96.0,386,4.0,10441,

@@ -1,0 +1,447 @@
+{
+ "generated_at": "2026-12-31",
+ "tool": "paper_search (OpenAlex + Crossref), 4 supplementary queries for Ireland HSA stage 3; plus 1 scope query on EJPH occupational injury surveillance",
+ "note": "阶段 3 补查 4 组查询 + 1 组 EJPH 范围查询，均经 paper_search（OpenAlex 与 Crossref 合并，各 8 至 10 条）。未检到对爱尔兰 HSA 年度回顾、2026-01-05 初步新闻稿或 CSO 表 3.2 的测量审计；新见 Richardson 等 2004（分母来源对美国致命职业伤害率估计的影响）、Ceylan 与 Doğan 2026（土耳其官方与替代数据源比较）、Carson 等官方统计修订政策治理文献，均不涉及爱尔兰 HSA。Semantic Scholar、DBLP、CNKI、Scopus、Web of Science 与 Embase 未查，未下载同业全文。",
+ "queries": [
+  {
+   "id": "S1",
+   "query": "Ireland workplace injury fatalities statistics Health and Safety Authority annual review data quality",
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "returned": 8,
+   "records": [
+    {
+     "id": "W7210202498",
+     "title": "Summary of workplace injury illness and fatality statistics 2006 - 2007",
+     "authors": "Health Products Regulatory Authority (HPRA)",
+     "year": 2006,
+     "venue": "Lenus, The Irish Health Repository",
+     "url": "http://hdl.handle.net/10147/234103",
+     "note": "早期官方统计摘要，历史背景，不审计 2023–2025"
+    },
+    {
+     "id": "10.21916/mlr.2013.34",
+     "title": "Using workplace safety and health data for injury prevention",
+     "authors": "William Wiatrowski",
+     "year": 2013,
+     "venue": "Monthly Labor Review",
+     "url": "https://doi.org/10.21916/mlr.2013.34",
+     "note": "官方工作安全健康数据如何用于预防，方法学参照"
+    },
+    {
+     "id": "10.1007/s10389-020-01427-4",
+     "title": "A systematic review of factors leading to occupational injuries and fatalities",
+     "authors": "Joana Eva Dodoo, Hosam Al-Samarraie",
+     "year": 2021,
+     "venue": "Journal of Public Health",
+     "url": "https://doi.org/10.1007/s10389-020-01427-4",
+     "note": "伤害与死亡风险因素系统综述，不审计官方统计产品"
+    },
+    {
+     "id": "10.1108/ijhcqa.2007.06220fab.011",
+     "title": "Ireland - Ireland's interim Health Information and Quality Authority (iHIQA) and the World Health Organization launch a collaborative project on Patient Safety",
+     "authors": "Unknown",
+     "year": 2007,
+     "venue": "International Journal of Health Care Quality Assurance",
+     "url": "https://doi.org/10.1108/ijhcqa.2007.06220fab.011",
+     "note": "患者安全，不相关"
+    },
+    {
+     "id": "W2268343531",
+     "title": "Trends and Patterns in Occupational Health and Safety in Ireland",
+     "authors": "Helen Russell, Bertrand Maitre, Dorothy Watson",
+     "year": 2015,
+     "venue": "ESRI Research Series 40",
+     "url": "https://www.esri.ie/pubs/RS40.pdf",
+     "note": "最接近 3 篇之一，QNHS 自报与 HSA 数据，非测量审计"
+    },
+    {
+     "id": "10.1016/j.ssci.2015.11.006",
+     "title": "Mere overrepresentation? Using cross-occupational injury and job analysis data to explain men's risk for workplace fatalities",
+     "authors": "Timothy J. Bauerle, Alyssa K. McGonagle, Vicki J. Magley",
+     "year": 2016,
+     "venue": "Safety Science",
+     "url": "https://doi.org/10.1016/j.ssci.2015.11.006",
+     "note": "职业死亡风险职业构成分析，不涉及爱尔兰官方统计"
+    },
+    {
+     "id": "W7209568664",
+     "title": "Health and Safety Authority annual report 2012",
+     "authors": "Health Products Regulatory Authority (HPRA)",
+     "year": 2013,
+     "venue": "Lenus, The Irish Health Repository",
+     "url": "http://hdl.handle.net/10147/305961",
+     "note": "HSA 年度报告 2012，历史文件"
+    },
+    {
+     "id": "10.5491/shaw.2012.3.2.104",
+     "title": "Can We Reduce Workplace Fatalities by Half?",
+     "authors": "David Soo Quee Koh",
+     "year": 2012,
+     "venue": "Safety and Health at Work",
+     "url": "https://doi.org/10.5491/shaw.2012.3.2.104",
+     "note": "评论，不涉及爱尔兰数据"
+    }
+   ],
+   "records_listed": 8
+  },
+  {
+   "id": "S2",
+   "query": "official occupational injury statistics revisions preliminary final reporting delay",
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "returned": 8,
+   "records": [
+    {
+     "id": "10.70010/oydr8300",
+     "title": "The costs of occupational injuries: A review of the literature",
+     "authors": "Martin Lebeau, Patrice Duguay",
+     "year": 2013,
+     "venue": "PhareSST",
+     "url": "https://doi.org/10.70010/oydr8300",
+     "note": "职业伤害成本文献综述，不涉及修订"
+    },
+    {
+     "id": "10.5089/9781451851052.001.a001",
+     "title": "Revisions Policy for Official Statistics: A Matter of Governance",
+     "authors": "Carol Carson, Sarmad Khawaja, Thomas Morrison",
+     "year": null,
+     "venue": "IMF Working Paper",
+     "url": "https://doi.org/10.5089/9781451851052.001.a001",
+     "note": "官方统计修订政策治理，方法学参照，不处理爱尔兰 HSA"
+    },
+    {
+     "id": "10.5271/sjweh.4331",
+     "title": "Asymmetric impact of the 2012 Occupational Health and Safety Law on occupational injury and disease reporting in Türkiye",
+     "authors": "Funda Ekimci Deniz, Zehra Nur Toreyin, Metin Akgun",
+     "year": 2026,
+     "venue": "Scandinavian Journal of Work, Environment & Health",
+     "url": "https://doi.org/10.5271/sjweh.4331",
+     "note": "土耳其报告制度与补偿监测，不涉及爱尔兰"
+    },
+    {
+     "id": "10.2139/ssrn.7616124",
+     "title": "Policy-Stage Composition and Revisions to Official Emissions Projections: Evidence from EU Climate Reporting",
+     "authors": "Avri Eitan",
+     "year": 2026,
+     "venue": "SSRN",
+     "url": "https://doi.org/10.2139/ssrn.7616124",
+     "note": "环境统计修订，不相关"
+    },
+    {
+     "id": "10.17760/d20000266",
+     "title": "Risk assessment in the work environment of adolescents and their attainment of occupational injury or illness as young adult workers",
+     "authors": "John Michael Price",
+     "year": 2010,
+     "venue": "Northeastern University",
+     "url": "https://doi.org/10.17760/d20000266",
+     "note": "青年工人伤害，不相关"
+    },
+    {
+     "id": "10.1007/s10903-026-01997-7",
+     "title": "Occupational Injuries and Illnesses Under the Employment Permit System: Exploring Perceptions and Responses of Migrant Workers in South Korea",
+     "authors": "Hayoung Lee, Myung-Joo Kang, Seung-Sup Kim",
+     "year": 2026,
+     "venue": "Journal of Immigrant and Minority Health",
+     "url": "https://doi.org/10.1007/s10903-026-01997-7",
+     "note": "韩国移民工人，不相关"
+    },
+    {
+     "id": "10.1177/030802265301600417",
+     "title": "Final Examinations",
+     "authors": "Unknown",
+     "year": 1953,
+     "venue": "Occupational Therapy",
+     "url": "https://doi.org/10.1177/030802265301600417",
+     "note": "不相关（检索噪声）"
+    },
+    {
+     "id": "10.1177/030802265301600228",
+     "title": "Final Examinations",
+     "authors": "Unknown",
+     "year": 1953,
+     "venue": "Occupational Therapy",
+     "url": "https://doi.org/10.1177/030802265301600228",
+     "note": "不相关（检索噪声）"
+    }
+   ],
+   "records_listed": 8
+  },
+  {
+   "id": "S3",
+   "query": "work-related injury underreporting Labour Force Survey versus administrative compensation statistics comparison",
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "returned": 8,
+   "records": [
+    {
+     "id": "10.1136/oem.60.9.e10",
+     "title": "Age related differences in work injuries and permanent impairment: a comparison of workers' compensation claims among adolescents, young adults, and adults",
+     "authors": "Curtis Breslin, Mieke W Koehoorn, Peter M. Smith, Michael Manno",
+     "year": 2003,
+     "venue": "Occupational and Environmental Medicine",
+     "url": "https://doi.org/10.1136/oem.60.9.e10",
+     "note": "补偿申报数据与年龄，不涉及爱尔兰三来源并列"
+    },
+    {
+     "id": "10.1787/263547645240",
+     "title": "Comparison of labour market data from the Labour Force Survey and CRAM",
+     "authors": "OECD",
+     "year": null,
+     "venue": "OECD",
+     "url": "https://doi.org/10.1787/263547645240",
+     "note": "LFS 与行政数据比较，图表片段"
+    },
+    {
+     "id": "W2905930463",
+     "title": "The Determinants of Injury Compensation Claims in a Universal Claims Environment",
+     "authors": "Michelle Poland",
+     "year": 2018,
+     "venue": "University of Otago",
+     "url": "https://ourarchive.otago.ac.nz/esploro/outputs/doctoral/The-Determinants-of-Injury-Compensation-Claims/9926479630301891",
+     "note": "新西兰补偿申报决定因素，不涉及爱尔兰"
+    },
+    {
+     "id": "10.3390/ijerph17062015",
+     "title": "Characterising the Burden of Work-Related Injuries in South Australia: A 15-Year Data Analysis",
+     "authors": "Jianjun Xiang, Murthy Mittinty, Michael Tong, Peng Bi et al.",
+     "year": 2020,
+     "venue": "International Journal of Environmental Research and Public Health",
+     "url": "https://doi.org/10.3390/ijerph17062015",
+     "note": "南澳补偿申报负担，不涉及爱尔兰"
+    },
+    {
+     "id": "10.1596/21042",
+     "title": "Results of the Kosovo 2013: Labour Force Survey",
+     "authors": "Kosovo Agency of Statistics",
+     "year": 2014,
+     "venue": "World Bank",
+     "url": "https://doi.org/10.1596/21042",
+     "note": "不相关"
+    },
+    {
+     "id": "10.1787/dab65f87-en",
+     "title": "Labour Force Statistics: Population and labour force (Edition 2017)",
+     "authors": "OECD",
+     "year": 2018,
+     "venue": "OECD Employment and Labour Market Statistics",
+     "url": "https://doi.org/10.1787/dab65f87-en",
+     "note": "不相关"
+    },
+    {
+     "id": "W2586369030",
+     "title": "Seafarers' claims for compensation following workplace injuries and death in China",
+     "authors": "Desai Shan",
+     "year": 2017,
+     "venue": "Cardiff University",
+     "url": "https://orca.cardiff.ac.uk/id/eprint/97925/12/Desai%20Shan%20Final%20Thesis-Nosig.pdf",
+     "note": "不相关"
+    },
+    {
+     "id": "10.1787/de2626b5-en",
+     "title": "Labour Force Statistics: Population and labour force (Edition 2019/1)",
+     "authors": "OECD",
+     "year": 2020,
+     "venue": "OECD Employment and Labour Market Statistics",
+     "url": "https://doi.org/10.1787/de2626b5-en",
+     "note": "不相关"
+    }
+   ],
+   "records_listed": 8
+  },
+  {
+   "id": "S4",
+   "query": "occupational injury fatality rate denominator employment series official statistics comparability European",
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "returned": 8,
+   "records": [
+    {
+     "id": "10.1002/ajim.20057",
+     "title": "The effect of rate denominator source on US fatal occupational injury rate estimates",
+     "authors": "David Richardson, Dana Loomis, A. John Bailer, James Bena",
+     "year": 2004,
+     "venue": "American Journal of Industrial Medicine",
+     "url": "https://doi.org/10.1002/ajim.20057",
+     "note": "分母来源（CPS 与另一来源）改变美国致命职业伤害率估计，与本审计分母参考期问题直接相关的方 法参照"
+    },
+    {
+     "id": "10.71445/umbd.1931952",
+     "title": "Fatal Occupational Accidents in Türkiye: A Comparative Analysis with European Countries and an Evaluation of Official and Alternative Data Sources",
+     "authors": "Huseyin Ceylan, Vakkas Dogan",
+     "year": 2026,
+     "venue": "Uluborlu Mesleki Bilimler Dergisi",
+     "url": "https://doi.org/10.71445/umbd.1931952",
+     "note": "土耳其官方与替代数据源比较及欧洲对照，方法学参照，不涉及爱尔兰"
+    },
+    {
+     "id": "10.1177/0282423x251331330",
+     "title": "Challenges and Future Directions for International and Cross-Cultural Comparability",
+     "authors": "Julie de Jong",
+     "year": 2025,
+     "venue": "Journal of Official Statistics",
+     "url": "https://doi.org/10.1177/0282423x251331330",
+     "note": "跨文化可比性，阶段 1 已录方法学参照"
+    },
+    {
+     "id": "10.1186/s40621-023-00423-y",
+     "title": "Temporal trends in occupational injuries treated in US emergency departments, 2012–2019",
+     "authors": "Eric Wayne Lundstrom, Scott A. Hendricks, Suzanne M. Marsh, Ruchi Bhandari et al.",
+     "year": 2023,
+     "venue": "Injury Epidemiology",
+     "url": "https://doi.org/10.1186/s40621-023-00423-y",
+     "note": "美国急诊监测，不涉及爱尔兰"
+    },
+    {
+     "id": "10.26616/nioshpub99107",
+     "title": "NIOSH special hazard review: identifying high-risk small business industries",
+     "authors": "NIOSH",
+     "year": 1999,
+     "venue": "NIOSH",
+     "url": "https://doi.org/10.26616/nioshpub99107",
+     "note": "不相关"
+    },
+    {
+     "id": "10.1002/9781394257812.app1",
+     "title": "Appendix: Occupational Electrical Injury and Fatality Statistics",
+     "authors": "Unknown",
+     "year": 2025,
+     "venue": "Hidden Risk in Occupational Electrical Safety",
+     "url": "https://doi.org/10.1002/9781394257812.app1",
+     "note": "不相关"
+    },
+    {
+     "id": "10.1080/02331887808801456",
+     "title": "Comparability of special distributions",
+     "authors": "Bernd Lisek",
+     "year": 1978,
+     "venue": "Series Statistics",
+     "url": "https://doi.org/10.1080/02331887808801456",
+     "note": "不相关"
+    },
+    {
+     "id": "10.5271/sjweh.4331",
+     "title": "Asymmetric impact of the 2012 Occupational Health and Safety Law on occupational injury and disease reporting in Turkiye",
+     "authors": "Funda Ekimci Deniz, Zehra Nur Toreyin, Metin Akgun",
+     "year": 2026,
+     "venue": "Scandinavian Journal of Work, Environment & Health",
+     "url": "https://doi.org/10.5271/sjweh.4331",
+     "note": "同 S2，重复返回"
+    }
+   ],
+   "records_listed": 8
+  },
+  {
+   "id": "S5",
+   "query": "European Journal of Public Health occupational injury surveillance statistics work-related fatalities",
+   "sources": [
+    "OpenAlex"
+   ],
+   "returned": 10,
+   "records": [
+    {
+     "id": "10.1093/epirev/mxg010",
+     "title": "Injury Surveillance",
+     "authors": "J. M. Horan, Sue Mallonee",
+     "year": 2003,
+     "venue": "Epidemiologic Reviews",
+     "url": "https://doi.org/10.1093/epirev/mxg010",
+     "note": "伤害监测综述，方法学参照"
+    },
+    {
+     "id": "10.3390/ijerph17207631",
+     "title": "The Italian National Surveillance System for Occupational Injuries: Conceptual Framework and Fatal Outcomes, 2002–2016",
+     "authors": "Giuseppe Campo, Luca Cegolon, Diego de Merich, Giuseppe Mastrangelo et al.",
+     "year": 2020,
+     "venue": "International Journal of Environmental Research and Public Health",
+     "url": "https://doi.org/10.3390/ijerph17207631",
+     "note": "意大利国家职业伤害监测框架，邻近国家对照"
+    },
+    {
+     "id": "W1563036932",
+     "title": "Occupational fatalities amongst farm workers in Ireland, 1992 – 2008",
+     "authors": "David J. Meredith, John G. McNamara, Jim Grant",
+     "year": 2010,
+     "venue": "Teagasc Working Paper",
+     "url": "http://www.teagasc.ie/rural-economy/downloads/workingpapers/10wpre13.pdf",
+     "note": "爱尔兰农场死亡专项，不审计年度回顾"
+    },
+    {
+     "id": "10.1007/s10389-020-01427-4",
+     "title": "A systematic review of factors leading to occupational injuries and fatalities",
+     "authors": "Joana Eva Dodoo, Hosam Al-Samarraie",
+     "year": 2021,
+     "venue": "Journal of Public Health",
+     "url": "https://doi.org/10.1007/s10389-020-01427-4",
+     "note": "同 S1"
+    },
+    {
+     "id": "10.47895/amp.v55i6.3328",
+     "title": "Statistics on Trends of Occupational Injury and Related Injuries in the Philippines",
+     "authors": "Jinky Leilanie Lu",
+     "year": 2021,
+     "venue": "Acta Medica Philippina",
+     "url": "https://doi.org/10.47895/amp.v55i6.3328",
+     "note": "菲律宾官方序列，不涉及爱尔兰"
+    },
+    {
+     "id": "10.1016/j.ssci.2024.106419",
+     "title": "Rethinking paramedic occupational injury surveillance: A systems approach to better understanding paramedic work-related injury",
+     "authors": "Jason Kearney, Carlyn Muir, Paul M. Salmon, Karen L. Smith",
+     "year": 2024,
+     "venue": "Safety Science",
+     "url": "https://doi.org/10.1016/j.ssci.2024.106419",
+     "note": "澳洲救护人员监测，不涉及官方统计产品审计"
+    },
+    {
+     "id": "10.2105/ajph.94.10.1756",
+     "title": "Fatal Occupational Injury Rates in Southern and Non-Southern States, by Race and Hispanic Ethnicity",
+     "authors": "David B. Richardson, Dana P. Loomis, James Bena, A. John Bailer",
+     "year": 2004,
+     "venue": "American Journal of Public Health",
+     "url": "https://doi.org/10.2105/ajph.94.10.1756",
+     "note": "美国致命率与分母，方法学参照"
+    },
+    {
+     "id": "10.1007/b107235",
+     "title": "Occupational and Public Health Risks",
+     "authors": "Judith Murawski",
+     "year": 2005,
+     "venue": "The Handbook of Environmental Chemistry",
+     "url": "https://doi.org/10.1007/b107235",
+     "note": "不相关"
+    },
+    {
+     "id": "10.1136/oem.2004.016667",
+     "title": "The impact of overtime and long work hours on occupational injuries and illnesses: new evidence from the United States",
+     "authors": "Allard E. Dembe, J. Bianca Erickson, Rachel Delbos, Steven M. Banks",
+     "year": 2005,
+     "venue": "Occupational and Environmental Medicine",
+     "url": "https://doi.org/10.1136/oem.2004.016667",
+     "note": "工时与伤害，不相关"
+    },
+    {
+     "id": "10.18488/journal.1/2015.5.6/1.6.341.354",
+     "title": "Future of Occupational Injuries",
+     "authors": "Simo T. Salminen, Donghyun Seo",
+     "year": 2015,
+     "venue": "International Journal of Asian Social Science",
+     "url": "https://doi.org/10.18488/journal.1/2015.5.6/1.6.341.354",
+     "note": "综述，不相关"
+    }
+   ],
+   "records_listed": 10
+  }
+ ],
+ "gap_conclusion": "5 组查询共 42 条返回记录（保留列出 42 条）中，无一条以爱尔兰 HSA Annual Review of Workplace Injuries, Illnesses and Fatalities（2022–2023 至 2024–2025 三版）、2026-01-05 初步死亡新闻稿或 CSO 表 3.2 为审计对象。最接近为 ESRI RS40 2015 与 BKMNEXT358 2018（QNHS 自报与单一行业）与 Money 2014（THOR 临床监测），阶段 1 已录。新增可作方法学参照：Richardson 等 2004 分母来源对致命率估计的影响、Ceylan 与 Dogan 2026 官方与替代数据源比较、Wiatrowski 2013 官方数据用于预防、Horan 与 Mallonee 2003 伤害监测综述、Campo 等 2020 意大利监测框架。",
+ "records_total_listed": 42,
+ "records_total_returned": 42
+}

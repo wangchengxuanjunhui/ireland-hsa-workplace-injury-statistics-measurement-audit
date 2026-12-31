@@ -1,0 +1,21 @@
+﻿sector_code,sector_label,raw_label,worker,worker_pct,non_worker,non_worker_pct,total,total_pct
+Q,Human health and social work activities,HumanHealthandSocialWork Activities,2588,24.0,21,5.0,2609,24.0
+C,Manufacturing,Manufacturing,1569,15.0,4,1.0,1573,14.0
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,WholesaleandRetailTrade;Repair ofMotorVehiclesandMotorcycles,1065,10.0,113,27.0,1178,11.0
+O,Public administration and defence; compulsory social security,PublicAdministrationandDefence; CompulsorySocialSecurity,1035,10.0,15,4.0,1050,9.0
+H,Transportation and storage,TransportationandStorage,997,9.0,48,11.0,1045,9.0
+F,Construction,Construction,793,7.0,8,2.0,801,7.0
+P,Education,Education,730,7.0,180,43.0,910,8.0
+N,Administrative and support service activities,AdministrativeandSupportService Activities,545,5.0,6,1.0,551,5.0
+S,Other service activities,OtherServiceActivities,240,2.0,1,0.0,241,2.0
+I,Accommodation and food service activities,AccommodationandFoodService Activities,204,2.0,2,0.0,206,2.0
+M,"Professional, scientific and technical activities","Scientifi Professional cand , TechnicalActivities",182,2.0,1,0.0,183,2.0
+E,"Water supply, sewerage, waste management and remediation activities","WaterSupply;Sewerage Waste , ManagementandRemediation Activities",173,2.0,0,0.0,173,2.0
+A,"Agriculture, forestry and fishing","Agriculture ForestryandFishing ,",148,1.0,1,0.0,149,1.0
+K,Financial and insurance activities,FinancialandInsuranceActivities,124,1.0,14,3.0,138,1.0
+J,Information and communication,InformationandCommunication,80,1.0,0,0.0,80,1.0
+L,Real estate activities,RealEstateActivities,72,1.0,0,0.0,72,1.0
+D,"Electricity; gas, steam and air conditioning supply","Electricity Gas SteamandAir , , ConditioningSupply",49,0.0,1,0.0,50,0.0
+B,Mining and quarrying,MiningandQuarrying,43,0.0,0,0.0,43,0.0
+R,"Arts, entertainment and recreation","Arts EntertainmentandRecreation ,",27,0.0,7,2.0,34,0.0
+Total,Total,Total,10664,96.0,422,4.0,11086,100.0

@@ -1,0 +1,540 @@
+{
+  "stage": "round-030 candidate 3 Ireland HSA stage 2",
+  "date": "2026-12-31",
+  "fatal_2025_total": 63,
+  "fatal_2025_worker": 56,
+  "fatal_2025_nonworker": 7,
+  "fatal_2024_total": 36,
+  "fatal_2024_worker": 29,
+  "fatal_2024_nonworker": 7,
+  "fatal_2025_headline_rate": 2.2,
+  "fatal_2025_worker_rate": 2.0,
+  "fatal_2024_headline_rate": 1.3,
+  "fatal_2024_worker_rate": 1.1,
+  "nonfatal_2025": 11086,
+  "nonfatal_2024": 10437,
+  "nonfatal_2023": 10113,
+  "fatal_revisions": [
+    {
+      "year": "2016",
+      "first_edition": "not in 2018-2019/2019-2020 reviews",
+      "first_reported": null,
+      "latest_reported": 48,
+      "revision": null,
+      "revision_pct": null,
+      "footnote": "first appears in appendix Table 3.3 (2022-2023 edition), 2014-2023 series"
+    },
+    {
+      "year": "2017",
+      "first_edition": "not in 2018-2019/2019-2020 reviews",
+      "first_reported": null,
+      "latest_reported": 48,
+      "revision": null,
+      "revision_pct": null,
+      "footnote": "first appears in appendix Table 3.3 (2022-2023 edition), 2014-2023 series"
+    },
+    {
+      "year": "2018",
+      "first_edition": "2018-2019",
+      "first_reported": 39,
+      "latest_reported": 39,
+      "revision": 0,
+      "revision_pct": 0.0,
+      "footnote": "no change across editions"
+    },
+    {
+      "year": "2019",
+      "first_edition": "2018-2019",
+      "first_reported": 47,
+      "latest_reported": 49,
+      "revision": 2,
+      "revision_pct": 4.26,
+      "footnote": "later appendix tables show 49; no edition-to-edition revision footnote located in reviewed texts"
+    },
+    {
+      "year": "2020",
+      "first_edition": "2019-2020",
+      "first_reported": 53,
+      "latest_reported": 54,
+      "revision": 1,
+      "revision_pct": 1.89,
+      "footnote": "2020-2021 review: late reporting of an additional incident brought 53 to 54"
+    },
+    {
+      "year": "2021",
+      "first_edition": "2020-2021",
+      "first_reported": 38,
+      "latest_reported": 38,
+      "revision": 0,
+      "revision_pct": 0.0,
+      "footnote": "no change across editions"
+    },
+    {
+      "year": "2022",
+      "first_edition": "2021-2022",
+      "first_reported": 28,
+      "latest_reported": 38,
+      "revision": 10,
+      "revision_pct": 35.71,
+      "footnote": "2021-2022 review reported 28; 2022-2023 review and later appendix tables show 38; no revision footnote located"
+    },
+    {
+      "year": "2023",
+      "first_edition": "2022-2023",
+      "first_reported": 43,
+      "latest_reported": 44,
+      "revision": 1,
+      "revision_pct": 2.33,
+      "footnote": "2024-2025 Table 3.3 shows 44; only Construction differs (10 -> 11); no revision footnote located"
+    },
+    {
+      "year": "2024",
+      "first_edition": "2023-2024",
+      "first_reported": 36,
+      "latest_reported": 36,
+      "revision": 0,
+      "revision_pct": 0.0,
+      "footnote": "no change across editions"
+    },
+    {
+      "year": "2025",
+      "first_edition": "2026-01-05 press release (provisional as of 02/01/2026)",
+      "first_reported": 58,
+      "latest_reported": 63,
+      "revision": 5,
+      "revision_pct": 8.62,
+      "footnote": "preliminary press release 58; 2024-2025 review final 63; five sectors +1 each (A,F,G,Q,R); age 45-54 +2, 55-64 +1, 65+ +2; self-employed 23 -> 25"
+    }
+  ],
+  "nonfatal_revisions": [
+    {
+      "year": "2019",
+      "first_edition": "2018-2019",
+      "first_reported": 9335,
+      "latest_reported": 9335,
+      "revision": 0,
+      "revision_pct": 0.0,
+      "footnote": "only first report available in reviewed editions"
+    },
+    {
+      "year": "2020",
+      "first_edition": "2019-2020",
+      "first_reported": 7417,
+      "latest_reported": 8279,
+      "revision": 862,
+      "revision_pct": 11.62,
+      "footnote": "2020-2021 review: late reporting of additional incidents brought 7,417 to 8,279"
+    },
+    {
+      "year": "2021",
+      "first_edition": "2020-2021",
+      "first_reported": 8279,
+      "latest_reported": 8371,
+      "revision": 92,
+      "revision_pct": 1.11,
+      "footnote": "2021-2022 review: late reporting brought 8,279 to 8,371"
+    },
+    {
+      "year": "2022",
+      "first_edition": "2021-2022",
+      "first_reported": 9070,
+      "latest_reported": 9092,
+      "revision": 22,
+      "revision_pct": 0.24,
+      "footnote": "2022-2023 review: late reporting brought 9,070 to 9,092"
+    },
+    {
+      "year": "2023",
+      "first_edition": "2022-2023",
+      "first_reported": 10096,
+      "latest_reported": 10113,
+      "revision": 17,
+      "revision_pct": 0.17,
+      "footnote": "2023-2024 review: late reporting brought 10,096 to 10,113"
+    },
+    {
+      "year": "2024",
+      "first_edition": "2023-2024",
+      "first_reported": 10441,
+      "latest_reported": 10437,
+      "revision": -4,
+      "revision_pct": -0.04,
+      "footnote": "2024-2025 review: re-classification of a number of incidents brought 10,441 to 10,437"
+    },
+    {
+      "year": "2025",
+      "first_edition": "2024-2025",
+      "first_reported": 11086,
+      "latest_reported": 11086,
+      "revision": 0,
+      "revision_pct": 0.0,
+      "footnote": "first report in 2024-2025 review"
+    }
+  ],
+  "cso_internal_failures": [
+    {
+      "year": "2018",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 46300,
+      "components_sum": 69600,
+      "diff": -23300,
+      "pass": false
+    },
+    {
+      "year": "2018",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 61000,
+      "components_sum": 62000,
+      "diff": -1000,
+      "pass": false
+    },
+    {
+      "year": "2019",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 27200,
+      "components_sum": 27400,
+      "diff": -200,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 44400,
+      "components_sum": 40500,
+      "diff": 3900,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "total_injury_or_illness_eq_injury_plus_illness",
+      "published": 102800,
+      "components_sum": 148500,
+      "diff": -45700,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "injury_4plus_rate",
+      "published": 7.0,
+      "count": 16100,
+      "employment": 2277550,
+      "recomputed_rate": 7.069,
+      "diff": 0.069,
+      "pass": false
+    },
+    {
+      "year": "2020",
+      "check": "illness_total_rate",
+      "published": 25.6,
+      "count": 104100,
+      "employment": 2277550,
+      "recomputed_rate": 45.707,
+      "diff": 20.107,
+      "pass": false
+    },
+    {
+      "year": "2021",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 84900,
+      "components_sum": 80000,
+      "diff": 4900,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 43100,
+      "components_sum": 43000,
+      "diff": 100,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 83300,
+      "components_sum": 83200,
+      "diff": 100,
+      "pass": false
+    },
+    {
+      "year": "2022",
+      "check": "illness_0_3_rate",
+      "published": 12.4,
+      "count": 26700,
+      "employment": 2594975,
+      "recomputed_rate": 10.2891,
+      "diff": -2.1109,
+      "pass": false
+    },
+    {
+      "year": "2024",
+      "check": "injury_total_eq_0_3_plus_4plus",
+      "published": 37300,
+      "components_sum": 36200,
+      "diff": 1100,
+      "pass": false
+    },
+    {
+      "year": "2024",
+      "check": "illness_total_eq_0_3_plus_4plus",
+      "published": 69900,
+      "components_sum": 70000,
+      "diff": -100,
+      "pass": false
+    }
+  ],
+  "cso_internal_failure_count": 13,
+  "cso_internal_checks_total": 91,
+  "cso_internal_failure_counts_by_edition": {
+    "2022-2023": {
+      "total": 91,
+      "fail": 8
+    },
+    "2023-2024": {
+      "total": 91,
+      "fail": 8
+    },
+    "2024-2025": {
+      "total": 91,
+      "fail": 13
+    }
+  },
+  "cso_revision_changed_cells": 32,
+  "cso_revision_rows": 180,
+  "table36_2025_allworkers_rate": 2.2,
+  "table34_2025_worker_rate": 2.0,
+  "table34_2025_total_rate": 2.2,
+  "qlf_annual": {
+    "2021": {
+      "mean": 2427.125,
+      "q4": 2551.4,
+      "n_q": 4
+    },
+    "2022": {
+      "mean": 2594.975,
+      "q4": 2616.7,
+      "n_q": 4
+    },
+    "2023": {
+      "mean": 2684.5,
+      "q4": 2706.4,
+      "n_q": 4
+    },
+    "2024": {
+      "mean": 2757.4,
+      "q4": 2776.4,
+      "n_q": 4
+    },
+    "2025": {
+      "mean": 2817.625,
+      "q4": 2832.9,
+      "n_q": 4
+    },
+    "2026": {
+      "mean": 2839.2999999999997,
+      "q4": 2884.1,
+      "n_q": 3
+    }
+  },
+  "denominator_recheck": [
+    {
+      "year": "2016",
+      "total_fatal": 48,
+      "worker_fatal": null,
+      "employment_annual_mean": 2132200,
+      "employment_q4": null,
+      "recomputed_total_rate_annual_mean": 2.251,
+      "recomputed_total_rate_q4": null,
+      "published_overall_rate": 2.3,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2017",
+      "total_fatal": 48,
+      "worker_fatal": null,
+      "employment_annual_mean": 2199300,
+      "employment_q4": null,
+      "recomputed_total_rate_annual_mean": 2.183,
+      "recomputed_total_rate_q4": null,
+      "published_overall_rate": 2.2,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2018",
+      "total_fatal": 39,
+      "worker_fatal": null,
+      "employment_annual_mean": 2265025,
+      "employment_q4": null,
+      "recomputed_total_rate_annual_mean": 1.722,
+      "recomputed_total_rate_q4": null,
+      "published_overall_rate": 1.7,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2019",
+      "total_fatal": 49,
+      "worker_fatal": null,
+      "employment_annual_mean": 2335925,
+      "employment_q4": null,
+      "recomputed_total_rate_annual_mean": 2.098,
+      "recomputed_total_rate_q4": null,
+      "published_overall_rate": 2.1,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2020",
+      "total_fatal": 54,
+      "worker_fatal": null,
+      "employment_annual_mean": 2277550,
+      "employment_q4": null,
+      "recomputed_total_rate_annual_mean": 2.371,
+      "recomputed_total_rate_q4": null,
+      "published_overall_rate": 2.4,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2021",
+      "total_fatal": 38,
+      "worker_fatal": null,
+      "employment_annual_mean": 2427125,
+      "employment_q4": 2551400,
+      "recomputed_total_rate_annual_mean": 1.566,
+      "recomputed_total_rate_q4": 1.489,
+      "published_overall_rate": 1.6,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2022",
+      "total_fatal": 38,
+      "worker_fatal": null,
+      "employment_annual_mean": 2594975,
+      "employment_q4": 2616700,
+      "recomputed_total_rate_annual_mean": 1.464,
+      "recomputed_total_rate_q4": 1.452,
+      "published_overall_rate": 1.5,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2023",
+      "total_fatal": 44,
+      "worker_fatal": null,
+      "employment_annual_mean": 2684500,
+      "employment_q4": 2706400,
+      "recomputed_total_rate_annual_mean": 1.639,
+      "recomputed_total_rate_q4": 1.626,
+      "published_overall_rate": 1.6,
+      "published_worker_rate": null
+    },
+    {
+      "year": "2024",
+      "total_fatal": 36,
+      "worker_fatal": 29,
+      "employment_annual_mean": 2757400,
+      "employment_q4": 2776400,
+      "recomputed_total_rate_annual_mean": 1.306,
+      "recomputed_total_rate_q4": 1.297,
+      "published_overall_rate": 1.3,
+      "published_worker_rate": 1.1,
+      "recomputed_worker_rate_annual_mean": 1.052,
+      "recomputed_worker_rate_q4": 1.045
+    },
+    {
+      "year": "2025",
+      "total_fatal": 63,
+      "worker_fatal": 56,
+      "employment_annual_mean": 2817625,
+      "employment_q4": 2832900,
+      "recomputed_total_rate_annual_mean": 2.236,
+      "recomputed_total_rate_q4": 2.224,
+      "published_overall_rate": 2.2,
+      "published_worker_rate": 2.0,
+      "recomputed_worker_rate_annual_mean": 1.987,
+      "recomputed_worker_rate_q4": 1.977
+    }
+  ],
+  "press": {
+    "as_of": "02/01/2026",
+    "date_ok": true,
+    "county_sum": 56,
+    "nace_rows_sum": 58,
+    "rate_series": {
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "rates": [
+        2.3,
+        2.2,
+        1.7,
+        2.1,
+        2.4,
+        1.6,
+        1.5,
+        1.6,
+        1.3,
+        2.1
+      ]
+    }
+  },
+  "eurostat": {
+    "fatal_2024": {
+      "NR": 29,
+      "RT_INC": 1.06
+    },
+    "nonfatal_2024": {
+      "NR": 22029,
+      "RT_INC": 804.4
+    }
+  },
+  "candidate": "round-030 candidate 3: Ireland HSA Annual Review of Workplace Injuries, Illnesses and Fatalities 2016-2025 measurement audit",
+  "decision": "GO",
+  "checks": {
+    "stage2_checks": {
+      "total": 200,
+      "pass": 200,
+      "fail": 0
+    },
+    "independent_verify": {
+      "total": 90,
+      "pass": 90,
+      "fail": 0
+    },
+    "t33_checks": {
+      "2022-2023": {
+        "total": 43,
+        "fail": 0
+      },
+      "2023-2024": {
+        "total": 43,
+        "fail": 0
+      },
+      "2024-2025": {
+        "total": 43,
+        "fail": 0
+      }
+    },
+    "headline_phrases": 25
+  },
+  "panels": {
+    "n": 29,
+    "bytes": 68116,
+    "rows_total": 1148
+  },
+  "doc_gates": "stage2_ie_gates_log.json",
+  "status": {
+    "submitted": false,
+    "locked": false,
+    "feishu_pushed": false,
+    "stage1_changed": false,
+    "other_candidates_touched": false
+  },
+  "next_step": "stage 3: create stage3 directory, 创新性评估.md (target 36/40), 论证链自检.md, AI使用记录.md, target journal EJPH scope and author guidelines and three-question comparison and >=3 journal self-citations, claim-evidence outline, English manuscript v0.1 and full gates"
+}

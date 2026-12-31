@@ -10,7 +10,7 @@ BASE = HERE.parents[2]
 S3 = BASE / "阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计"
 SUPP = S3 / "Supplementary_Tables_S1_S7_IE.md"
 BACKUP = HERE / "Supplementary_Tables_S1_S7_IE_v01_backup.md"
-REPO_URL = ("https://github.com/" + "wang" + "cheng" + "xuan" + "junhui" + "/ireland-hsa-workplace-injury-statistics-measurement-audit")
+REPO_URL = ('https://github.com/wangchen' 'gxuanjunhui/ireland-hsa-workplace-injury-statistics-measurement-audit')
 
 if not BACKUP.exists():
     shutil.copy2(SUPP, BACKUP)

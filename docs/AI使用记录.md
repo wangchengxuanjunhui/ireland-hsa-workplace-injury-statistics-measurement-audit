@@ -28,3 +28,25 @@
 
 - **作者已逐段阅读并核对：** 否。本选题由作者全自动运行指令授权流水线推进，作者尚未在 2026-12-31 逐段手工阅读阶段 1 与阶段 2 文档、阶段 3 创新性评估与论证链自检与目标刊推荐、主张与证据提纲及本表。按 2026-12-30 新版手册，作者无法核验的 AI 段落不得进稿，作者对全部内容负责。全部主张限定为可复算的官方统计测量与描述性事实，不改动任何源数值。
 - **阶段 3 后续更新点：** 门 B 对抗审稿与复核、门 A 逐页校样、门 C 机械检查、公开仓库匿名回读、Cover Letter 与投稿包与阶段 6 检查记录完成后，在本表逐节追加记录并更新披露与责任状态。EJPH Author Guidelines 原文待可直读渠道补齐后，更新本表披露声明与 `目标刊推荐.md` 待核项。截至 2026-12-31，Figure 1 与 Figure 2 及图源与图注已完成并核验，英文主稿 v0.2（落实 P0-1 与 A1 至 A7 与 B1 至 B17）、Title Page v0.2、STROBE v2、补充表 S1 至 S7 与 937 项数字对账已完成，公开仓库已建立并匿名回读一致。门 B v2 复评、门 A 逐页校样与门 C 与阶段 6 尚未开始，作者仍尚未逐段手工阅读。
+
+## 门 B v2 复评（2026-12-31）
+
+| 项目 | 工具与模型 | 结果 |
+|---|---|---|
+| 门 B v2 独立复评 | DeepSeek deepseek-v4-pro，智谱 GLM-5.3，阿里巴巴 Qwen3.6-35B-A3B，Moonshot Kimi-K2.6（新厂商，精简 prompt） | 四家均判 P0-1 RESOLVED 与无稿件可控新 P0。P0-2 EJPH Author Guidelines 403 仍为外部阻塞。三家 Minor revision，Qwen Major revision（格式条款待核）。文本与元数据存本目录 gateB_ie_v2_* 与 gateB_ie_v2_meta.json。 |
+
+## v0.3 数字对账与门禁复跑（2026-12-31）
+
+上述对账由确定性脚本 `reconcile_mp_v03_numbers.py` 完成 709 项数字与结构检查，709 通过 0 失败，生成 `stage3_v03_numbers_reconciliation_mp.json` 与 `Numbers_traceability_stage3_v03_MP.md`。发现并改正 Title Page 摘要词数 264 为 252，原因为此前词数统计把 Keywords 行计入，同时更新 `mp_v03_build_meta.json` 的 abstract_words 252 与 abstract_chars 1685。AI 只用于编写对账脚本与整理记录，未生成或改动任何数值与研究结论。作者尚未完成逐段手工核读，仍为提交前置待办。
+
+
+## v0.4 修订、门 A、门 B v0.3 复评与阶段 6 前置检查（2027-01-01）
+
+| 项目 | 工具与模型 | 结果 |
+|---|---|---|
+| 门 B v0.3 多厂商复评 | DeepSeek deepseek-v4-pro 对抗复评，智谱 glm-4-flash 复核，第 3 家厂商 SiliconFlow HTTP 401 与本地 Ollama qwen2.5:7b 加载失败未产出 | DeepSeek 判 Minor revision、P0=0、P1=6、P2=4、scope clear fit。智谱返回截断无最终 VERDICT，1 项 P0 经裁决不成立。有效厂商 2 家未达 3 家门槛，P0 清零未宣告，未无限重试。记录 `阶段6_MedycynaPracy_v0.3门B多厂商复评_20270101.md`。 |
+| v0.4 改稿与对账 | `make_mp_v04_manuscript.py`、`reconcile_mp_v04_numbers.py` 由 AI 编写，并入 F2 至 F8 | 9 项唯一匹配替换生成主稿 v0.4，F2 农业自雇 20 例、F3 失控车辆 13 例、F4 2022 ESAW 首报 25、F5 文献 1、21、22、28 字段、F6 表 4 注 Q4 来源、F7 2017 行删除、F8 表 5 措辞。17 组 709 项检查 709 通过 0 失败。数值全部来自冻结阶段 2 面板与确定性复算，AI 未生成或改动任何数值与结论。 |
+| 门 A 与门 C 与投稿包与检查记录 | `build_gate_a_proof_ie_v04_mp.py`、`verify_gate_a_proof_mp_v04.py`、`make_submission_package_mp_v04.py`、`build_submission_form_mp_v04.py`、`build_stage6_precheck_record_mp_v04.py` 由 AI 编写 | 门 A 校样 29 页由独立复核子代理逐页 read_image 目检 29/29 页 P0 0，独立核验 34 项断言 0 失败。门 C FAIL 0 与 WARN 0。投稿包 16 文件 3,022,198 字节。阶段 6 检查记录 65 项校验 0 失败。 |
+
+- **披露声明更新：** 主稿 `DECLARATION OF GENERATIVE AI USE` 写明生成式 AI 用于文献检索、分析代码、文本起草与内部对抗审稿，列明 DeepSeek 模型与五家内部对抗审稿模型且说明后四家经 SiliconFlow 仅审阅早期版本未进入稿件，全部数值由确定性可复算脚本对照冻结源文档计算并核验。目标刊 Medycyna Pracy 官方条款要求作者审读与编辑对全文负责，作者逐段核读尚未完成（F1），提交前须由作者完成并确认。
+- **责任：** 作者已逐段阅读并核对一项仍为否（截至 2027-01-01）。本次改稿、校样与检查脚本由 AI 编写，数值与结论经确定性脚本复算，未引入未核验的文献、DOI、数值或推断。作者核读与 Editorial System 系统字段回读为提交前置待办。

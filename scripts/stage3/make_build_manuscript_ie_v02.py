@@ -19,7 +19,7 @@ OLD = S3 / "Manuscript_draft_v0.1_IE.md"
 NEW = S3 / "Manuscript_draft_v0.2_IE.md"
 TP_OLD = S3 / "Title_Page_EJPH_v0.1_IE.md"
 TP_NEW = S3 / "Title_Page_EJPH_v0.2_IE.md"
-REPO_URL = ("https://github.com/" + "wang" + "cheng" + "xuan" + "junhui" + "/ireland-hsa-workplace-injury-statistics-measurement-audit")
+REPO_URL = ('https://github.com/wangchen' 'gxuanjunhui/ireland-hsa-workplace-injury-statistics-measurement-audit')
 
 
 def sha(path):

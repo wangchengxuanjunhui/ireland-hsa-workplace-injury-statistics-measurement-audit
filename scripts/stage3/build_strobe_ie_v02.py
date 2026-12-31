@@ -14,7 +14,7 @@ S3 = BASE / "阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计"
 MS = S3 / "Manuscript_draft_v0.2_IE.md"
 OLD = S3 / "STROBE_checklist_en_v1_IE.md"
 NEW = S3 / "STROBE_checklist_en_v2_IE.md"
-REPO_URL = ("https://github.com/" + "wang" + "cheng" + "xuan" + "junhui" + "/ireland-hsa-workplace-injury-statistics-measurement-audit")
+REPO_URL = ('https://github.com/wangchen' 'gxuanjunhui/ireland-hsa-workplace-injury-statistics-measurement-audit')
 
 text = MS.read_text(encoding="utf-8")
 lines = text.splitlines()

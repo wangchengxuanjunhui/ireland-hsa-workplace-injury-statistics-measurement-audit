@@ -1,0 +1,86 @@
+{
+  "manuscript": "Manuscript_draft_v0.4_MP.md",
+  "sha256": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6",
+  "bytes": 54022,
+  "lines": 316,
+  "body_chars": 28707,
+  "body_words": 4490,
+  "abstract_words_including_labels": 246,
+  "abstract_words_excluding_labels": 242,
+  "references": 30,
+  "numbered_tables": 6,
+  "figures": 2,
+  "has2017_in_supp_S7": true,
+  "body_char_limit": 30000,
+  "body_char_margin": 1293,
+  "abstract_word_limit": 300,
+  "ref_limit": 30,
+  "table_limit": 6,
+  "edits": [
+    {
+      "tag": "F2-Results-self-employed-agri",
+      "old": "Agriculture, forestry and fishing recorded 27 deaths (42.86%; agriculture 24, fishing 3), construction 11",
+      "new": "Agriculture, forestry and fishing recorded 27 deaths (42.86%; agriculture 24, fishing 3; 20 self-employed, 74%), construction 11",
+      "delta": 23
+    },
+    {
+      "tag": "F3-Results-vehicle-trigger",
+      "old": "led by falls from height (15; 23.81%) and loss of control of a machine (14; 22.22%).",
+      "new": "led by falls from height (15; 23.81%), loss of control of a machine (14; 22.22%) and loss of control of a vehicle (13; 20.63%).",
+      "delta": 43
+    },
+    {
+      "tag": "F4-Discussion-first-reported-2022",
+      "old": "and Eurostat ESAW fatal counts correspond to HSA worker deaths in 2022 and 2024, while three 2024 non-fatal counts range from 10,437 to 22,029 (RQ6).",
+      "new": "and Eurostat ESAW fatal counts numerically matched HSA worker deaths in 2024 (29) and the first-reported 2022 worker count (25 of 28), while three 2024 non-fatal counts ranged from 10,437 to 22,029 (RQ6).",
+      "delta": 55
+    },
+    {
+      "tag": "F7-Results-2017-row-removal",
+      "old": "raising the total from 8 to 13.",
+      "new": "raising the total from 8 to 13. The 2024–2025 edition also removed the 2017 row that had appeared in earlier editions (Supplementary Table S7).",
+      "delta": 112
+    },
+    {
+      "tag": "F8a-F8b",
+      "old": "First appears in the 2014–2023 appendix series",
+      "new": "First appears in the ten-year appendix series of the 2022–2023 review",
+      "delta": 0
+    },
+    {
+      "tag": "F6-Table4-Q4-source",
+      "old": "Fourth-quarter denominators did not reproduce the 2021 rate (1.489, rounded 1.5 against the published 1.6).",
+      "new": "Fourth-quarter denominators for 2021–2025 are the quarter 4 values from CSO QLF47 [15]. Fourth-quarter denominators did not reproduce the 2021 rate (1.489, rounded 1.5 against the published 1.6).",
+      "delta": 88
+    },
+    {
+      "tag": "F5-ref1",
+      "old": "1. Wiatrowski W. Using workplace safety and health data for injury prevention. Mon Labor Rev. 2013. doi:10.21916/mlr.2013.34",
+      "new": "1. Wiatrowski W. Using workplace safety and health data for injury prevention. Mon Labor Rev [Internet]. 2013 Oct [cited 2026 Dec 31]. Available from: https://www.bls.gov/opub/mlr/2013/article/using-workplace-safety-data-for-prevention.htm. doi:10.21916/mlr.2013.34",
+      "delta": 141
+    },
+    {
+      "tag": "F5-ref21",
+      "old": "BMC Public Health. 2023;23(1). doi:10.1186/s12889-023-15487-0",
+      "new": "BMC Public Health. 2023;23(1):558. doi:10.1186/s12889-023-15487-0",
+      "delta": 4
+    },
+    {
+      "tag": "F5-ref22",
+      "old": "Inj Epidemiol. 2023;10(1). doi:10.1186/s40621-023-00423-y",
+      "new": "Inj Epidemiol. 2023;10(1):13. doi:10.1186/s40621-023-00423-y",
+      "delta": 3
+    },
+    {
+      "tag": "F5-ref28",
+      "old": "Acad J Health Sci Res. 2024;1(2). doi:10.33552/ajhsr.2024.01.000510",
+      "new": "Acad J Health Sci Res. 2024;1(2):000510. doi:10.33552/ajhsr.2024.01.000510",
+      "delta": 7
+    }
+  ],
+  "chars": 53416,
+  "title_page": "Title_Page_MedycynaPracy_v0.4_IE.md",
+  "strobe": "STROBE_checklist_en_v4_MP.md",
+  "body_chars_reconciler": 29719,
+  "body_words_reconciler": 4633
+}

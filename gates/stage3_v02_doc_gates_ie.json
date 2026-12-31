@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 10:56:56",
+  "generated_at": "2026-12-31 11:00:28",
   "documents": {
     "manuscript_v02": {
       "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Manuscript_draft_v0.2_IE.md",
@@ -5585,8 +5585,8 @@
           "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
           "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\论证链自检.md"
         ],
-        "returncode": 1,
-        "stdout": "字数: 24462\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 1 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 不通过\n",
+        "returncode": 0,
+        "stdout": "字数: 24462\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
         "stderr": ""
       },
       "gate_text": {
@@ -6338,7 +6338,7 @@
     },
     "ai_use_record_v02": {
       "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\AI使用记录.md",
-      "bytes": 16857,
+      "bytes": 16855,
       "writing_check": {
         "cmd": [
           "C:\\Python314\\python.exe",
@@ -6347,15 +6347,15 @@
           "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
           "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\AI使用记录.md"
         ],
-        "returncode": 1,
-        "stdout": "字数: 9080\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 1 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 不通过\n",
+        "returncode": 0,
+        "stdout": "字数: 9080\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
         "stderr": ""
       },
       "gate_text": {
         "ok": true,
         "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\AI使用记录.md",
         "kind": "md",
-        "chars": 10117,
+        "chars": 10116,
         "fail": 0,
         "warn": 0,
         "findings": [],
@@ -6365,7 +6365,7 @@
       "writing_gate": [
         {
           "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\AI使用记录.md",
-          "chars": 10117,
+          "chars": 10116,
           "level": "PASS",
           "reason": "无阻断项、无警告项",
           "ai": {
@@ -6602,7 +6602,178 @@
         }
       ],
       "writing_gate_rc": 0
+    },
+    "v02_record": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段3_v0.2_修订与公开仓库记录_20261231.md",
+      "bytes": 7275,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "-X",
+          "utf8",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段3_v0.2_修订与公开仓库记录_20261231.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 4034\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段3_v0.2_修订与公开仓库记录_20261231.md",
+        "kind": "md",
+        "chars": 4491,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "gate_text_rc": 0,
+      "writing_gate": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\阶段3_v0.2_修订与公开仓库记录_20261231.md",
+          "chars": 4491,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 56.9,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 11.0,
+                "len": 54
+              },
+              {
+                "index": 1,
+                "score": 6.5,
+                "len": 284
+              },
+              {
+                "index": 2,
+                "score": 4.0,
+                "len": 12
+              },
+              {
+                "index": 3,
+                "score": 19.0,
+                "len": 294
+              },
+              {
+                "index": 4,
+                "score": 23.0,
+                "len": 127
+              },
+              {
+                "index": 5,
+                "score": 24.0,
+                "len": 119
+              },
+              {
+                "index": 6,
+                "score": 25.5,
+                "len": 278
+              },
+              {
+                "index": 7,
+                "score": 11.0,
+                "len": 79
+              },
+              {
+                "index": 8,
+                "score": 11.0,
+                "len": 65
+              },
+              {
+                "index": 9,
+                "score": 5.3,
+                "len": 16
+              },
+              {
+                "index": 10,
+                "score": 45.7,
+                "len": 796
+              },
+              {
+                "index": 11,
+                "score": 14.5,
+                "len": 393
+              },
+              {
+                "index": 12,
+                "score": 16.0,
+                "len": 202
+              },
+              {
+                "index": 13,
+                "score": 4.7,
+                "len": 14
+              },
+              {
+                "index": 14,
+                "score": 34.5,
+                "len": 423
+              },
+              {
+                "index": 15,
+                "score": 25.5,
+                "len": 153
+              },
+              {
+                "index": 16,
+                "score": 34.6,
+                "len": 369
+              },
+              {
+                "index": 17,
+                "score": 3.3,
+                "len": 10
+              },
+              {
+                "index": 18,
+                "score": 21.0,
+                "len": 111
+              },
+              {
+                "index": 19,
+                "score": 8.8,
+                "len": 25
+              },
+              {
+                "index": 20,
+                "score": 0.0,
+                "len": 411
+              },
+              {
+                "index": 21,
+                "score": 2.7,
+                "len": 8
+              },
+              {
+                "index": 22,
+                "score": 13.2,
+                "len": 214
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "20 组：structure 23、abstract 22、table1a 67…",
+              "line": 22,
+              "paragraph": 8,
+              "offset": 2936
+            }
+          ],
+          "suppressed": []
+        }
+      ],
+      "writing_gate_rc": 0
     }
   },
-  "all_pass": false
+  "all_pass": true
 }

@@ -1,11 +1,11 @@
 {
   "repository": "ireland-hsa-workplace-injury-statistics-measurement-audit",
   "generated_at": "2027-01-01",
-  "file_count": 109,
+  "file_count": 125,
   "files": {
     "README.md": {
-      "bytes": 5586,
-      "sha256": "c106e3444d3d9cbd2ffab131f588423fe32cbe5ed6eda8da2daba252e1071e29"
+      "bytes": 5947,
+      "sha256": "b85b33169a0a2f82a0d8ae69c74f7d7e61a8fb697b02dbaf170fc360dc71ca7f"
     },
     "data/derived/stage1_ie_data_check.json": {
       "bytes": 46488,
@@ -196,20 +196,20 @@
       "sha256": "5dfcec351621c9ff7682f63f3b7fc34975b3a124405511e531273dc13b92e814"
     },
     "docs/AI使用记录.md": {
-      "bytes": 23321,
-      "sha256": "67fc8badadc5e39e40faf35ba17a82dfa75ac6c89b0a6618e9fc44c1b2fd4620"
+      "bytes": 26371,
+      "sha256": "ea9e4ef5680336c3693a5715d83bab89dbe8590869a39fdf19b07a728af7bcf2"
     },
     "docs/Numbers_traceability_stage3_v03_MP.md": {
       "bytes": 3494,
       "sha256": "4893c7eef14b358479be4c57a39167adbd46ff2545f42e6cd8acd05980f02208"
     },
-    "docs/STROBE_checklist_en_v5_MP.md": {
-      "bytes": 8668,
-      "sha256": "8a5b13f5f4692a616ad356744d143f2b08c1b041c6f2f772a6b4c08f4ed00ae0"
+    "docs/STROBE_checklist_en_v6_MP.md": {
+      "bytes": 8667,
+      "sha256": "c070caa5c08c39b839e93702171e8c028942dd871bae6759327dc6d45df5e6ff"
     },
     "docs/Supplementary_Tables_S1_S7_IE.md": {
       "bytes": 51795,
-      "sha256": "f39c8a24b4eb9a0b53fd14adb74fd36a285fbf1b046cb14d5f4039bb3415142d"
+      "sha256": "111cc6ceb5ae143c995c9d6e0464dc160b8ee16166e47c8e7ad312c7aff55fa1"
     },
     "docs/主张与证据提纲.md": {
       "bytes": 26174,
@@ -228,8 +228,8 @@
       "sha256": "74f0f255673a2c7836cd4013aa517fa670ef719b92d508b2cc97b65d996cb55d"
     },
     "docs/论证链自检.md": {
-      "bytes": 59592,
-      "sha256": "5fb08b2d8ba1e70fda07a4911f035ed0bd9a0f81423ee98a88ccbb3269f89bb0"
+      "bytes": 63932,
+      "sha256": "aa0f7129e5f41dcbc25f8245cebd203db58025969e8ae133627ff299100d4f06"
     },
     "docs/阶段3_门B_v1对抗审稿与裁决记录_20261231.md": {
       "bytes": 11945,
@@ -266,6 +266,38 @@
     "docs/阶段6_MedycynaPracy_v0.5附属文件同步与投稿包重建记录_20270101.md": {
       "bytes": 4723,
       "sha256": "843c02083e0957422a8d4c516af3300f93e40a9d6f63a8e0d7a7f439362292b5"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6关键词补第6个与统一小写改稿记录_20270101.md": {
+      "bytes": 3878,
+      "sha256": "0c126c95f1f34e4c4266a60a168ac43c028967a2e2fd54edaa8aafcf02661835"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6投稿包重建与文档门禁记录_20270101.md": {
+      "bytes": 3767,
+      "sha256": "7c27bca9061c7b02b4e3acee0ac99b2d111760de54701abe453837fd731a27d5"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6投稿系统填报信息表更新记录_20270101.md": {
+      "bytes": 2802,
+      "sha256": "b53333d004296da85d1b004b3e4f58715f8efb5104f06d5327c85c77e1d61d33"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6提交前检查记录同步更新记录_20270101.md": {
+      "bytes": 4383,
+      "sha256": "8c7d34ac833c751f332998549ce6ffd552791bc0dcdcc145074b27a6dfbbfb23"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6论证链自检与AI使用记录同步记录_20270101.md": {
+      "bytes": 3786,
+      "sha256": "ec0616e7d5f6e8990915c04ac573dc0e4541a3a1016bf023e5d997d644dca49e"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6门A校样与门C与paper_quality_gate重建记录_20270101.md": {
+      "bytes": 3911,
+      "sha256": "8694943bd106c812fb730e0e1b02686ade6e01ff3765b2f22058992cd0479177"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6门A逐页目检记录_20270101.md": {
+      "bytes": 3033,
+      "sha256": "9d380c3a851921d60754675c8814e0f41e2dcc95159a909867fa61aa4e8833a4"
+    },
+    "docs/阶段6_MedycynaPracy_v0.6附属文件同步与数字对账记录_20270101.md": {
+      "bytes": 4264,
+      "sha256": "802e816c1c69a460c4c8ce221258766284ed7356b78a63e0538c32af02cdfa67"
     },
     "figures/Figure1_1200dpi_line.png": {
       "bytes": 407767,
@@ -317,31 +349,31 @@
     },
     "gates/Quality_gate_report.md": {
       "bytes": 320,
-      "sha256": "c0a621fbe0a781691116c8a3275439a7433e3042f1f8bdca4376d0aadefc3678"
+      "sha256": "d2783ff9e951475dbab5fcbccfa66161fd665c69283fb413a1b61673b8fb7a78"
     },
-    "gates/mp_v05_build_meta.json": {
-      "bytes": 3755,
-      "sha256": "5e31e4cf2b35489937fbe5ffb41ef5d72cabae50c78cb4aa7cf1c529076e5ab9"
+    "gates/mp_v06_build_meta.json": {
+      "bytes": 1238,
+      "sha256": "b8040d3f9f15a5f6369a9a294ab8e330804ccbe9cca434eea0ef5c73f08b7a56"
     },
-    "gates/mp_v05_gates.json": {
-      "bytes": 13032,
-      "sha256": "9404f70daa9848492f2b56f4e144c85d010dba85605c891773b6d474cc5a1739"
+    "gates/mp_v06_gates.json": {
+      "bytes": 13046,
+      "sha256": "80171034a8257729deef4cb99972f9d2f2b641b7dd2941d9287f38055f06143b"
     },
-    "gates/mp_v05_limits_check.json": {
-      "bytes": 284,
-      "sha256": "73110faa0c08c8980acecc057db153acc19c23a1c312c6b5419ae77e2a45df79"
+    "gates/mp_v06_limits_check.json": {
+      "bytes": 307,
+      "sha256": "c9a44a576d1bb1bd32e13dd565eac5938f4dc39d7236d99f95e16a628c8271b7"
     },
-    "gates/stage3_v05_numbers_reconciliation.json": {
-      "bytes": 107119,
-      "sha256": "e772e9c3fd001b9581af0e5722fd37802c07ca7280607c1b8b092cd70779fd57"
+    "gates/stage3_v06_numbers_reconciliation.json": {
+      "bytes": 107175,
+      "sha256": "a4c4c89e28a17c88bb4de9dcd633dbcd7e7ff3aff95dc68d22ad8b6f2d3eadca"
     },
-    "gates/strobe_ie_v05_meta.json": {
+    "gates/strobe_ie_v06_meta.json": {
       "bytes": 578,
-      "sha256": "88948ddc42be4827bbea3d002c52e4e661ce555bdaf3980995c005268fcde15e"
+      "sha256": "2f9174a1005e6b4bac3313ac3e1802030b7d7e3cfadc4a9f0edb23a08766333b"
     },
-    "gates/verify_gate_a_proof_mp_v05_result.json": {
+    "gates/verify_gate_a_proof_mp_v06_result.json": {
       "bytes": 380,
-      "sha256": "92ad31863dcd35535ca75c28e715124689c9cbe6c363abde3bc9185b8477716f"
+      "sha256": "ebae2e68c6e396b2aeb31d01beb86620507671441dadb0256c448862cb346c8a"
     },
     "scripts/stage1/stage1_ie_data_check.py": {
       "bytes": 34943,
@@ -366,6 +398,10 @@
     "scripts/stage3/build_gate_a_proof_ie_v05_mp.py": {
       "bytes": 24656,
       "sha256": "196501366d32f33a62dad213ebab28dfaceabfdc093b3be441dfe3bdf212bd4f"
+    },
+    "scripts/stage3/build_gate_a_proof_ie_v06_mp.py": {
+      "bytes": 24656,
+      "sha256": "17e58028f0221f7aeab14b0c3eba553e6731453e068f16404239b31bff0bfd56"
     },
     "scripts/stage3/build_strobe_ie_v02.py": {
       "bytes": 6993,
@@ -411,6 +447,14 @@
       "bytes": 3976,
       "sha256": "92d3c78d3f8fdc2f0d471990e05dd530494ab3caad40791bb9a1de08ad4b5399"
     },
+    "scripts/stage3/make_mp_v06_manuscript.py": {
+      "bytes": 4504,
+      "sha256": "1e60a74b88cbead93f5adc86a83c9325408ce281bf3a4bd13ced6d12a77e04ca"
+    },
+    "scripts/stage3/make_mp_v06_sync.py": {
+      "bytes": 5944,
+      "sha256": "e22981b78555308fdcc1334046fb387c964ed65d89e26845bf2cee3130c385d2"
+    },
     "scripts/stage3/make_numbers_traceability_ie_v02.py": {
       "bytes": 10173,
       "sha256": "6eec6b4a8c3b084f936d9c61f8f0400718f2bae763ab20fbf77a00ecb067565c"
@@ -418,6 +462,10 @@
     "scripts/stage3/make_submission_package_mp_v05.py": {
       "bytes": 17476,
       "sha256": "d72098117d35972fbf2e126500fc9acb49d7437e1e506acde5b1e9f3898d7f09"
+    },
+    "scripts/stage3/make_submission_package_mp_v06.py": {
+      "bytes": 18137,
+      "sha256": "57d218a0530da7dcc018403e955d6b27bbf9d45a63e7cf55075a133c14e62aaf"
     },
     "scripts/stage3/reconcile_ie_v02_numbers.py": {
       "bytes": 55605,
@@ -427,6 +475,18 @@
       "bytes": 60386,
       "sha256": "191dbf2ee3ad1b6834ef2a17b889d49a472789017997619fed2ff5fb73d3c504"
     },
+    "scripts/stage3/reconcile_mp_v06_numbers.py": {
+      "bytes": 60386,
+      "sha256": "7c722a12917c4bc012dd716107de0bba863c6a84e239f09314867556a621a319"
+    },
+    "scripts/stage3/render_gate_a_pages_mp_v06.py": {
+      "bytes": 2290,
+      "sha256": "995198987aa9eb3bc7ba4d3182ab452da7325868948e5d07fba53f1e02f058da"
+    },
+    "scripts/stage3/run_v06_gates.py": {
+      "bytes": 2771,
+      "sha256": "f549a6c46c39e5a81498da98ecb158243df10e34a7a78329669e5a26125884a7"
+    },
     "scripts/stage3/update_supplementary_ie_v02.py": {
       "bytes": 6072,
       "sha256": "3eacaf86c50cd51d8d140343c1d1cb3228081c947c1a076b73211703cfad48cb"
@@ -434,6 +494,10 @@
     "scripts/stage3/verify_gate_a_proof_mp_v05.py": {
       "bytes": 5303,
       "sha256": "4a3b4baee91fcc955f78e571938176e9e588c0d458c68af947dded5c80ab1ef6"
+    },
+    "scripts/stage3/verify_gate_a_proof_mp_v06.py": {
+      "bytes": 5303,
+      "sha256": "ee4a44e1cd90e21bdd9c51ea36e77af8c41c5bfa4bfbc8da0ad071858d92b5ce"
     }
   }
 }

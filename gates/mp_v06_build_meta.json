@@ -1,0 +1,38 @@
+{
+  "manuscript": "Manuscript_draft_v0.6_MP.md",
+  "source": "Manuscript_draft_v0.5_MP.md",
+  "source_sha256": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530",
+  "sha256": "a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79",
+  "bytes": 54370,
+  "lines": 317,
+  "chars": 53749,
+  "body_chars": 29914,
+  "body_words": 4655,
+  "body_char_limit": 30000,
+  "body_char_margin": 86,
+  "abstract_words_including_labels": 252,
+  "abstract_words_excluding_labels": 246,
+  "abstract_word_limit": 300,
+  "references": 30,
+  "ref_limit": 30,
+  "numbered_tables": 6,
+  "table_limit": 6,
+  "figures": 2,
+  "keywords": [
+    "work-related fatalities",
+    "occupational injury statistics",
+    "data revision",
+    "denominator verification",
+    "data accuracy",
+    "Ireland"
+  ],
+  "keyword_count": 6,
+  "edits": [
+    {
+      "tag": "KEYWORDS-step6-min6-max6",
+      "old": "**Keywords:** Work-related fatalities; Occupational injury statistics; Data revision; Denominator verification; Ireland",
+      "new": "**Keywords:** work-related fatalities, occupational injury statistics, data revision, denominator verification, data accuracy, Ireland",
+      "delta": 15
+    }
+  ]
+}

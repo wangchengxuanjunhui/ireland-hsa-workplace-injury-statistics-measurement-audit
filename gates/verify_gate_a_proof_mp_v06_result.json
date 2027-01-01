@@ -1,0 +1,10 @@
+{
+  "verdict": "PASS",
+  "checks_total": 34,
+  "checks_failed": 0,
+  "failed": [],
+  "table_cells_checked": 450,
+  "source_sha256": "a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79",
+  "docx_sha256": "6b98c8bff76a671d4f32d5afd8fd6b23ab4c15b969ac485b6b64e74293be07bd",
+  "pdf_sha256": "0a0c51aca4eb9146d50e2f7d084bd3088ef83ac7037f5a6f0a26af0a10486333"
+}

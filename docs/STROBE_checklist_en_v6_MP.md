@@ -1,12 +1,12 @@
 # STROBE Statement Checklist (adapted to aggregate official statistics): Ireland HSA workplace injury and fatality statistics measurement audit, 2016–2025
 
-> Manuscript: Manuscript_draft_v0.5_MP.md (317 lines, SHA-256 1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530). Line numbers refer to that file. Date: 1 January 2027.
+> Manuscript: Manuscript_draft_v0.6_MP.md (317 lines, SHA-256 a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79). Line numbers refer to that file. Date: 1 January 2027.
 > Reporting framework: STROBE statement adapted to aggregate official statistics. Target journal: Medycyna Pracy (Nofer Institute of Occupational Medicine); manuscript formatted to the journal Instructions for Authors read on 31 December 2026 (structured abstract of 252 words, 6 tables, 30 Vancouver references including 4 journal self-citations, blinded repository links).
 
 | Item | STROBE recommendation (short) | Status | Manuscript location (line) | Note |
 |---|---|---|---|---|
 | 1a | Study design in title or abstract | Reported | 1; 5; 7; 9; 11; 23 | Title and structured abstract identify a cross-edition consistency and denominator audit |
-| 1b | Informative and balanced abstract | Reported | 5; 7; 9; 11 | Structured abstract of 252 words with Objectives, Material and Methods, Results and Conclusions labels and five keywords; the closure scope is limited to the final HSA tables with the preliminary county sum (56 of 58) named |
+| 1b | Informative and balanced abstract | Reported | 5; 7; 9; 11 | Structured abstract of 252 words with Objectives, Material and Methods, Results and Conclusions labels and six keywords; the closure scope is limited to the final HSA tables with the preliminary county sum (56 of 58) named |
 | 2 | Scientific background and rationale | Reported | 17; 19; 21 | Official workplace statistics, Irish literature, international methodology and four boundaries of the published product |
 | 3 | Objectives and prespecified questions | Reported | 23 | Six research questions RQ1–RQ6, four contributions and a brief result summary |
 | 4 | Study design | Reported | 23; 29; 37; 39 | Descriptive measurement audit of aggregate official statistics with pre-specified closure, revision, denominator and external checks |

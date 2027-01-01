@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-31",
-  "manuscript": "Manuscript_draft_v0.5_MP.md",
-  "manuscript_sha256": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530",
-  "title_page_sha256": "872effa9f056d39f617ad82afc2b4362f69ec84074d19a34333bb387d0fe1868",
+  "generated_at": "2027-01-01",
+  "manuscript": "Manuscript_draft_v0.6_MP.md",
+  "manuscript_sha256": "a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79",
+  "title_page_sha256": "0834de0f0fba0a5a6c2fe97d2f9fca321ba9ff286b36f4d0000c354a8d7b137f",
   "highlights_sha256": "84651addcb642b2b5f2d68c236e033af9117078df37479c7a90ffdbeebf5ea39",
-  "strobe_sha256": "8a5b13f5f4692a616ad356744d143f2b08c1b041c6f2f772a6b4c08f4ed00ae0",
-  "supplementary_sha256": "f39c8a24b4eb9a0b53fd14adb74fd36a285fbf1b046cb14d5f4039bb3415142d",
+  "strobe_sha256": "c070caa5c08c39b839e93702171e8c028942dd871bae6759327dc6d45df5e6ff",
+  "supplementary_sha256": "111cc6ceb5ae143c995c9d6e0464dc160b8ee16166e47c8e7ad312c7aff55fa1",
   "abstract_words": 252,
   "abstract_words_nolabel": 246,
   "body_chars": 29914,
   "body_words": 4655,
   "keywords": [
-    "Work-related fatalities",
-    "Occupational injury statistics",
-    "Data revision",
-    "Denominator verification",
+    "work-related fatalities",
+    "occupational injury statistics",
+    "data revision",
+    "denominator verification",
+    "data accuracy",
     "Ireland"
   ],
   "references": 30,
@@ -109,25 +110,25 @@
       "group": "structure",
       "name": "manuscript sha matches strobe meta",
       "pass": true,
-      "detail": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530"
+      "detail": "a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79"
     },
     {
       "group": "structure",
       "name": "manuscript sha matches build meta",
       "pass": true,
-      "detail": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530"
+      "detail": "a16da980476f9fd1d380b09d7527972c01eebf03f9bed9b10f73a70d55ef9c79"
     },
     {
       "group": "structure",
       "name": "bytes match build meta",
       "pass": true,
-      "detail": "54355"
+      "detail": "54370"
     },
     {
       "group": "structure",
       "name": "chars match build meta",
       "pass": true,
-      "detail": "53734"
+      "detail": "53749"
     },
     {
       "group": "structure",
@@ -173,15 +174,15 @@
     },
     {
       "group": "structure",
-      "name": "keyword count 5",
+      "name": "keyword count 6",
       "pass": true,
-      "detail": "['Work-related fatalities', 'Occupational injury statistics', 'Data revision', 'Denominator verification', 'Ireland']"
+      "detail": "['work-related fatalities', 'occupational injury statistics', 'data revision', 'denominator verification', 'data accuracy', 'Ireland']"
     },
     {
       "group": "structure",
       "name": "keywords match title page",
       "pass": true,
-      "detail": "['Work-related fatalities', 'Occupational injury statistics', 'Data revision', 'Denominator verification', 'Ireland']"
+      "detail": "['work-related fatalities', 'occupational injury statistics', 'data revision', 'denominator verification', 'data accuracy', 'Ireland']"
     },
     {
       "group": "structure",
@@ -3893,7 +3894,7 @@
     },
     {
       "group": "strobe",
-      "name": "strobe header v0.5 hash",
+      "name": "strobe header v0.6 hash",
       "pass": true,
       "detail": ""
     },
@@ -4175,7 +4176,7 @@
     },
     {
       "group": "supplementary",
-      "name": "supp companion v0.3",
+      "name": "supp companion v0.6",
       "pass": true,
       "detail": ""
     },
@@ -4289,25 +4290,25 @@
     },
     {
       "group": "files",
-      "name": "exists Manuscript_draft_v0.5_MP.md",
+      "name": "exists Manuscript_draft_v0.6_MP.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists Title_Page_MedycynaPracy_v0.5_IE.md",
+      "name": "exists Title_Page_MedycynaPracy_v0.6_IE.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists Highlights_MedycynaPracy_v0.5_IE.md",
+      "name": "exists Highlights_MedycynaPracy_v0.6_IE.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists STROBE_checklist_en_v5_MP.md",
+      "name": "exists STROBE_checklist_en_v6_MP.md",
       "pass": true,
       "detail": ""
     },

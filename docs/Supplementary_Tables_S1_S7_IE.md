@@ -1,6 +1,6 @@
 # Supplementary Tables S1–S7: Ireland HSA workplace injury and fatality statistics measurement audit, 2016–2025
 
-> Companion file to Manuscript_draft_v0.5_MP.md. Date: 1 January 2027. All values are taken as printed from the frozen public sources listed in Table S1; derived quantities use exact integers or Decimal arithmetic. Source files, panels and scripts are deposited in a public repository, with the URL withheld from the main manuscript for double-blind review and provided on the title page.
+> Companion file to Manuscript_draft_v0.6_MP.md. Date: 1 January 2027. All values are taken as printed from the frozen public sources listed in Table S1; derived quantities use exact integers or Decimal arithmetic. Source files, panels and scripts are deposited in a public repository, with the URL withheld from the main manuscript for double-blind review and provided on the title page.
 
 ## Supplementary Table S1. Frozen source inventory and derived panel dictionary
 

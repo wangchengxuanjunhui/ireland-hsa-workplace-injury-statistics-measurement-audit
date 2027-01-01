@@ -62,3 +62,15 @@
 
 - **披露声明：** 主稿 `DECLARATION OF GENERATIVE AI USE` 句在 v0.5 未改，仍写明生成式 AI 用于文献检索、分析代码、文本起草与内部对抗审稿，列明 DeepSeek 模型与五家内部对抗审稿模型且说明后四家经 SiliconFlow 仅审阅早期版本未进入稿件，全部数值由确定性可复算脚本对照冻结源文档计算并核验。目标刊 Medycyna Pracy 官方条款要求作者审读与编辑对全文负责，作者逐段核读（F1）尚未完成，为提交前置。
 - **责任：** 作者已逐段阅读并核对一项仍为否（截至 2027-01-01）。本次改稿、对账、校样与检查脚本由 AI 编写，数值与结论经确定性脚本复算，未引入未核验的文献、DOI、数值或推断。作者核读与 Editorial System 系统字段回读为提交前置待办。
+
+## v0.6 关键词补第 6 个、附属同步、门 A 与投稿包与稿件记录第 1 至 9 步（2027-01-01）
+
+| 项目 | 工具与模型 | 结果 |
+|---|---|---|
+| v0.6 关键词改稿与对账 | `make_mp_v06_manuscript.py`、`make_mp_v06_sync.py`、`reconcile_mp_v06_numbers.py` 由 AI 编写，本地确定性脚本，未调用外部模型 | 仅关键词行由 5 个改为 6 个小写，主稿 v0.6 为 317 行与 54,370 字节，其余与 v0.5 逐字一致。Title Page v0.6、STROBE v6、Cover Letter v0.6、Highlights v0.6 与补充表表头同步。17 组 710 项检查 710 通过 0 失败。数值全部来自冻结阶段 2 面板与确定性复算，AI 未生成或改动任何数值与结论。 |
+| v0.6 门 A、门 C 与投稿包 | `build_gate_a_proof_ie_v06_mp.py`、`verify_gate_a_proof_mp_v06.py`、`render_gate_a_pages_mp_v06.py`、`make_submission_package_mp_v06.py`、`run_v06_gates.py` 由 AI 编写 | 门 A 校样 DOCX 与 PDF 共 29 页，由独立复核子代理逐页 read_image 目检 29/29 页且 P0 0 与 P1 2，独立核验 34 项 0 失败，门 C FAIL 0 与 WARN 0。paper_quality_gate 100/100 PASS，check_correspondence_email 与 check_sole_author_scie PASS。投稿包 v0.6 共 16 文件与 3,022,622 字节。 |
+| Editorial System 稿件记录 635750 第 1 至 6 步与第 7 至 9 步 | DSH 浏览器后台标签页，账号登录态为 [author]，无其他模型 | 第 1 至 9 步字段由 AI 按主稿 v0.6、Title Page v0.6、Cover Letter v0.6 与投稿系统填报信息表 v0.6 填入，值均来自稿件与附属文件，未虚构。第 4 步通讯邮箱回读为 [corresponding email]，第 6 步关键词 6 条回读一致，第 8 步 Cover Letter 5,624 字符全选复制与预期逐字一致，第 9 步推荐审稿人 2 位来自公开文章页核到的邮箱，未虚构。 |
+| 论证链自检与 AI 使用记录 v0.6 同步 | `sync_chain_ai_records_mp_v06.py` 由 AI 编写，本地确定性脚本 | 本表新增节与 论证链自检.md 新增 v0.6 节由脚本追加，v0.5 版已备份至 `_src/round030_ireland/stage3/`，两文件只读核对主稿 v0.6 哈希与关键词行与 6 关键词。 |
+
+- **披露声明：** 主稿 `DECLARATION OF GENERATIVE AI USE` 句在 v0.6 未改，仍写明生成式 AI 用于文献检索、分析代码、文本起草与内部对抗审稿，列明 DeepSeek 模型与五家内部对抗审稿模型且说明后四家经 SiliconFlow 仅审阅早期版本未进入稿件，全部数值由确定性可复算脚本对照冻结源文档计算并核验。目标刊 Medycyna Pracy 官方条款要求作者审读与编辑对全文负责，作者逐段核读（F1）尚未完成，为提交前置。
+- **责任：** 作者已逐段阅读并核对一项仍为否（截至 2027-01-01）。本次改稿、对账、校样、检查脚本与投稿系统字段录入由 AI 编写或执行，数值与结论经确定性脚本复算，未引入未核验的文献、DOI、数值或推断。作者核读与 Editorial System 第 10 至 14 步系统字段回读为提交前置待办。

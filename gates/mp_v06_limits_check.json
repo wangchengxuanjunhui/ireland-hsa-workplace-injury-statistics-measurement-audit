@@ -9,5 +9,6 @@
   "ref_limit": 30,
   "numbered_tables": 6,
   "table_limit": 6,
-  "figures": 2
+  "figures": 2,
+  "keyword_count": 6
 }

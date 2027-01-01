@@ -1,0 +1,126 @@
+{
+  "manuscript": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Manuscript_draft_v0.6_MP.md",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Manuscript_draft_v0.6_MP.md（53749 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 0,
+      "tail": "字数: 45199\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "105 字）\n- P171 [GREEN] 23.0（104 字）\n- P172 [GREEN] 23.0（69 字）\n- P173 [GREEN] 23.0（128 字）\n- P174 [GREEN] 23.0（133 字）\n- P175 [GREEN] 23.0（69 字）\n- P176 [GREEN] 23.0（138 字）\n- P177 [GREEN] 9.0（551 字）\n- P178 [YELLOW] 61.1（57 字）\n- P179 [GREEN] 23.0（102 字）\n- P180 [GREEN] 23.0（101 字）\n- P181 [GREEN] 23.0（111 字）\n- P182 [GREEN] 23.0（85 字）\n- P183 [GREEN] 23.0（85 字）\n- P184 [GREEN] 23.0（87 字）\n- P185 [GREEN] 23.0（114 字）\n- P186 [GREEN] 23.0（88 字）\n- P187 [GREEN] 10.1（294 字）\n- P188 [GREEN] 22.0（18 字）\n- P189 [GREEN] 12.4（952 字）\n- P190 [GREEN] 9.7（973 字）\n\n\n============================================================"
+    }
+  },
+  "title_page": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Title_Page_MedycynaPracy_v0.6_IE.md",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Title_Page_MedycynaPracy_v0.6_IE.md（2418 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 0,
+      "tail": "字数: 2110\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "## 段落 AI 率\n- P1 [GREEN] 14.7（12 字）\n- P2 [GREEN] 40.7（130 字）\n- P3 [GREEN] 50.7（167 字）\n- P4 [GREEN] 49.7（58 字）\n- P5 [GREEN] 44.7（32 字）\n- P6 [GREEN] 31.8（26 字）\n- P7 [GREEN] 49.7（119 字）\n- P8 [GREEN] 34.7（243 字）\n- P9 [GREEN] 45.7（240 字）\n- P10 [GREEN] 49.7（134 字）\n- P11 [GREEN] 49.7（103 字）\n- P12 [GREEN] 34.2（28 字）\n- P13 [GREEN] 28.1（23 字）\n- P14 [GREEN] 29.3（24 字）\n- P15 [GREEN] 44.7（37 字）\n- P16 [GREEN] 41.7（52 字）\n- P17 [GREEN] 49.7（88 字）\n- P18 [GREEN] 50.7（196 字）\n- P19 [GREEN] 50.7（163 字）\n- P20 [GREEN] 45.7（217 字）\n- P21 [GREEN] 34.7（285 字）\n\n\n============================================================"
+    }
+  },
+  "highlights": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Highlights_MedycynaPracy_v0.6_IE.md",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Highlights_MedycynaPracy_v0.6_IE.md（365 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 0,
+      "tail": "字数: 301\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "# Writing Gate 报告\n\n- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Highlights_MedycynaPracy_v0.6_IE.md\n- 字数: 365（段 2）\n- AI 率: 12.2（low）  短文本，不作判定\n- 防御性命中: 0    AI 腔命中: 0\n- 判定: **PASS** —— 短文本（365 字 < 800），AI 率 12.2 仅供参考不作判定\n\n## 段落 AI 率\n- P1 [GREEN] 4.3（13 字）\n- P2 [GREEN] 23.0（74 字）\n- P3 [GREEN] 19.0（75 字）\n- P4 [GREEN] 23.0（69 字）\n- P5 [GREEN] 23.0（67 字）\n- P6 [GREEN] 23.0（60 字）\n\n\n============================================================"
+    }
+  },
+  "cover_letter": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Cover_Letter_MedycynaPracy_v0.6_IE.md",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\Cover_Letter_MedycynaPracy_v0.6_IE.md（5646 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 0,
+      "tail": "字数: 4797\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "script follows the journal's for…\n- L21  超长句：The study is a secondary analysis of pub…\n\n## 段落 AI 率\n- P1 [GREEN] 5.0（15 字）\n- P2 [GREEN] 4.7（14 字）\n- P3 [GREEN] 6.3（19 字）\n- P4 [GREEN] 20.8（42 字）\n- P5 [GREEN] 23.0（54 字）\n- P6 [GREEN] 45.7（205 字）\n- P7 [GREEN] 7.0（21 字）\n- P8 [GREEN] 9.0（948 字）\n- P9 [GREEN] 19.4（1409 字）\n- P10 [GREEN] 8.0（735 字）\n- P11 [GREEN] 18.9（824 字）\n- P12 [GREEN] 4.5（949 字）\n- P13 [GREEN] 6.0（181 字）\n- P14 [GREEN] 3.3（10 字）\n- P15 [GREEN] 4.7（14 字）\n- P16 [GREEN] 23.0（102 字）\n- P17 [GREEN] 9.0（27 字）\n- P18 [GREEN] 23.0（44 字）\n\n\n============================================================"
+    }
+  },
+  "strobe_v6": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\STROBE_checklist_en_v6_MP.md",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\STROBE_checklist_en_v6_MP.md（8596 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 0,
+      "tail": "字数: 7196\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "\n- P25 [GREEN] 24.0（133 字）\n- P26 [GREEN] 19.0（234 字）\n- P27 [GREEN] 19.0（210 字）\n- P28 [GREEN] 19.0（219 字）\n- P29 [GREEN] 19.0（201 字）\n- P30 [GREEN] 19.0（213 字）\n- P31 [GREEN] 39.8（186 字）\n- P32 [GREEN] 24.0（169 字）\n- P33 [GREEN] 19.0（256 字）\n- P34 [GREEN] 24.0（143 字）\n- P35 [GREEN] 25.7（418 字）\n- P36 [GREEN] 24.0（156 字）\n- P37 [GREEN] 24.0（187 字）\n- P38 [GREEN] 24.0（198 字）\n- P39 [GREEN] 12.2（10 字）\n- P40 [GREEN] 23.0（62 字）\n- P41 [GREEN] 5.0（15 字）\n- P42 [GREEN] 23.0（58 字）\n- P43 [GREEN] 4.3（13 字）\n- P44 [GREEN] 23.0（45 字）\n- P45 [GREEN] 18.0（30 字）\n\n\n============================================================"
+    }
+  },
+  "pkg_main_docx": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\投稿包_MedycynaPracy_v0.6\\Main_Manuscript_MedycynaPracy_v0.6_blinded.docx",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\投稿包_MedycynaPracy_v0.6\\Main_Manuscript_MedycynaPracy_v0.6_blinded.docx（47108 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 1,
+      "tail": "Traceback (most recent call last):\n  File \"C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py\", line 4, in <module>\n    t = io.open(p, encoding=\"utf-8\").read()\n  File \"<frozen codecs>\", line 325, in decode\nUnicodeDecodeError: 'utf-8' codec can't decode byte 0xcf in position 10: invalid continuation byte"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "0（74 字）\n- P171 [GREEN] 53.0（74 字）\n- P172 [GREEN] 23.0（121 字）\n- P173 [GREEN] 15.3（182 字）\n- P174 [GREEN] 15.3（182 字）\n- P175 [GREEN] 23.0（65 字）\n- P176 [GREEN] 23.0（101 字）\n- P177 [GREEN] 23.0（100 字）\n- P178 [GREEN] 23.0（65 字）\n- P179 [GREEN] 23.0（124 字）\n- P180 [GREEN] 23.0（129 字）\n- P181 [GREEN] 23.0（65 字）\n- P182 [GREEN] 23.0（134 字）\n- P183 [GREEN] 23.0（98 字）\n- P184 [GREEN] 23.0（97 字）\n- P185 [GREEN] 23.0（107 字）\n- P186 [GREEN] 23.0（81 字）\n- P187 [GREEN] 23.0（81 字）\n- P188 [GREEN] 23.0（83 字）\n- P189 [GREEN] 23.0（110 字）\n- P190 [GREEN] 23.0（84 字）\n\n\n============================================================"
+    }
+  },
+  "pkg_cover_docx": {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\投稿包_MedycynaPracy_v0.6\\Cover_Letter_MedycynaPracy_v0.6.docx",
+    "exists": true,
+    "gate_text": {
+      "rc": 0,
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\\投稿包_MedycynaPracy_v0.6\\Cover_Letter_MedycynaPracy_v0.6.docx（5623 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "writing_check": {
+      "rc": 1,
+      "tail": "Traceback (most recent call last):\n  File \"C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py\", line 4, in <module>\n    t = io.open(p, encoding=\"utf-8\").read()\n  File \"<frozen codecs>\", line 325, in decode\nUnicodeDecodeError: 'utf-8' codec can't decode byte 0xd5 in position 10: invalid continuation byte"
+    },
+    "writing_gate": {
+      "rc": 0,
+      "tail": "script follows the journal's for…\n- L23  超长句：The study is a secondary analysis of pub…\n\n## 段落 AI 率\n- P1 [GREEN] 4.0（12 字）\n- P2 [GREEN] 4.7（14 字）\n- P3 [GREEN] 6.3（19 字）\n- P4 [GREEN] 20.8（42 字）\n- P5 [GREEN] 23.0（54 字）\n- P6 [GREEN] 19.0（201 字）\n- P7 [GREEN] 7.0（21 字）\n- P8 [GREEN] 9.0（948 字）\n- P9 [GREEN] 19.4（1409 字）\n- P10 [GREEN] 8.0（735 字）\n- P11 [GREEN] 18.9（824 字）\n- P12 [GREEN] 4.5（949 字）\n- P13 [GREEN] 6.0（181 字）\n- P14 [GREEN] 3.3（10 字）\n- P15 [GREEN] 4.7（14 字）\n- P16 [GREEN] 23.0（102 字）\n- P17 [GREEN] 9.0（27 字）\n- P18 [GREEN] 23.0（44 字）\n\n\n============================================================"
+    }
+  },
+  "paper_quality_gate": {
+    "rc": 0,
+    "tail": "# 质量门禁报告（paper_quality_gate）\n\n目录：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计\n时间：2027-01-01 09:07\n\n- 创新性：40/40\n- 学术性：30/30\n- 论文质量：30/30\n- 总分：100/100\n- 结论：PASS\n\n## 检查项\n- 全部通过"
+  },
+  "correspondence_email": {
+    "rc": 0,
+    "tail": "k\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计 ==\n要求：实际填报的通讯邮箱必须为 [corresponding email]（[author]本人）\n[PASS] 已找到 31 个文件的通讯邮箱=[corresponding email] 明示记录（check_correspondence_email_stage3_start.txt（2 处）、check_correspondence_email_stage3_v02.txt（2 处）、check_correspondence_email_stage3_v03.txt（2 处）、check_correspondence_email_stage3_v04.txt（2 处）、check_sole_author_scie_stage3_v03.txt（2 处）、Title_Page_EJPH_v0.1_IE.md（1 处）、Title_Page_EJPH_v0.2_IE.md（1 处）、Title_Page_MedycynaPracy_v0.3_IE.md（1 处）…），未发现通讯语境的非指定邮箱。"
+  },
+  "sole_author": {
+    "rc": 0,
+    "tail": "== 英文 SCI(E) 单一作者硬门槛：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计 ==\n要求：2026-12-30 用户令（四）与（五）——投稿一律 [author] 单一作者兼通讯作者，不挂[co-author]；通讯邮箱 [corresponding email]\n扫描包：投稿包_MedycynaPracy_v0.6；DOCX 6 件；含单一作者 2 件；含通讯邮箱 2 件\n[PASS] 最新投稿包 DOCX 文字层无旧署名与复数作者表述，单一作者与通讯邮箱在位"
+  }
+}

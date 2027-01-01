@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """Build the Medycyna Pracy stage-6 submission package for the Ireland HSA
-workplace injury statistics measurement audit, manuscript v0.4.
+workplace injury statistics measurement audit, manuscript v0.5.
 
 Inputs are frozen (SHA-256 verified before and after). Output:
-  论文流水线/阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计/投稿包_MedycynaPracy_v0.4/
-    Main_Manuscript_MedycynaPracy_v0.4_blinded.docx/.pdf
-    Title_Page_MedycynaPracy_v0.4.docx/.pdf
-    Highlights_MedycynaPracy_v0.4.docx/.pdf
-    Cover_Letter_MedycynaPracy_v0.4.docx/.pdf
-    STROBE_Checklist_en_v4.docx/.pdf
+  论文流水线/阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计/投稿包_MedycynaPracy_v0.5/
+    Main_Manuscript_MedycynaPracy_v0.5_blinded.docx/.pdf
+    Title_Page_MedycynaPracy_v0.5.docx/.pdf
+    Highlights_MedycynaPracy_v0.5.docx/.pdf
+    Cover_Letter_MedycynaPracy_v0.5.docx/.pdf
+    STROBE_Checklist_en_v5.docx/.pdf
     Supplementary_Tables_S1_S7.docx/.pdf
     Figures/Figure1_600dpi_gray.tif, Figure2_600dpi_gray.tif, figure_captions.md
     UPLOAD_MANIFEST.json
@@ -40,7 +40,7 @@ ROOT = Path(r"C:\Users\ThinkBook\Desktop\MyAIWork")
 PIPE = ROOT / "论文流水线"
 HERE = Path(__file__).resolve().parent
 STAGE3 = PIPE / "阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计"
-PKG = STAGE3 / "投稿包_MedycynaPracy_v0.4"
+PKG = STAGE3 / "投稿包_MedycynaPracy_v0.5"
 FIGDIR = PKG / "Figures"
 PANDOC = r"C:\Users\ThinkBook\Tools\pandoc\pandoc.exe"
 FONT = "Times New Roman"
@@ -48,12 +48,12 @@ BODY_PT = 12.0
 LINE = 1.5
 
 FROZEN = {
-    "Manuscript_draft_v0.4_MP.md": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6",
-    "Title_Page_MedycynaPracy_v0.4_IE.md": "52f89dcf93cc3290ecfffe5b91acd8700f9f8aef63bdff6385289a0a557237f7",
-    "Highlights_MedycynaPracy_v0.4_IE.md": "84651addcb642b2b5f2d68c236e033af9117078df37479c7a90ffdbeebf5ea39",
-    "Cover_Letter_MedycynaPracy_v0.4_IE.md": "6028c165260a42901885b5b974b543eb0d0e025befcb649e803c62760c2d0365",
-    "STROBE_checklist_en_v4_MP.md": "5ed96efdb04046d38c45beaacb501fa29d45f9d235312f37ed70a681915db15c",
-    "Supplementary_Tables_S1_S7_IE.md": "147f4b2eb559c0b4b4ccb48a972e76c7743c9890680dc9b8959d2636a6aa4bcd",
+    "Manuscript_draft_v0.5_MP.md": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530",
+    "Title_Page_MedycynaPracy_v0.5_IE.md": "872effa9f056d39f617ad82afc2b4362f69ec84074d19a34333bb387d0fe1868",
+    "Highlights_MedycynaPracy_v0.5_IE.md": "84651addcb642b2b5f2d68c236e033af9117078df37479c7a90ffdbeebf5ea39",
+    "Cover_Letter_MedycynaPracy_v0.5_IE.md": "3714710e96e1b5f2647f729ba824df4353c198979e93d0969527109df718cc11",
+    "STROBE_checklist_en_v5_MP.md": "8a5b13f5f4692a616ad356744d143f2b08c1b041c6f2f772a6b4c08f4ed00ae0",
+    "Supplementary_Tables_S1_S7_IE.md": "f39c8a24b4eb9a0b53fd14adb74fd36a285fbf1b046cb14d5f4039bb3415142d",
     "figures/Figure1_600dpi_gray.tif": None,
     "figures/Figure2_600dpi_gray.tif": None,
     "figures/figure_captions.md": None,
@@ -67,10 +67,10 @@ WATCH_V03 = [
 
 ANON_TERMS = [('Chen' 'gxuan'), ('cumt.' 'edu.cn'), ('China Univers' 'ity of Mining'), "ORCID",
               ('wangchen' 'gxuanjunhui'), ('Xuz' 'hou')]
-BLINDED_DOCS = ["Main_Manuscript_MedycynaPracy_v0.4_blinded.docx",
-                "STROBE_Checklist_en_v4.docx",
+BLINDED_DOCS = ["Main_Manuscript_MedycynaPracy_v0.5_blinded.docx",
+                "STROBE_Checklist_en_v5.docx",
                 "Supplementary_Tables_S1_S7.docx",
-                "Highlights_MedycynaPracy_v0.4.docx"]
+                "Highlights_MedycynaPracy_v0.5.docx"]
 
 
 def sha256(path: Path) -> str:
@@ -263,13 +263,13 @@ def main():
     spec = importlib.util.spec_from_file_location("gap_mp", HERE / "build_gate_a_proof_ie_v03_mp.py")
     gap = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gap)
-    out_docx = PKG / "Main_Manuscript_MedycynaPracy_v0.4_blinded.docx"
-    out_pdf = PKG / "Main_Manuscript_MedycynaPracy_v0.4_blinded.pdf"
-    gap.SRC = STAGE3 / "Manuscript_draft_v0.4_MP.md"
-    gap.SRC_SHA_EXPECTED = FROZEN["Manuscript_draft_v0.4_MP.md"]
+    out_docx = PKG / "Main_Manuscript_MedycynaPracy_v0.5_blinded.docx"
+    out_pdf = PKG / "Main_Manuscript_MedycynaPracy_v0.5_blinded.pdf"
+    gap.SRC = STAGE3 / "Manuscript_draft_v0.5_MP.md"
+    gap.SRC_SHA_EXPECTED = FROZEN["Manuscript_draft_v0.5_MP.md"]
     gap.OUT_DOCX = out_docx
     gap.OUT_PDF = out_pdf
-    gap.META_JSON = HERE / "submission_pkg_mp_v04_build_meta.json"
+    gap.META_JSON = HERE / "submission_pkg_mp_v05_build_meta.json"
     gap.add_line_numbers = lambda section: None
     gap.LINE_BODY = LINE
     _orig_paragraph = gap.paragraph
@@ -295,9 +295,9 @@ def main():
 
     # 3. ancillary docs
     simple_docs = [
-        ("Title_Page_MedycynaPracy_v0.4_IE.md", "Title_Page_MedycynaPracy_v0.4.docx"),
-        ("Highlights_MedycynaPracy_v0.4_IE.md", "Highlights_MedycynaPracy_v0.4.docx"),
-        ("Cover_Letter_MedycynaPracy_v0.4_IE.md", "Cover_Letter_MedycynaPracy_v0.4.docx"),
+        ("Title_Page_MedycynaPracy_v0.5_IE.md", "Title_Page_MedycynaPracy_v0.5.docx"),
+        ("Highlights_MedycynaPracy_v0.5_IE.md", "Highlights_MedycynaPracy_v0.5.docx"),
+        ("Cover_Letter_MedycynaPracy_v0.5_IE.md", "Cover_Letter_MedycynaPracy_v0.5.docx"),
     ]
     ancillary = {}
     for src_name, out_name in simple_docs:
@@ -307,7 +307,7 @@ def main():
         info = docx_to_pdf(dpath, p)
         ancillary[out_name] = info
     for src_name, out_name, land in [
-        ("STROBE_checklist_en_v4_MP.md", "STROBE_Checklist_en_v4.docx", False),
+        ("STROBE_checklist_en_v5_MP.md", "STROBE_Checklist_en_v5.docx", False),
         ("Supplementary_Tables_S1_S7_IE.md", "Supplementary_Tables_S1_S7.docx", True),
     ]:
         dpath = PKG / out_name
@@ -323,16 +323,16 @@ def main():
 
     # 5. manifest
     items = [
-        (1, "Main manuscript (blinded for double-blind review; 1.5 spacing, TNR 12 pt; tables after references; figures embedded at end)", "Main_Manuscript_MedycynaPracy_v0.4_blinded.docx", "DOCX"),
-        (2, "Title Page (author, affiliation, corresponding author, CRediT, declarations, repository address)", "Title_Page_MedycynaPracy_v0.4.docx", "DOCX"),
-        (3, "Highlights (5 bullets)", "Highlights_MedycynaPracy_v0.4.docx", "DOCX"),
-        (4, "Cover Letter", "Cover_Letter_MedycynaPracy_v0.4.docx", "DOCX"),
-        (5, "STROBE checklist (adapted to aggregate official statistics)", "STROBE_Checklist_en_v4.docx", "DOCX"),
+        (1, "Main manuscript (blinded for double-blind review; 1.5 spacing, TNR 12 pt; tables after references; figures embedded at end)", "Main_Manuscript_MedycynaPracy_v0.5_blinded.docx", "DOCX"),
+        (2, "Title Page (author, affiliation, corresponding author, CRediT, declarations, repository address)", "Title_Page_MedycynaPracy_v0.5.docx", "DOCX"),
+        (3, "Highlights (5 bullets)", "Highlights_MedycynaPracy_v0.5.docx", "DOCX"),
+        (4, "Cover Letter", "Cover_Letter_MedycynaPracy_v0.5.docx", "DOCX"),
+        (5, "STROBE checklist (adapted to aggregate official statistics)", "STROBE_Checklist_en_v5.docx", "DOCX"),
         (6, "Supplementary Tables S1-S7", "Supplementary_Tables_S1_S7.docx", "DOCX"),
         (7, "Figure 1", "Figures/Figure1_600dpi_gray.tif", "TIFF 600 dpi"),
         (8, "Figure 2", "Figures/Figure2_600dpi_gray.tif", "TIFF 600 dpi"),
         (9, "Figure captions", "Figures/figure_captions.md", "MD"),
-        (10, "Main manuscript PDF proof", "Main_Manuscript_MedycynaPracy_v0.4_blinded.pdf", "PDF proof"),
+        (10, "Main manuscript PDF proof", "Main_Manuscript_MedycynaPracy_v0.5_blinded.pdf", "PDF proof"),
     ]
     upload = []
     for order, item, rel, typ in items:
@@ -343,16 +343,16 @@ def main():
         "journal": "Medycyna Pracy. Workers' Health and Safety",
         "publisher": "Nofer Institute of Occupational Medicine (Poland)",
         "article_type": "Original paper",
-        "manuscript_version": "v0.4",
-        "status_at_2027-01-01": "DRAFT submission package v0.4 generated; gate B v0.4 third-vendor review, pre-submission check record and author section-by-section reading still pending; NOT submitted, NOT locked",
+        "manuscript_version": "v0.5",
+        "status_at_2027-01-01": "DRAFT submission package v0.5 generated; gate B v0.5 third-vendor review, pre-submission check record and author section-by-section reading still pending; NOT submitted, NOT locked",
         "repository": ('https://github.com/wangchen' 'gxuanjunhui/ireland-hsa-workplace-injury-statistics-measurement-audit'),
-        "metrics": {"main_text_words_intro_to_conclusion": 4633,
-                    "main_text_chars_intro_to_conclusion": 29719,
+        "metrics": {"main_text_words_intro_to_conclusion": 4655,
+                    "main_text_chars_intro_to_conclusion": 29914,
                     "abstract_words": 252, "keywords": 5, "tables_numbered": 6,
                     "figures": 2, "references": 30, "mp_self_citations": 4,
                     "supplementary_tables": 7, "strobe_reported_pct": 97.1},
-        "pending": ["gate B v0.4 multi-vendor review (third vendor; P0 cleared)",
-                    "pre-submission check record v0.4",
+        "pending": ["gate B v0.5 multi-vendor review (third vendor; P0 cleared)",
+                    "pre-submission check record v0.5",
                     "author section-by-section reading (F1)",
                     "JCR quartile / Chinese Academy division / IF / acceptance rate / review speed to be verified (PENDING.md)"],
         "layout": {"font": "Times New Roman 12 pt", "line_spacing": LINE, "page": "A4", "table_pt": 8.0},
@@ -396,7 +396,7 @@ def main():
         "file_count": len(pkg_files),
         "total_bytes": sum(p.stat().st_size for p in pkg_files),
     }
-    (HERE / "submission_pkg_mp_v04_verify.json").write_text(json.dumps(verify, ensure_ascii=False, indent=2), encoding="utf-8")
+    (HERE / "submission_pkg_mp_v05_verify.json").write_text(json.dumps(verify, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(verify, ensure_ascii=False, indent=2))
     return 0
 

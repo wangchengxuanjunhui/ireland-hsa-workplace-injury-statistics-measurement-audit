@@ -1,11 +1,11 @@
 {
   "repository": "ireland-hsa-workplace-injury-statistics-measurement-audit",
   "generated_at": "2027-01-01",
-  "file_count": 99,
+  "file_count": 109,
   "files": {
     "README.md": {
-      "bytes": 5182,
-      "sha256": "4c7c653e77cac5a334bf2a7b16dcdce158c9c1668435849eb17bf235bbc3b919"
+      "bytes": 5586,
+      "sha256": "c106e3444d3d9cbd2ffab131f588423fe32cbe5ed6eda8da2daba252e1071e29"
     },
     "data/derived/stage1_ie_data_check.json": {
       "bytes": 46488,
@@ -196,20 +196,20 @@
       "sha256": "5dfcec351621c9ff7682f63f3b7fc34975b3a124405511e531273dc13b92e814"
     },
     "docs/AI使用记录.md": {
-      "bytes": 20454,
-      "sha256": "821ff7d8a26a5ff4e870f62d5db50b15438e0e1b169a040e29934277d07f70a1"
+      "bytes": 23321,
+      "sha256": "67fc8badadc5e39e40faf35ba17a82dfa75ac6c89b0a6618e9fc44c1b2fd4620"
     },
     "docs/Numbers_traceability_stage3_v03_MP.md": {
       "bytes": 3494,
       "sha256": "4893c7eef14b358479be4c57a39167adbd46ff2545f42e6cd8acd05980f02208"
     },
-    "docs/STROBE_checklist_en_v4_MP.md": {
+    "docs/STROBE_checklist_en_v5_MP.md": {
       "bytes": 8668,
-      "sha256": "5ed96efdb04046d38c45beaacb501fa29d45f9d235312f37ed70a681915db15c"
+      "sha256": "8a5b13f5f4692a616ad356744d143f2b08c1b041c6f2f772a6b4c08f4ed00ae0"
     },
     "docs/Supplementary_Tables_S1_S7_IE.md": {
       "bytes": 51795,
-      "sha256": "147f4b2eb559c0b4b4ccb48a972e76c7743c9890680dc9b8959d2636a6aa4bcd"
+      "sha256": "f39c8a24b4eb9a0b53fd14adb74fd36a285fbf1b046cb14d5f4039bb3415142d"
     },
     "docs/主张与证据提纲.md": {
       "bytes": 26174,
@@ -228,8 +228,8 @@
       "sha256": "74f0f255673a2c7836cd4013aa517fa670ef719b92d508b2cc97b65d996cb55d"
     },
     "docs/论证链自检.md": {
-      "bytes": 55811,
-      "sha256": "a687f3049b59382f7dc2a5e14869b135e60ad8c4a9194081e7f85ebc405db474"
+      "bytes": 59592,
+      "sha256": "5fb08b2d8ba1e70fda07a4911f035ed0bd9a0f81423ee98a88ccbb3269f89bb0"
     },
     "docs/阶段3_门B_v1对抗审稿与裁决记录_20261231.md": {
       "bytes": 11945,
@@ -246,6 +246,26 @@
     "docs/阶段6_MedycynaPracy_v0.4门A校样与门C机械检查记录_20270101.md": {
       "bytes": 3072,
       "sha256": "00974a2babf4443f7a80eb666f9e137dc948bf2121d200aeee451b24e813abaa"
+    },
+    "docs/阶段6_MedycynaPracy_v0.4门B多厂商复评_20270101.md": {
+      "bytes": 4311,
+      "sha256": "0f5c284378df7c62c6afd04c642603bf68e94f80df5f72deb8f4cfcb687609c0"
+    },
+    "docs/阶段6_MedycynaPracy_v0.4门B问题清单裁决与改稿候选_20270101.md": {
+      "bytes": 5788,
+      "sha256": "1bcdf93b494864865ffd3a478c52b49a356a610f0bd8a3a0b5dc126bc8ba5aac"
+    },
+    "docs/阶段6_MedycynaPracy_v0.5稿六项改稿落实与文档门禁_20270101.md": {
+      "bytes": 4685,
+      "sha256": "ed16d8298146f3ffda85315fb102119ca4a2e234bbdde19e41a3d02851861d7e"
+    },
+    "docs/阶段6_MedycynaPracy_v0.5论证链自检与AI使用记录同步_20270101.md": {
+      "bytes": 3986,
+      "sha256": "f871906d1afce17235511ee3b4bcc8cdcac8fce9886bfb68fb7ae5affc55f5c2"
+    },
+    "docs/阶段6_MedycynaPracy_v0.5附属文件同步与投稿包重建记录_20270101.md": {
+      "bytes": 4723,
+      "sha256": "843c02083e0957422a8d4c516af3300f93e40a9d6f63a8e0d7a7f439362292b5"
     },
     "figures/Figure1_1200dpi_line.png": {
       "bytes": 407767,
@@ -295,33 +315,33 @@
       "bytes": 3735,
       "sha256": "224a9c75bff5bb1b183c3d83bf7fdc382fb145292a483350adf716a83df8efb8"
     },
-    "gates/check_correspondence_email_stage3_v04.txt": {
-      "bytes": 726,
-      "sha256": "f9a1a71a059a3ca033a229b8073c1ddd4eaead3e03ae82ceddb4f8986e1c8a40"
+    "gates/Quality_gate_report.md": {
+      "bytes": 320,
+      "sha256": "c0a621fbe0a781691116c8a3275439a7433e3042f1f8bdca4376d0aadefc3678"
     },
-    "gates/mp_v04_build_meta.json": {
-      "bytes": 3954,
-      "sha256": "2c830f526aab5aabea6fc166906015898df4ca424eedd6a7a1354c3ced9e892a"
+    "gates/mp_v05_build_meta.json": {
+      "bytes": 3755,
+      "sha256": "5e31e4cf2b35489937fbe5ffb41ef5d72cabae50c78cb4aa7cf1c529076e5ab9"
     },
-    "gates/mp_v04_limits_check.json": {
-      "bytes": 257,
-      "sha256": "c0aa0a95a813a253d73bf96f30e14c70a4fa151c37aeab19d5c20d41547c7dd3"
+    "gates/mp_v05_gates.json": {
+      "bytes": 13032,
+      "sha256": "9404f70daa9848492f2b56f4e144c85d010dba85605c891773b6d474cc5a1739"
     },
-    "gates/paper_quality_gate_stage3_v04.txt": {
-      "bytes": 346,
-      "sha256": "9796c46efca1189cdb2699c847e65e6b4e6b5974d33720f11d85f7d9394176e5"
+    "gates/mp_v05_limits_check.json": {
+      "bytes": 284,
+      "sha256": "73110faa0c08c8980acecc057db153acc19c23a1c312c6b5419ae77e2a45df79"
     },
-    "gates/stage3_v04_numbers_reconciliation.json": {
-      "bytes": 106563,
-      "sha256": "68307af74cefac9480c4fe07f989b0225f2ee4e98edbe2d96313dce86fe0de71"
+    "gates/stage3_v05_numbers_reconciliation.json": {
+      "bytes": 107119,
+      "sha256": "e772e9c3fd001b9581af0e5722fd37802c07ca7280607c1b8b092cd70779fd57"
     },
-    "gates/strobe_ie_v04_meta.json": {
+    "gates/strobe_ie_v05_meta.json": {
       "bytes": 578,
-      "sha256": "e49ca43318796884f6829f50686bd7bdd923f5e0a50c8780d78fe70dbbb85bcd"
+      "sha256": "88948ddc42be4827bbea3d002c52e4e661ce555bdaf3980995c005268fcde15e"
     },
-    "gates/verify_gate_a_proof_mp_v04_result.json": {
+    "gates/verify_gate_a_proof_mp_v05_result.json": {
       "bytes": 380,
-      "sha256": "58eaa7247f03a5c107bf16c56b1f98a182bf393976b33210bbcbb238d109daff"
+      "sha256": "92ad31863dcd35535ca75c28e715124689c9cbe6c363abde3bc9185b8477716f"
     },
     "scripts/stage1/stage1_ie_data_check.py": {
       "bytes": 34943,
@@ -342,6 +362,10 @@
     "scripts/stage2/verify_ie_stage2.py": {
       "bytes": 12053,
       "sha256": "b5f4661898ccfa0841a3e535e6e7fe0c55c8af89087632d16a59336b7cbfcff3"
+    },
+    "scripts/stage3/build_gate_a_proof_ie_v05_mp.py": {
+      "bytes": 24656,
+      "sha256": "196501366d32f33a62dad213ebab28dfaceabfdc093b3be441dfe3bdf212bd4f"
     },
     "scripts/stage3/build_strobe_ie_v02.py": {
       "bytes": 6993,
@@ -375,25 +399,41 @@
       "bytes": 6447,
       "sha256": "7c850a4589db6b6d553aa83769c3a274aa3ef4769aaef2855496684aa50a20c0"
     },
+    "scripts/stage3/make_mp_v05_chain.py": {
+      "bytes": 3926,
+      "sha256": "7d11306bdabb12d51ad0b6de1e04c31417622ec136fe9952fc25cce8d2aa0fa3"
+    },
+    "scripts/stage3/make_mp_v05_manuscript.py": {
+      "bytes": 6212,
+      "sha256": "0531ae2467a942ed54caead3f772700b0eb6678ad23ddcd013dd7c34e5f141b8"
+    },
+    "scripts/stage3/make_mp_v05_sync.py": {
+      "bytes": 3976,
+      "sha256": "92d3c78d3f8fdc2f0d471990e05dd530494ab3caad40791bb9a1de08ad4b5399"
+    },
     "scripts/stage3/make_numbers_traceability_ie_v02.py": {
       "bytes": 10173,
       "sha256": "6eec6b4a8c3b084f936d9c61f8f0400718f2bae763ab20fbf77a00ecb067565c"
     },
-    "scripts/stage3/make_submission_package_mp_v04.py": {
+    "scripts/stage3/make_submission_package_mp_v05.py": {
       "bytes": 17476,
-      "sha256": "7bf2d3ce5e701380b257314022dba57bb1652fc92edf6d3c73ea657af2c16a92"
+      "sha256": "d72098117d35972fbf2e126500fc9acb49d7437e1e506acde5b1e9f3898d7f09"
     },
     "scripts/stage3/reconcile_ie_v02_numbers.py": {
       "bytes": 55605,
       "sha256": "691b779c6386eca89d69d420a9d436eb3e7ea40231bdbf799c18acff6b2af652"
     },
-    "scripts/stage3/reconcile_mp_v04_numbers.py": {
-      "bytes": 60029,
-      "sha256": "3f9580c94a4da616b368b266991c0ebec4a79b7ded126a22914ab6c6e9e44a07"
+    "scripts/stage3/reconcile_mp_v05_numbers.py": {
+      "bytes": 60386,
+      "sha256": "191dbf2ee3ad1b6834ef2a17b889d49a472789017997619fed2ff5fb73d3c504"
     },
     "scripts/stage3/update_supplementary_ie_v02.py": {
       "bytes": 6072,
       "sha256": "3eacaf86c50cd51d8d140343c1d1cb3228081c947c1a076b73211703cfad48cb"
+    },
+    "scripts/stage3/verify_gate_a_proof_mp_v05.py": {
+      "bytes": 5303,
+      "sha256": "4a3b4baee91fcc955f78e571938176e9e588c0d458c68af947dded5c80ab1ef6"
     }
   }
 }

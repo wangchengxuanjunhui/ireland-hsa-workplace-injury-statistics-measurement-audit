@@ -1,8 +1,9 @@
 {
   "all_pass": true,
-  "body_chars": 28707,
+  "body_chars": 29914,
   "body_char_limit": 30000,
-  "abstract_words_including_labels": 246,
+  "body_char_margin": 86,
+  "abstract_words_including_labels": 252,
   "abstract_word_limit": 300,
   "references": 30,
   "ref_limit": 30,

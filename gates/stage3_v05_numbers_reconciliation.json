@@ -1,15 +1,15 @@
 {
   "generated_at": "2026-12-31",
-  "manuscript": "Manuscript_draft_v0.4_MP.md",
-  "manuscript_sha256": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6",
-  "title_page_sha256": "52f89dcf93cc3290ecfffe5b91acd8700f9f8aef63bdff6385289a0a557237f7",
-  "highlights_sha256": "4d8edb340dab56f58e150f6d4db8a0148eac9064ec18fb1f6fbedc94ef8f1f24",
-  "strobe_sha256": "5ed96efdb04046d38c45beaacb501fa29d45f9d235312f37ed70a681915db15c",
-  "supplementary_sha256": "147f4b2eb559c0b4b4ccb48a972e76c7743c9890680dc9b8959d2636a6aa4bcd",
+  "manuscript": "Manuscript_draft_v0.5_MP.md",
+  "manuscript_sha256": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530",
+  "title_page_sha256": "872effa9f056d39f617ad82afc2b4362f69ec84074d19a34333bb387d0fe1868",
+  "highlights_sha256": "84651addcb642b2b5f2d68c236e033af9117078df37479c7a90ffdbeebf5ea39",
+  "strobe_sha256": "8a5b13f5f4692a616ad356744d143f2b08c1b041c6f2f772a6b4c08f4ed00ae0",
+  "supplementary_sha256": "f39c8a24b4eb9a0b53fd14adb74fd36a285fbf1b046cb14d5f4039bb3415142d",
   "abstract_words": 252,
   "abstract_words_nolabel": 246,
-  "body_chars": 29719,
-  "body_words": 4633,
+  "body_chars": 29914,
+  "body_words": 4655,
   "keywords": [
     "Work-related fatalities",
     "Occupational injury statistics",
@@ -36,8 +36,8 @@
       "pass": 106
     },
     "table3": {
-      "total": 39,
-      "pass": 39
+      "total": 40,
+      "pass": 40
     },
     "table4": {
       "total": 118,
@@ -88,8 +88,8 @@
       "pass": 11
     }
   },
-  "total": 709,
-  "pass": 709,
+  "total": 710,
+  "pass": 710,
   "fail": 0,
   "failures": [],
   "checks": [
@@ -101,33 +101,33 @@
     },
     {
       "group": "structure",
-      "name": "line count 316",
+      "name": "line count 317",
       "pass": true,
-      "detail": "316"
+      "detail": "317"
     },
     {
       "group": "structure",
       "name": "manuscript sha matches strobe meta",
       "pass": true,
-      "detail": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6"
+      "detail": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530"
     },
     {
       "group": "structure",
       "name": "manuscript sha matches build meta",
       "pass": true,
-      "detail": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6"
+      "detail": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530"
     },
     {
       "group": "structure",
       "name": "bytes match build meta",
       "pass": true,
-      "detail": "54022"
+      "detail": "54355"
     },
     {
       "group": "structure",
       "name": "chars match build meta",
       "pass": true,
-      "detail": "53416"
+      "detail": "53734"
     },
     {
       "group": "structure",
@@ -185,21 +185,21 @@
     },
     {
       "group": "structure",
-      "name": "body chars 29719 <= 30000",
+      "name": "body chars 29914 <= 30000",
       "pass": true,
-      "detail": "29719"
+      "detail": "29914"
     },
     {
       "group": "structure",
-      "name": "body words 4633",
+      "name": "body words 4655",
       "pass": true,
-      "detail": "4633"
+      "detail": "4655"
     },
     {
       "group": "structure",
       "name": "body chars match title page",
       "pass": true,
-      "detail": "(4633, 29719)"
+      "detail": "(4655, 29914)"
     },
     {
       "group": "structure",
@@ -1373,9 +1373,15 @@
     },
     {
       "group": "table3",
-      "name": "11 closure rows",
+      "name": "12 closure rows",
       "pass": true,
-      "detail": "11"
+      "detail": "12"
+    },
+    {
+      "group": "table3",
+      "name": "table3 2024 closure row",
+      "pass": true,
+      "detail": "[['Table 3.3, 19 NACE sections, 2024', '36', '36', 'Closed (19/19 sections)'], ['Table 3.4, fatal by employment status, 2024', '36', '11 + 18 + 0 + 7 = 36', 'Closed (worker 29; 7 sector rows)'], ['CSO Table 3.2, 2024–2025 edition', '91 checks', '78 passed; 13 failed', '13 failed checks (10 count identities: 3 within plus or minus 150 rounding tolerance, 7 outside; 3 rates)']]"
     },
     {
       "group": "table3",
@@ -2317,7 +2323,7 @@
       "group": "table5",
       "name": "2016 first reported",
       "pass": true,
-      "detail": "('not reported earlier', '')"
+      "detail": "('n.a. (first published in 2022–2023 appendix)', '')"
     },
     {
       "group": "table5",
@@ -2329,7 +2335,7 @@
       "group": "table5",
       "name": "2017 first reported",
       "pass": true,
-      "detail": "('not reported earlier', '')"
+      "detail": "('n.a. (first published in 2022–2023 appendix)', '')"
     },
     {
       "group": "table5",
@@ -3863,7 +3869,7 @@
     },
     {
       "group": "strobe",
-      "name": "strobe meta lines 316",
+      "name": "strobe meta lines 317",
       "pass": true,
       "detail": ""
     },
@@ -3887,7 +3893,7 @@
     },
     {
       "group": "strobe",
-      "name": "strobe header v0.4 hash",
+      "name": "strobe header v0.5 hash",
       "pass": true,
       "detail": ""
     },
@@ -4283,25 +4289,25 @@
     },
     {
       "group": "files",
-      "name": "exists Manuscript_draft_v0.4_MP.md",
+      "name": "exists Manuscript_draft_v0.5_MP.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists Title_Page_MedycynaPracy_v0.4_IE.md",
+      "name": "exists Title_Page_MedycynaPracy_v0.5_IE.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists Highlights_MedycynaPracy_v0.3_IE.md",
+      "name": "exists Highlights_MedycynaPracy_v0.5_IE.md",
       "pass": true,
       "detail": ""
     },
     {
       "group": "files",
-      "name": "exists STROBE_checklist_en_v4_MP.md",
+      "name": "exists STROBE_checklist_en_v5_MP.md",
       "pass": true,
       "detail": ""
     },

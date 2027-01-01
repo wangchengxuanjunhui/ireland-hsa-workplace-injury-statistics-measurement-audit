@@ -14,11 +14,11 @@ BASE = HERE.parents[2]
 S2 = BASE / "阶段2-B-爱尔兰HSA工作场所伤亡统计测量审计"
 S3 = BASE / "阶段3-B-爱尔兰HSA工作场所伤亡统计测量审计"
 
-MS = S3 / "Manuscript_draft_v0.4_MP.md"
-TP = S3 / "Title_Page_MedycynaPracy_v0.4_IE.md"
-HL = S3 / "Highlights_MedycynaPracy_v0.3_IE.md"
+MS = S3 / "Manuscript_draft_v0.5_MP.md"
+TP = S3 / "Title_Page_MedycynaPracy_v0.5_IE.md"
+HL = S3 / "Highlights_MedycynaPracy_v0.5_IE.md"
 SUPP = S3 / "Supplementary_Tables_S1_S7_IE.md"
-STROBE = S3 / "STROBE_checklist_en_v4_MP.md"
+STROBE = S3 / "STROBE_checklist_en_v5_MP.md"
 MS_V02 = S3 / "Manuscript_draft_v0.2_IE.md"
 
 checks = []
@@ -76,8 +76,8 @@ tptext = TP.read_text(encoding="utf-8")
 hltext = HL.read_text(encoding="utf-8")
 supptext = SUPP.read_text(encoding="utf-8")
 strobetext = STROBE.read_text(encoding="utf-8")
-strobe_meta = json.loads((HERE / "strobe_ie_v04_meta.json").read_text(encoding="utf-8"))
-build_meta = json.loads((HERE / "mp_v04_build_meta.json").read_text(encoding="utf-8"))
+strobe_meta = json.loads((HERE / "strobe_ie_v05_meta.json").read_text(encoding="utf-8"))
+build_meta = json.loads((HERE / "mp_v05_build_meta.json").read_text(encoding="utf-8"))
 check2 = json.loads((S2 / "stage2_ie_check.json").read_text(encoding="utf-8"))
 results2 = json.loads((S2 / "stage2_ie_results.json").read_text(encoding="utf-8"))
 
@@ -113,7 +113,7 @@ nf24 = read_csv("ie_nonfatal_2024_by_sector.csv")
 # =========================== 1. structure ===========================
 g = "structure"
 chk(g, "title line", lines[0].lstrip("\ufeff").startswith("# Measuring Ireland's official workplace injury and fatality statistics"))
-chk(g, "line count 316", len(lines) == 316, len(lines))
+chk(g, "line count 317", len(lines) == 317, len(lines))
 chk(g, "manuscript sha matches strobe meta", sha256(MS) == strobe_meta["manuscript_sha256"], sha256(MS))
 chk(g, "manuscript sha matches build meta", sha256(MS) == build_meta["sha256"], sha256(MS))
 chk(g, "bytes match build meta", MS.stat().st_size == build_meta["bytes"], MS.stat().st_size)
@@ -144,8 +144,8 @@ def seg(a, b):
 
 body = seg("## INTRODUCTION", "## ACKNOWLEDGMENTS")
 body_words = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’\-–/.,%]*", body))
-chk(g, "body chars 29719 <= 30000", len(body) == 29719 and len(body) <= 30000, len(body))
-chk(g, "body words 4633", body_words == 4633, body_words)
+chk(g, "body chars 29914 <= 30000", len(body) == 29914 and len(body) <= 30000, len(body))
+chk(g, "body words 4655", body_words == 4655, body_words)
 chk(g, "body chars match title page", f"**Word count (body, INTRODUCTION through CONCLUSIONS):** {body_words} words / {len(body)} characters including spaces" in tptext, (body_words, len(body)))
 chk(g, "no unresolved tokens", "{{" not in text and "}}" not in text)
 chk(g, "no Chinese characters in manuscript", not re.search(r"[\u4e00-\u9fff]", text))
@@ -274,7 +274,8 @@ chk(g, "negative sector increments match", chg["E"] == -4 and chg["G"] == -3 and
 g = "table3"
 h3, r3 = table_rows(3)
 chk(g, "header", h3 == ["Publication and table", "Reported total", "Summed components", "Result"], h3)
-chk(g, "11 closure rows", len(r3) == 11, len(r3))
+chk(g, "12 closure rows", len(r3) == 12, len(r3))
+chk(g, "table3 2024 closure row", any("Table 3.3, 19 NACE sections, 2024" in row[0] and row[1] == "36" and row[2] == "36" and row[3].startswith("Closed") for row in r3), [row for row in r3 if "2024" in row[0]])
 text3 = table_block(3)
 for s in ["19/19 sections; ten-year total 457", "24 + 0 + 3 = 27", "30 + 25 + 1 + 7 = 63", "11 + 18 + 0 + 7 = 36", "1 + 3 + 1 + 5 + 15 + 17 + 21 = 63", "10,391 + 422 + 105 + 100 + 65 + 3 = 11,086", "56", "Not closed (-2; no Total row)", "78 passed; 13 failed", "13 failed checks (10 count identities: 3 within plus or minus 150 rounding tolerance, 7 outside; 3 rates)"]:
     chk(g, f"closure token {s}", s in text3)
@@ -375,7 +376,7 @@ frev_by_year = {r["year"]: r for r in frev}
 for row in r5:
     y = row[0]
     p = frev_by_year[y]
-    chk(g, f"{y} first reported", (num(row[2]) == p["first_reported"] or (p["first_reported"] == "" and "not reported earlier" in row[2])), (row[2], p["first_reported"]))
+    chk(g, f"{y} first reported", (num(row[2]) == p["first_reported"] or (p["first_reported"] == "" and "not reported earlier" in row[2]) or (p["first_reported"] == "" and "n.a. (first published in 2022–2023 appendix)" in row[2])), (row[2], p["first_reported"]))
     chk(g, f"{y} latest", dnum(row[3]) == int(p["latest_reported"]), (row[3], p["latest_reported"]))
     if p["revision"]:
         chk(g, f"{y} revision", dnum(row[4]) == int(p["revision"]), (row[4], p["revision"]))
@@ -384,7 +385,7 @@ for row in r5:
         fr, lt = int(p["first_reported"]), int(p["latest_reported"])
         chk(g, f"{y} revision recompute", int(p["revision"]) == lt - fr and rnd(D(lt - fr) / D(fr) * 100, 2) == D(p["revision_pct"]), (lt - fr, pctchange(lt, fr)))
         chk(g, f"{y} revision pct matches cell", dnum(row[5]) == pctchange(lt, fr), (row[5], pctchange(lt, fr)))
-chk(g, "2016/2017 not reported earlier", "not reported earlier" in r5[0][2] and "not reported earlier" in r5[1][2])
+chk(g, "2016/2017 not reported earlier", "n.a. (first published in 2022–2023 appendix)" in r5[0][2] and "n.a. (first published in 2022–2023 appendix)" in r5[1][2])
 chk(g, "four cross-edition revisions 2019 2020 2022 2023", all(f"{y}" in body for y in ["2019", "2020", "2022", "2023"]) and "four cross-edition revisions (2019, 2020, 2022 and 2023) plus the preliminary-to-final change for 2025" in body)
 chk(g, "2019 47->49 4.26", "47 became 49 (+2; 4.26%)" in body)
 chk(g, "2020 53->54 1.89", "53 became 54 (+1; 1.89%)" in body)
@@ -650,11 +651,11 @@ chk(g, "no em dash in highlights", "—" not in hltext)
 # =========================== 15. STROBE ===========================
 g = "strobe"
 chk(g, "strobe meta manuscript hash", strobe_meta["manuscript_sha256"] == sha256(MS))
-chk(g, "strobe meta lines 316", strobe_meta["manuscript_lines"] == 316)
+chk(g, "strobe meta lines 317", strobe_meta["manuscript_lines"] == 317)
 chk(g, "strobe 34 items", strobe_meta["items"] == 34 and strobe_meta["reported"] == 33 and strobe_meta["not_applicable"] == 1 and strobe_meta["partial"] == 0)
 chk(g, "strobe 97.1% all items and 100% applicable", strobe_meta["all_items_percent"] == 97.1 and strobe_meta["applicable_reported_percent"] == 100.0)
 chk(g, "strobe anchors 138", strobe_meta["anchors_verified"] == 138)
-chk(g, "strobe header v0.4 hash", "Manuscript_draft_v0.4_MP.md (316 lines, SHA-256 eca973fa" in strobetext)
+chk(g, "strobe header v0.5 hash", "Manuscript_draft_v0.5_MP.md (317 lines, SHA-256 1e458d11" in strobetext)
 chk(g, "strobe header 252 words", "structured abstract of 252 words" in strobetext)
 chk(g, "strobe target Medycyna Pracy", "Medycyna Pracy" in strobetext)
 chk(g, "strobe no repo URL", "github.com" not in strobetext and ('wangchen' 'gxuanjunhui') not in strobetext)
@@ -685,7 +686,7 @@ for s in ["## Supplementary Table S1.", "## Supplementary Table S2.", "## Supple
     chk(g, f"supp has {s}", s in supptext)
 for s in ["Table S2.1", "Table S2.2", "Table S2.3", "Table S2.4", "Table S2.5", "Table S2.6", "Table S2.7", "Table S2.8", "Table S2.9", "Table S2.10", "Table S3.1", "Table S3.3", "Table S3.4", "Table S4.1", "Table S4.2", "Table S4.3", "Table S5.1", "Table S6.1", "Table S6.2", "Table S6.3", "Table S7.1", "Table S7.2", "Table S7.3", "Table S7.4", "Table S7.5", "Table S7.6", "Table S7.7", "Table S7.8"]:
     chk(g, f"supp has {s}", s in supptext)
-chk(g, "supp companion v0.3", "Companion file to Manuscript_draft_v0.4_MP.md" in supptext)
+chk(g, "supp companion v0.3", "Companion file to Manuscript_draft_v0.5_MP.md" in supptext)
 chk(g, "supp blinded no repo URL", "github.com" not in supptext and ('wangchen' 'gxuanjunhui') not in supptext and "blind" in supptext.lower())
 chk(g, "supp no Chinese", not re.search(r"[\u4e00-\u9fff]", supptext))
 chk(g, "supp no TBD", not re.search(r"TODO|TBD|XXX", supptext))
@@ -716,7 +717,7 @@ chk(g, "supp S4.2 includes agriculture 26 vs 27", "| NACE | Agriculture, Forestr
 
 # =========================== 17. files & doc gates ===========================
 g = "files"
-for f in ["Manuscript_draft_v0.4_MP.md", "Title_Page_MedycynaPracy_v0.4_IE.md", "Highlights_MedycynaPracy_v0.3_IE.md", "STROBE_checklist_en_v4_MP.md", "Supplementary_Tables_S1_S7_IE.md", "Manuscript_draft_v0.2_IE.md", "Title_Page_EJPH_v0.2_IE.md", "STROBE_checklist_en_v2_IE.md"]:
+for f in ["Manuscript_draft_v0.5_MP.md", "Title_Page_MedycynaPracy_v0.5_IE.md", "Highlights_MedycynaPracy_v0.5_IE.md", "STROBE_checklist_en_v5_MP.md", "Supplementary_Tables_S1_S7_IE.md", "Manuscript_draft_v0.2_IE.md", "Title_Page_EJPH_v0.2_IE.md", "STROBE_checklist_en_v2_IE.md"]:
     chk(g, f"exists {f}", (S3 / f).exists())
 chk(g, "v0.2 manuscript unchanged", sha256(MS_V02) == "0cec1187" or sha256(MS_V02).startswith("0cec1187"), sha256(MS_V02))
 chk(g, "v0.3 manifest exists", (S3 / "stage3_ie_output_manifest.json").exists())
@@ -755,7 +756,7 @@ out = {
     "failures": failed,
     "checks": checks,
 }
-(HERE / "stage3_v04_numbers_reconciliation_mp.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-(S3 / "stage3_v04_numbers_reconciliation_mp.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-(S3 / "stage3_v04_numbers_reconciliation.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(HERE / "stage3_v05_numbers_reconciliation_mp.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(S3 / "stage3_v05_numbers_reconciliation_mp.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(S3 / "stage3_v05_numbers_reconciliation.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 sys.exit(0 if not failed else 1)

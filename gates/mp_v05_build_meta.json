@@ -1,0 +1,93 @@
+{
+  "manuscript": "Manuscript_draft_v0.5_MP.md",
+  "source": "Manuscript_draft_v0.4_MP.md",
+  "source_sha256": "eca973fad2570ab999e93fd9f1ac334bbea67ec56d792f0370917c1fbda7b1b6",
+  "sha256": "1e458d1129f89e97e576ad54b03f33c155201167072bc45274a7beeec98b5530",
+  "bytes": 54355,
+  "lines": 317,
+  "body_chars": 29914,
+  "body_words": 4655,
+  "body_char_limit": 30000,
+  "body_char_margin": 86,
+  "abstract_words_including_labels": 252,
+  "abstract_words_excluding_labels": 246,
+  "abstract_word_limit": 300,
+  "references": 30,
+  "ref_limit": 30,
+  "numbered_tables": 6,
+  "table_limit": 6,
+  "figures": 2,
+  "edits": [
+    {
+      "tag": "F2-L19-first-use-with-definition",
+      "old": "employer reports to the HSA (10,437 in 2024)",
+      "new": "HSA-reported non-fatal injuries (10,437 in 2024; employer, self-employed and non-worker reports)",
+      "delta": 52
+    },
+    {
+      "tag": "F2-Methods-definition",
+      "old": "Non-fatal injuries are employer-, self-employed- and non-worker-reported injuries tabulated",
+      "new": "Non-fatal injuries are those reported to the HSA by employers, self-employed persons and non-workers, tabulated",
+      "delta": 20
+    },
+    {
+      "tag": "F2-L85-routes",
+      "old": "different reporting routes (employer reports, household self-report and harmonised transmission)",
+      "new": "different reporting routes (HSA-reported non-fatal injuries, household self-report and harmonised transmission)",
+      "delta": 15
+    },
+    {
+      "tag": "F2-L105-rule4",
+      "old": "10,437 employer reports,",
+      "new": "10,437 HSA-reported non-fatal injuries,",
+      "delta": 15
+    },
+    {
+      "tag": "F2-L316-figure-caption",
+      "old": "HSA employer-reported injuries (10,437, 2024–2025 review Table 1.1)",
+      "new": "HSA-reported non-fatal injuries (10,437, 2024–2025 review Table 1.1)",
+      "delta": 1
+    },
+    {
+      "tag": "F3-Table3-2024-row",
+      "old": "| Table 3.3, 19 NACE sections, 2025 | 63 | 63 | Closed (19/19 sections; ten-year total 457) |",
+      "new": "| Table 3.3, 19 NACE sections, 2024 | 36 | 36 | Closed (19/19 sections) |\n| Table 3.3, 19 NACE sections, 2025 | 63 | 63 | Closed (19/19 sections; ten-year total 457) |",
+      "delta": 74
+    },
+    {
+      "tag": "F4-L117-summation",
+      "old": "Two exceptions were recorded:",
+      "new": "Two summation exceptions were recorded:",
+      "delta": 10
+    },
+    {
+      "tag": "F5-L39-nine-years-two-editions",
+      "old": "Across nine years of CSO Table 3.2, 20 measures were compared.",
+      "new": "Across nine years (2016–2024) of CSO Table 3.2 (2016–2017 from the 2022–2023 review; 2018–2024 from the 2024–2025 review), 20 measures were compared.",
+      "delta": 87
+    },
+    {
+      "tag": "F6-Table5-2016-row",
+      "old": "| 2016 | 2022–2023 appendix (first appearance) | not reported earlier | 48 |",
+      "new": "| 2016 | 2022–2023 appendix (first appearance) | n.a. (first published in 2022–2023 appendix) | 48 |",
+      "delta": 24
+    },
+    {
+      "tag": "F6-Table5-2017-row",
+      "old": "| 2017 | 2022–2023 appendix (first appearance) | not reported earlier | 48 |",
+      "new": "| 2017 | 2022–2023 appendix (first appearance) | n.a. (first published in 2022–2023 appendix) | 48 |",
+      "delta": 24
+    },
+    {
+      "tag": "F7-L99-journal-name",
+      "old": "available in the target journal [14]",
+      "new": "available in Medycyna Pracy [14]",
+      "delta": -4
+    }
+  ],
+  "chars": 53734,
+  "title_page": "Title_Page_MedycynaPracy_v0.5_IE.md",
+  "strobe": "STROBE_checklist_en_v5_MP.md",
+  "body_chars_reconciler": 29914,
+  "body_words_reconciler": 4655
+}

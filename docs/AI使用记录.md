@@ -50,3 +50,15 @@
 
 - **披露声明更新：** 主稿 `DECLARATION OF GENERATIVE AI USE` 写明生成式 AI 用于文献检索、分析代码、文本起草与内部对抗审稿，列明 DeepSeek 模型与五家内部对抗审稿模型且说明后四家经 SiliconFlow 仅审阅早期版本未进入稿件，全部数值由确定性可复算脚本对照冻结源文档计算并核验。目标刊 Medycyna Pracy 官方条款要求作者审读与编辑对全文负责，作者逐段核读尚未完成（F1），提交前须由作者完成并确认。
 - **责任：** 作者已逐段阅读并核对一项仍为否（截至 2027-01-01）。本次改稿、校样与检查脚本由 AI 编写，数值与结论经确定性脚本复算，未引入未核验的文献、DOI、数值或推断。作者核读与 Editorial System 系统字段回读为提交前置待办。
+
+## v0.5 修订、投稿包与阶段 6 记录同步（2027-01-01）
+
+| 项目 | 工具与模型 | 结果 |
+|---|---|---|
+| v0.5 六项改稿与对账 | `make_mp_v05_manuscript.py`、`reconcile_mp_v05_numbers.py` 由 AI 编写，本地确定性脚本，未调用外部模型 | 6 项唯一匹配替换生成主稿 v0.5（317 行，54,355 字节），F2 HSA-reported non-fatal injuries 口径统一，F3 Table 3 增 2024 年 19 节合计闭合行，F4 Two summation exceptions，F5 CSO Table 3.2 九年来源，F6 Table 5 两行 n.a.，F7 引文标注改 in Medycyna Pracy [14]。17 组 710 项检查 710 通过 0 失败。数值全部来自冻结阶段 2 面板与确定性复算，AI 未生成或改动任何数值与结论。 |
+| v0.5 附属文件、投稿包与阶段 6 记录 | `build_stage6_precheck_record_mp_v05.py`、`build_submission_form_mp_v05.py` 等由 AI 编写 | Title Page v0.5、STROBE v5、Cover Letter v0.5、Highlights v0.5、补充表表头同步至 v0.5，重建 投稿包_MedycynaPracy_v0.5 16 文件 3,023,173 字节。阶段 6 前置检查记录 97 项校验 0 失败，投稿系统填报信息表 92 项校验 0 失败，门 A v0.5 校样 29 页逐页目检 P0 0 与 P1 1。 |
+| 门 B v0.3 至 v0.5 复评 | DeepSeek deepseek-v4-pro 对抗复评，智谱 glm-4-flash 复核，第 3 家厂商 SiliconFlow HTTP 401 与本地 Ollama 加载失败未产出 | DeepSeek 对抗复评给出 6 条改稿候选，6 项全部并入 v0.5 并经本表第 1 行确定性复算。有效厂商 2 家未达 3 家门槛，P0 清零未宣告，未无限重试。记录见 `阶段6_MedycynaPracy_v0.4门B多厂商复评_20270101.md` 与 `阶段6_MedycynaPracy_v0.4门B问题清单裁决与改稿候选_20270101.md`。 |
+| 论证链自检与 AI 使用记录 v0.5 同步 | `sync_chain_ai_records_mp_v05.py` 由 AI 编写 | 本表新增节与 论证链自检.md 新增 v0.5 节由脚本追加，v0.4 版已备份至 `_src/round030_ireland/stage3/`，两文件只读核对主稿 v0.5 哈希与六项修订关键词。 |
+
+- **披露声明：** 主稿 `DECLARATION OF GENERATIVE AI USE` 句在 v0.5 未改，仍写明生成式 AI 用于文献检索、分析代码、文本起草与内部对抗审稿，列明 DeepSeek 模型与五家内部对抗审稿模型且说明后四家经 SiliconFlow 仅审阅早期版本未进入稿件，全部数值由确定性可复算脚本对照冻结源文档计算并核验。目标刊 Medycyna Pracy 官方条款要求作者审读与编辑对全文负责，作者逐段核读（F1）尚未完成，为提交前置。
+- **责任：** 作者已逐段阅读并核对一项仍为否（截至 2027-01-01）。本次改稿、对账、校样与检查脚本由 AI 编写，数值与结论经确定性脚本复算，未引入未核验的文献、DOI、数值或推断。作者核读与 Editorial System 系统字段回读为提交前置待办。
